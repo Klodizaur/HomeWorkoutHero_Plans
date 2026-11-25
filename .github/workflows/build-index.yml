@@ -1,0 +1,42 @@
+# Checks every plan and keeps index.json in step with plans/.
+#
+# On a pull request it only checks, so a broken plan shows up as a failed check
+# before it's merged. On main it rebuilds index.json and commits it if it
+# changed; a push made with GITHUB_TOKEN doesn't start another run, so this
+# never loops. A plan that fails the check never reaches the index.
+name: Build plan index
+
+on:
+  push:
+    branches: [main]
+    paths: ['plans/**', 'scripts/**', '.github/workflows/build-index.yml']
+  pull_request:
+    paths: ['plans/**', 'scripts/**', '.github/workflows/build-index.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check plans and build index.json
+        run: node scripts/build-index.mjs
+      - name: Commit index.json
+        if: github.event_name != 'pull_request'
+        run: |
+          # index.json, plus any cover saved out of a plan file that carried one.
+          git add index.json plans/*/cover.* 2>/dev/null || git add index.json
+          if git diff --cached --quiet; then
+            echo "index.json is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild index.json"
+          git push
