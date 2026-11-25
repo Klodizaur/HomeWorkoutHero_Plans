@@ -22,6 +22,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "easy": true,
       "file": "plans/dont-be-so-stiff/plan.json",
       "cover": null,
       "preview": [
@@ -88,6 +89,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "easy": false,
       "file": "plans/reduction-endurance/plan.json",
       "cover": null,
       "preview": [
@@ -156,6 +158,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "easy": false,
       "file": "plans/reduction-for-beginners/plan.json",
       "cover": null,
       "preview": [
@@ -232,6 +235,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "easy": false,
       "file": "plans/stay-active-20-minutes-a-day/plan.json",
       "cover": null,
       "preview": [
@@ -306,6 +310,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "easy": false,
       "file": "plans/strong-core-back/plan.json",
       "cover": null,
       "preview": [

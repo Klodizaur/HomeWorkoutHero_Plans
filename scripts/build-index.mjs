@@ -10,7 +10,8 @@
  *
  * A plan is a folder, plans/<slug>/, holding:
  *   plan.json   the file the app exports (Plans → ⋯ → Export). Read as-is.
- *   info.json   what the file doesn't say: a short summary, creator credits, date.
+ *   info.json   what the file doesn't say: a short summary, creator credits, date,
+ *               and "easy": true for a gentle plan the app offers for Take it easy.
  *   cover.jpg   optional cover image (.jpg, .jpeg, .png or .webp). A plan
  *               exported with a cover carries it inside plan.json; when there's
  *               no cover file, that one is saved here as cover.<ext>. Without
@@ -108,6 +109,7 @@ function checkInfo(slug, info) {
     }
   }
   if (typeof info.added !== 'string' || !DATE.test(info.added)) fail(slug, 'info.json needs added: "YYYY-MM-DD"');
+  if (info.easy !== undefined && typeof info.easy !== 'boolean') fail(slug, 'info.json easy must be true or false');
   return info;
 }
 
@@ -186,6 +188,8 @@ for (const slug of slugs) {
     credits: info.credits.map(c => ({ name: c.name.trim(), url: c.url })),
     author: typeof info.author === 'string' && info.author.trim() ? info.author.trim() : null,
     added: info.added,
+    // Gentle enough for the app's Take it easy days.
+    easy: info.easy === true,
     file: `plans/${slug}/plan.json`,
     cover: cover ? `plans/${slug}/${cover}` : null,
     ...stats(plan),

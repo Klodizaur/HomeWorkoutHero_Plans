@@ -44,6 +44,10 @@ days, videos, length and tags — is read from `plan.json` itself.
 
    **Credit every channel whose videos the plan uses.** The videos stay on
    their creators' channels; the plan only links to them.
+
+   Add `"easy": true` to a gentle plan (stretching, mobility, walks). The
+   app offers those first when someone picks **Take it easy** for a few
+   lighter days.
 4. Covers: a plan you exported with a cover brings it along inside
    `plan.json`, and it's saved as `cover.<ext>` for you. Or add your own
    `cover.jpg` (or `.png` / `.webp`, under 1.5 MB). With neither, the plan's
