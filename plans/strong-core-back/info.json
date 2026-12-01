@@ -14,5 +14,15 @@
     }
   ],
   "author": "Home Workout Hero",
-  "added": "2026-10-15"
+  "added": "2026-10-15",
+  "level": "intermediate",
+  "focus": [
+    "core",
+    "back"
+  ],
+  "noEquipment": true,
+  "languages": [
+    "en"
+  ],
+  "categories": ["strength"]
 }

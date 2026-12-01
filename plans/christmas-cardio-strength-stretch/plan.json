@@ -1,0 +1,394 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-12-01T18:09:12.604Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Christmas Cardio, Strength & Stretch: 4 Weeks",
+      "category": null,
+      "description": "Four weeks of low-impact Christmas workouts, with three sessions a week. Each week pairs a festive walk or dance with strength work and a gentler stretch, yoga or Pilates session. Sessions run 20–31 minutes. Week 3 opens with a Christmas music timer for Japanese interval walking: walk in place and alternate easy and brisk paces as cued. Use light dumbbells for the weighted sessions and a mat for floor work. Take smaller steps or slow the pace when you need to.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "20-Minute Christmas Walk at Home Workout | Festive Low Impact Cardio",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "jTN3Mu-Y1NQ",
+              "externalUrl": "https://www.youtube.com/watch?v=jTN3Mu-Y1NQ",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "20-Minute Christmas Walk at Home Workout | Festive Low Impact Cardio",
+              "durationSeconds": 1381,
+              "description": "Celebrate the holiday season with this 20-Minute Christmas Walk at Home Workout! This festive, low-impact cardio workout is a great way to get your steps in, boost your energy, and stay active during the holidays.\n\nWhether you're exercising before the holiday festivities or simply want to fit some movement into your day, grab a little space at home and join me for 20 minutes of Christmas cheer!\n\nType: Cardio\nLevel: Intermediate \nBPM: 127-130 BPM\nDuration: 20 minutes\nSteps: 2377 steps\nFormat: 30 second moves\nEquipment: No equipment\n\nSubscribe to Improved Health for more at-home walking workouts, low-impact cardio, strength training and fitness programs designed especially for adults over 50 and older adults.\n\n00:00 Intro\n00:03 Workout\n20:00 Stretching\n22.45 Ending Words\n\n#ChristmasWorkout #WalkAtHome #ChristmasWalk #LowImpactWorkout #WalkingWorkout\n\nIf you wish to donate to keep the channel going, you can donate here: \nDonate through Paypal:  PayPal.Me/JulesImprovedHealth\nDonate through Patreon: https://www.patreon.com/user?u=79935482\n\nThank you so much for all of your support.  Wishing you improved health,\nJules\n\n**IMPORTANT HEALTH & SAFETY DISCLAIMER**\n\nThe workouts and information provided by Improved Health are intended for general educational and fitness purposes only. They are not a substitute for professional medical advice, diagnosis, or treatment.\n\nAlways consult your physician or qualified healthcare provider before beginning any new exercise program, particularly if you have an existing medical condition, injury, balance concerns, or other health limitations.\n\nBy choosing to participate in these workouts, you acknowledge that physical exercise involves inherent risks, including the possibility of injury. You are responsible for assessing your own fitness level, physical abilities, and health limitations before participating. Exercise at your own pace, modify movements as needed, and never push beyond your comfort level.\n\nEnsure you have a safe, clear exercise space and appropriate footwear. If using a chair for support, make sure it is stable and secure. Follow any modifications provided and use additional support when necessary.\n\nStop exercising immediately if you experience pain, dizziness, unusual shortness of breath, chest discomfort, or any other concerning symptoms, and seek medical advice as appropriate.\n\nImproved Health, its creator, and contributors assume no responsibility or liability for injuries, losses, or damages arising from participation in these workouts or reliance on the information provided, to the extent permitted by applicable law.\n\nBy participating, you voluntarily accept the risks associated with physical activity and take responsibility for your own health and safety.\n\nThank you for exercising with Improved Health!",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "Walking",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate",
+              "channelName": "Improved Health",
+              "channelUrl": "https://www.youtube.com/@ImprovedHealth"
+            }
+          ]
+        },
+        {
+          "name": "20-MINUTE HOLIDAY WORKOUT / FULL-BODY SCULPTING / LIGHT WEIGHTS / NO JUMPING / NO FLOOR WORK",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "fH69AZjDBPU",
+              "externalUrl": "https://www.youtube.com/watch?v=fH69AZjDBPU",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "20-MINUTE HOLIDAY WORKOUT / FULL-BODY SCULPTING / LIGHT WEIGHTS / NO JUMPING / NO FLOOR WORK",
+              "durationSeconds": 1322,
+              "description": "MERRY CHRISTMAS AND HAPPY HOLIDAYS!! Join us for this fun, festive holiday workout...\n\n20-MINUTE HOLIDAY WORKOUT / FULL-BODY SCULPTING / LIGHT WEIGHTS / NO JUMPING / LOW IMPACT / NO FLOOR WORK / ALL STANDING\n\nFind us on INSTAGRAM: https://www.instagram.com/rcfitness.official/ \n\nJoin our Private FACEBOOK group: https://www.facebook.com/groups/192596038490527/ \n\n*Disclaimer: Participation in any physical exercise program is strictly voluntary and will include activities that may cause physical harm. Consult with a physician before undertaking any physical exercise program. With participation in any R/C Fitness programming, you are releasing RC Fitness and any of its agents, from all liability, costs and damages which could arise from participation in this program. You also agree to accept all financial responsibility for any medical or legal expenses that are incurred due to your participation in the programming. Please cease activity if you feel nauseated, short of breath, lightheaded, etc.",
+              "equipment": [],
+              "trainingType": [
+                "No Jumping"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all",
+              "channelName": "RC Fitness Official",
+              "channelUrl": "https://www.youtube.com/@RCFitnessOfficial"
+            }
+          ]
+        },
+        {
+          "name": "15-Min Beginner Christmas Workout + Stretch | Low Impact & Festive Fun!",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "o_Bd0unVcds",
+              "externalUrl": "https://www.youtube.com/watch?v=o_Bd0unVcds",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "15-Min Beginner Christmas Workout + Stretch | Low Impact & Festive Fun!",
+              "durationSeconds": 1211,
+              "description": "Get moving this holiday season with this 15-Min Beginner Christmas Workout + 5-Min Stretch! This low impact, beginner-friendly routine is perfect for anyone looking to stay active, boost energy, and enjoy festive movement without any jumping. No equipment needed!\n\nWe’ll warm up, follow a fun Christmas-themed workout, and finish with a relaxing stretch to release tension and leave you feeling refreshed. Great for beginners, seniors, or anyone wanting a gentle, joyful holiday workout at home. Today's workout is a beginner level workout with moves changing every 30 seconds. \n\n🎄 What to expect:\n• 15 minutes of low-impact Christmas exercises\n• 5-minute guided stretch\n• All-standing, beginner-friendly moves\n• No equipment, no jumping\n• Easy pace with holiday vibes\n\nPerfect for staying active during the holidays, supporting weight loss, improving mobility, and lifting your mood!\n\nLet’s move, feel good, and celebrate the season together! 🎅✨\n\n#christmasworkout #christmaswalk #lowimpactworkout \n\nDon’t forget to like, subscribe, and join me for more holiday workouts!\n\n💡 Tip: Pair this workout with healthy eating habits and consistency for the best results.\n\n00:00 Walking Workout\n15:00 Stretching\n19:55 Ending Words\n\nIf you enjoyed the workout, please hit the like button (thumbs up) and write a comment!  \n\nIf you wish to donate to help support the channel, you can donate here: \nPaypal: PayPal.Me/JulesImprovedHealth\nPatreon: https://www.patreon.com/user?u=79935482\n\nThank you so much for all of your support.  Wishing you improved health,\nJules\n\n**IMPORTANT HEALTH & SAFETY DISCLAIMER**\n\nThe workouts and information provided by Improved Health are intended for general educational and fitness purposes only. They are not a substitute for professional medical advice, diagnosis, or treatment.\n\nAlways consult your physician or qualified healthcare provider before beginning any new exercise program, particularly if you have an existing medical condition, injury, balance concerns, or other health limitations.\n\nBy choosing to participate in these workouts, you acknowledge that physical exercise involves inherent risks, including the possibility of injury. You are responsible for assessing your own fitness level, physical abilities, and health limitations before participating. Exercise at your own pace, modify movements as needed, and never push beyond your comfort level.\n\nEnsure you have a safe, clear exercise space and appropriate footwear. If using a chair for support, make sure it is stable and secure. Follow any modifications provided and use additional support when necessary.\n\nStop exercising immediately if you experience pain, dizziness, unusual shortness of breath, chest discomfort, or any other concerning symptoms, and seek medical advice as appropriate.\n\nImproved Health, its creator, and contributors assume no responsibility or liability for injuries, losses, or damages arising from participation in these workouts or reliance on the information provided, to the extent permitted by applicable law.\n\nBy participating, you voluntarily accept the risks associated with physical activity and take responsibility for your own health and safety.\n\nThank you for exercising with Improved Health",
+              "equipment": [],
+              "trainingType": [
+                "Stretching",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "beginner",
+              "channelName": "Improved Health",
+              "channelUrl": "https://www.youtube.com/@ImprovedHealth"
+            }
+          ]
+        },
+        {
+          "name": "30 Min CHRISTMAS WALK & DANCE TO THE BEAT 🎄Fun Low Impact for All Levels",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "fcXbL8JMTIw",
+              "externalUrl": "https://www.youtube.com/watch?v=fcXbL8JMTIw",
+              "externalPlaylistId": "PLDDK5GauUxwQ",
+              "externalPlaylistTitle": "Christmas Dance Party: All Levels",
+              "channelName": "Glowwithalexandra",
+              "channelUrl": "https://www.youtube.com/@Glowwithalexandra",
+              "title": "30 Min CHRISTMAS WALK & DANCE TO THE BEAT 🎄Fun Low Impact for All Levels",
+              "durationSeconds": 1825,
+              "description": "🎄❤️ LET’S WALK INTO THE CHRISTMAS SPIRIT TOGETHER! ✨\n\nWho’s ready for a little Christmas magic? 🎅🏼\n\nJoin me for this 30 MIN CHRISTMAS WALKING WORKOUT filled with cozy Christmas music, fun moves and lots of good vibes! 🎶❤️\n\nWe’ll switch moves every 30 seconds, with easy-to-follow walking exercises and little walking breaks in between. Everything is low impact, with no jumping and no equipment needed!\n\nI’ll also show you a little preview of the next move during the last 3–4 seconds, so you always know what’s coming next! 💕\n\nJust follow the beat, walk at your own pace and enjoy the music. Don’t worry about getting every move perfect – we’re here to move, smile and have a good time together! 🥰\n\n🎄 WHAT TO EXPECT:\n✨ 30 Minute Indoor Walking Workout\n👟 New Move Every 30 Seconds\n👀 Next Move Preview\n🎶 Fun & Easy-to-Follow Moves to the Beat\n❤️ Low Impact & No Jumping\n🚶‍♀️ Walking Breaks In Between\n🏠 No Equipment Needed\n🎅🏼 Cozy Christmas Music & Holiday Vibes\n\nWhether you want to get your steps in, burn some calories or simply enjoy a little festive movement at home, I hope this Christmas Walk brings a big smile to your face! ❤️\n\nIf you enjoyed it, I’d love it if you subscribed to my channel and shared this workout with someone who might enjoy it too. Your support truly means so much to me! 🥹💕\n\nWishing you all a beautiful Christmas season filled with love, joy and happiness! Sending you a big hug, wherever you are! 🎄❤️\n\n💕 KEEP WALKING WITH ME:\n\n👟 40 MIN – 5000 STEPS Walking Workout:\n\nhttps://youtu.be/c2oujyKU3PA?is=W3NbTFvDr-pOXkSE\n\n❤️ Subscribe to Glow with Alexandra:\nhttps://www.youtube.com/@Glowwithalexandra\n\nSending you lots of love,\nAlexandra ❤️\n\n#christmas #christmasworkout #walkathome #indoorwalking #stepschallenge #walkingworkout #lowimpactworkout  #Glowwithalexandra #lowimpactworkout #lowimpactcardio #danceworkout #walkanddance #beginners #beginnerfriendly",
+              "equipment": [],
+              "trainingType": [
+                "Dance",
+                "No Jumping",
+                "Walking",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Holiday Workout 🎄 12 Days of Christmas Strength Ladder Exercises 🧑‍🎄",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "JqxBAMpVE3Q",
+              "externalUrl": "https://www.youtube.com/watch?v=JqxBAMpVE3Q",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "Holiday Workout 🎄 12 Days of Christmas Strength Ladder Exercises 🧑‍🎄",
+              "durationSeconds": 1564,
+              "description": "Let's get in the holiday spirit with this fun total body strength workout inspired by the 12 Days of Christmas. It's a ladder style workout with 12 exercises working our way up to the full pattern. And it's to the beat of Christmas music! Full warm up and cool down are also included.\n1. overhead press\n2. 90 shoulder raise\n3. squats\n4. bicep curls\n5. tricep kickbacks\n6. rows\n7. deadlifts\n8. alt step back or lunges\n9. step out stars\n10. side leg lifts\n11. heel raises\n12. high Vs\n\nI'm using a set of 5 pound weights for this workout. Start lighter or have a few sets on hand if you are unsure what to use. Because this workout is non-stop there isn't time to switch weights, but you can always pause and take a break if you need to.\nHappy Holidays to you and your family!\n\nLink to Medicare company CoverRight that I'm proud to partner with:\nhttps://b2b.coverright.com/seniorshape\n\nThank you to Halara for providing my cute & comfortable activewear\nCoupon code: 15fitness to enjoy 15% off on full-priced items\nWhat I'm wearing:\nSoftlyZero™ Plush Half Zip Long Sleeve Thumb Hole Cropped Golf Sports Top\nhttp://halara.link/s/141EiSyNIT\nColor：White\nSize：M\nSoCinched High Waisted Tummy Control Side Pocket Shaping Training UltraSculpt Leggings\nhttp://halara.link/s/12kFrp2f5Q\nColor：Evening Red  Size：S\n\nMore products that I use and/or recommend:\nhttps://www.amazon.com/shop/seniorshapefitness\nas an Amazon associate/influencer I earn from qualifying purchases \n\nhttps://www.seniorshape.com\nhttps://www.instagram.com/seniorshape/\nhttps://www.facebook.com/SeniorShapefitness/\n\nstanding workout, beginner workout for women, strength exercises for beginners, workout at home, holiday workout for beginners standing, full body workout at home, 30 minute workout, workout for beginners, strength building workout, senior shape, silver sneakers, senior fitness, weight loss workout, workout at home, low impact workout, standing, exercises to lose belly fat, strength workout, workout with light weights, exercise for beginners, Christmas workout",
+              "equipment": [],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate",
+              "channelName": "SeniorShape Fitness",
+              "channelUrl": "https://www.youtube.com/@SeniorShapeFitness"
+            }
+          ]
+        },
+        {
+          "name": "25-Minute Christmas Stretch Yoga 🎄 | Cozy Full Body Practice on Your Back",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "7g4n_TC67Zw",
+              "externalUrl": "https://www.youtube.com/watch?v=7g4n_TC67Zw",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "25-Minute Christmas Stretch Yoga 🎄 | Cozy Full Body Practice on Your Back",
+              "durationSeconds": 1450,
+              "description": "This 25-minute Christmas stretch yoga practice is a cozy, full-body class done entirely on your back, designed to help you relax, unwind, and feel at ease during the holiday season.\n\nPerfect to do solo or with family and friends, this gentle practice invites you to slow down, release tension, and enjoy a peaceful moment together. Filmed for Christmas Day, but soothing and supportive any time of year.\n\n🧘‍♀️ All levels welcome\n🎄 Cozy, gentle holiday vibes\n✨ Great for rest, recovery, and relaxation",
+              "equipment": [],
+              "trainingType": [
+                "Yoga",
+                "Stretching",
+                "Body & Mind"
+              ],
+              "bodyParts": [
+                "full_body",
+                "back"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all",
+              "channelName": "Little Ocean Yoga",
+              "channelUrl": "https://www.youtube.com/@littleoceanyoga"
+            }
+          ]
+        },
+        {
+          "name": "30 Min Japanese Walking at Home | Music Timer⌛️ | Christmas Mix🎄 | Walking Only👣",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "JhIPCbxH67k",
+              "externalUrl": "https://www.youtube.com/watch?v=JhIPCbxH67k",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "30 Min Japanese Walking at Home | Music Timer⌛️ | Christmas Mix🎄 | Walking Only👣",
+              "durationSeconds": 1823,
+              "description": "30 minutes of Japanese Walking at home with an original Christmas mix. 🎄\nJust walk in place. No complicated moves.\n\nFollow a Japanese interval walking method backed by research.\nWalk at an easy pace for 3 minutes, then pick up the pace for 3 minutes.\nPut on Netflix or catch a game and let the music cue each change.\n\n-----------------------------------\n🏠 *ABOUT THIS WORKOUT*\n-----------------------------------\n✅ Duration: 30 minutes\n✅ Format: 3 min SLOW + 3 min FAST × 5 sets\n✅ Method: Japanese 3×3 interval walking\n✅ Music Tempo: 110 BPM SLOW ↔ 155 BPM FAST\n✅ Music: CHRISTMAS MIX (all original music by VITA MUSIC)\n✅ Designed for walking at home and marching in place\n\nYou can also use the timer for an outdoor walk, a treadmill or walking pad session, or light movement on a mini trampoline. The fast tracks are paced for marching in place and may feel quick outdoors. Use the SLOW / FAST changes as cues and walk at a pace that feels comfortable.\n\n-----------------------------------\n⏱️ *CHAPTERS*\n-----------------------------------\n0:00 Intro & Get Ready\n0:10 SLOW WALK (Set 1-1)\n3:10 FAST WALK (Set 1-2)\n6:10 SLOW WALK (Set 2-1)\n9:10 FAST WALK (Set 2-2)\n12:10 SLOW WALK (Set 3-1)\n15:10 FAST WALK (Set 3-2)\n18:10 SLOW WALK (Set 4-1)\n21:10 FAST WALK (Set 4-2)\n24:10 SLOW WALK (Set 5-1)\n27:10 FAST WALK (Set 5-2)\n30:10 DONE! Merry Christmas! 🎄\n\n-----------------------------------\n🎶 *CHRISTMAS MIX*\n-----------------------------------\nThe mix opens with disco pop, then takes you through playful country, warm soul, and bright electronic grooves. There’s a little holiday humor in the mix, too.\n\nWhat kind of music would you like to walk to next? Leave a request in the comments!\n\nWe release select tracks from our videos on Spotify, Apple Music, YouTube Music, and more.\n🔗 https://hyperfollow.com/vitamusic\n\n-----------------------------------\n⚠️ *PLEASE NOTE*\n-----------------------------------\n• If you have a medical condition or an injury, talk to your doctor before starting.\n• The music tempo and the movements shown on screen are guides. Move at a pace that feels comfortable for you.\n• If you feel tired, feel free to slow down or take a break. If you feel dizzy, unwell, or in pain, it's best to stop and rest.\n\n-----------------------------------\n🔔 *SUBSCRIBE*\n-----------------------------------\nOriginal music. Simple steps. A little motivation for your day.\nSubscribe for more walking workouts and music timers from VITA MUSIC.\n\nhttps://www.youtube.com/@vitamusic_ch",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all",
+              "channelName": "VITA MUSIC - Wellness Timer",
+              "channelUrl": "https://www.youtube.com/@vitamusic_ch"
+            }
+          ]
+        },
+        {
+          "name": "25MIN Holiday HIIT // Low Impact Workout with Dumbbells",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "H0hNzgv17cc",
+              "externalUrl": "https://www.youtube.com/watch?v=H0hNzgv17cc",
+              "externalPlaylistId": "PLQvNnxRXrhJg",
+              "externalPlaylistTitle": "Advanced Christmas Strength & Conditioning",
+              "channelName": "Heather Robertson",
+              "channelUrl": "https://www.youtube.com/@Heatherrobertsoncom",
+              "title": "25MIN Holiday HIIT // Low Impact Workout with Dumbbells",
+              "durationSeconds": 1783,
+              "description": "It's a busy time of year filled with holiday events, family, friends and mama Sue's delicious Christmas fudge! But there's always time to squeeze in a quick workout so that you are feeling energized, strong and ready to tackle the season. Today's LOW IMPACT HIIT workout is the perfect way to get in a full body workout in a short amount of time so you can get back to all the holiday magic 🎄🧑🎄 Let's make it happen team!\n\n💪🏻 Join the app: https://www.heatherrobertson.com\n\n🌎 Community forum: https://www.facebook.com/groups/HeatherRobertsonForum\n📱 Follow on Instagram & TikTok for recipes, tips & more:  \n https://www.instagram.com/heatherrobertsoncom\n https://www.tiktok.com/@heatherrobertsoncom \n\nEquipment Needed //\nExercise Mat\nDumbbells: Light (5-8lbs) Medium (10-15lbs)\n\nShop Equipment on My Amazon Storefronts: \n(US) https://www.amazon.com/shop/heatherrobertson\n(CA) https://www.amazon.ca/shop/heatherrobertson\n(UK) https://www.amazon.co.uk/shop/heatherrobertson\n\nWorkout Breakdown:\nWarm Up\nCircuit One (40s work + 20s rest x2 rounds)\n Lunge & Front Raise\n Push Up & Toe Tap\n Squat & Twist\n Single Leg Deadlift\n Cross & Press\n Cross Punch Combo\n \nCircuit Two (40s work + 20s rest x2 rounds)\n Lunge, Press & Drive (R)\n Lunge, Press & Drive (L)\n Inchworm Climber\n Crunch & Punch\n Curtsy & Curl\n Squat Jack\n \nCool Down & Stretch\n\nWhere I download my Music *Try it FREE for 30 days*\nhttp://share.epidemicsound.com/zj9WV\n\nL I N K S\n\nWebsite: http://www.heatherrobertson.com\nInstagram: http://www.instagram.com/heatherrobertsoncom\nFacebook: http://www.facebook.com/heatherrobertsoncom\nTikTok: https://www.tiktok.com/@heatherrobertsoncom \nPinterest: https://www.pinterest.com/heatherrobertsoncom\n______________________________ \n\nD I S C L A I M E R\n\nThis is my own personal workout and may not be suited for you. It is strongly recommended that you consult with your physician before beginning any exercise program. By engaging in this exercise or exercise program, you agree that you do so at your own risk.\n\n______________________________ \n\nThanks for watching! \n\n❤ Heather",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "HIIT",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "25 MIN GENTLE PILATES | at-home Pilates workout with Christmas music | beginner friendly",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "6PyL4JrRyrY",
+              "externalUrl": "https://www.youtube.com/watch?v=6PyL4JrRyrY",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "25 MIN GENTLE PILATES | at-home Pilates workout with Christmas music | beginner friendly",
+              "durationSeconds": 1575,
+              "description": "Hello everyone 💕\n\nToday I am bringing you a gentle Pilates workout with Christmas music! 🎄since this is the week of Christmas where everyone likes to relax a bit and indulge I thought I’d make our workout a little easier today ☺️\n\nWe will be working our full body today, with lots of stretching to elongate our muscles, increase flexibility and boost mobility, while also adding in strengthening exercises to help build muscle and tone your body!\n\nI hope you like the workout - let me know how you get on ❤️\n\nBeth x\n\n\nMusic - epidemic sound\n\n#pilatesworkout #pilates #athomeworkout #fullbodypilates #beginnerpilates #fullbodyworkout",
+              "equipment": [],
+              "trainingType": [
+                "Pilates"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "low",
+              "level": "beginner",
+              "channelName": "Sculpt with Beth",
+              "channelUrl": "https://www.youtube.com/@sculpt.withbeth"
+            }
+          ]
+        },
+        {
+          "name": "🎄25 Min CHRISTMAS DANCE WORKOUT🎄DANCE CARDIO AEROBICS for WEIGHT LOSS🎄KNEE FRIENDLY🎄NO JUMPING🎄",
+          "sequenceOrder": 9,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "pGZ8gVpCPSo",
+              "externalUrl": "https://www.youtube.com/watch?v=pGZ8gVpCPSo",
+              "externalPlaylistId": "PLDDK5GauUxwQ",
+              "externalPlaylistTitle": "Christmas Dance Party: All Levels",
+              "channelName": "BurpeeGirl",
+              "channelUrl": "https://www.youtube.com/@BurpeeGirlLiss",
+              "title": "🎄25 Min CHRISTMAS DANCE WORKOUT🎄DANCE CARDIO AEROBICS for WEIGHT LOSS🎄KNEE FRIENDLY🎄NO JUMPING🎄",
+              "durationSeconds": 1742,
+              "description": "🎅Let's get into the holiday spirit with this fun Christmas Dance Workout! It’s all standing, low impact & completely knee friendly!🪩\nStanding Workout For Weight Loss - No Talking, No Jumping, No Equipment\n #christmasworkout  #dancecardio #christmasmusic \n\n📈Workout Breakdown:\nTime: 25 minutes + cooldown\nFormat: 30 sec work/ 10 sec rest - 4 Rounds\nCalorie Burn: 250 - 300 calories\nFeatures: All standing, no jumping, no repeat\n\n✨ Support My Channel:\nDONATE to support MY CHANNEL: https://paypal.me/burpeegirl\n\n🎁 JOIN the Channel for Exclusive Perks:\nhttps://www.youtube.com/channel/UCBjkIxM3xOuq9H9eFgZASBw/join\n\n🛒My Amazon Storefront: https://www.amazon.com/shop/burpeegirl\n\n🔔More from BurpeeGirl:\nSUBSCRIBE to BURPEEGIRL: https://bit.ly/SubscribeBurpeeGirl\nSUBSCRIBE to BURPEEGIRL SHORT WORKOUTS: https://bit.ly/SubscribeBurpeeGirlShorts\nSUBSCRIBE to BURPEEGIRL CLIPS: https://bit.ly/SubscribeBurpeeGirlClips\n\n🔗Connect with Me:\n🟢Find me on WhatsApp:\nhttps://whatsapp.com/channel/0029VbAQzAFBKfhvwplyxc3k\n🔴Find me on INSTAGRAM: https://www.instagram.com/burpeegirl_liss/\n🔵Find me on FACEBOOK: https://www.facebook.com/BurpeeGirl-108881671406011\n🎵Find me on TIK TOK: https://www.tiktok.com/@burpeegirl?is_from_webapp=1&sender_device=pc\n📢BurpeeGirl Fit Group: https://www.facebook.com/groups/123059816562274\n\n🔍Check out these resources:\n🎵🎧🔊MY MUSIC (30 days free): https://www.epidemicsound.com/referral/sjdx65/\n⏱️🏋️‍♀️🎥MY TIMER & PROGRESS BAR: https://www.youtube.com/c/DarGolan/videos\n💼📮✉️MY MAIL (for business inquires): burpeegirl.liss@gmail.com \n\n📚 Useful Playlists:\n\nMore Cardio to the Beat:\nhttps://youtube.com/playlist?list=PLoeVbeU5Lfqr25Gg73GSbv3P93KdjK0XA\n\nMore Diet Dance Workouts:\nhttps://youtube.com/playlist?list=PLoeVbeU5LfqoB_anqe7FHrq5KGITm-7D6&si=QL34X0xW_pguyXTJ\n\nMore LISS Cardio Workouts\nhttps://www.youtube.com/playlist?list=PLoeVbeU5LfqprNFuFwxIKUhE9O7DDgcFH\n\nMore MISS Cardio Workouts:\nhttps://youtube.com/playlist?list=PLoeVbeU5Lfqp5Cg3Ly0mfZQddP8zQRvDx\n\nMore FUN DANCE CARDIO AEROBICS:\nhttps://youtube.com/playlist?list=PLoeVbeU5LfqrpLTGlCzuFrPzi6A7rr8O2&si=7IFzUgVfzYWz3aEe\n\nMore DANCE CARDIO WORKOUTS:\nhttps://youtube.com/playlist?list=PLoeVbeU5Lfqr5oF2-cKrflMam6sNVHgso&si=uqHoIxD3QFy2KB5Y\n\nMore Knee Friendly Workouts:\nhttps://youtube.com/playlist?list=PLoeVbeU5LfqrxwxZsrKgkZ69a447SWPZv\n\nMore Steady State Cardio Workouts:\nhttps://youtube.com/playlist?list=PLoeVbeU5LfqrUcaZAcuUA0aKgzbohfTTn \n\nMore Fast Walking for Weight Loss Workouts:\nhttps://www.youtube.com/playlist?list=PLoeVbeU5LfqpQ4ty_nB28lNzIPfstc20k\n\nMore Standing Abs Workouts:\nhttps://youtube.com/playlist?list=PLoeVbeU5Lfqq70NLVdj-UW43zgs5DxApJ\n\n\nD I S C L A I M E R: \nThis workout is designed for general fitness and may not be suitable for everyone. Listen to your body and modify exercises as needed. If you have any health concerns or injuries, check with your doctor before starting. Stay safe and focus on your health!❤️\n\n🎄25 Min CHRISTMAS DANCE WORKOUT🎄DANCE CARDIO AEROBICS for WEIGHT LOSS🎄KNEE FRIENDLY🎄NO JUMPING🎄\n\n#dancecardio #aerobicsworkout #cardioaerobics \n#fitnessfun, #sweatsession, #cardiodanceparty, #dancefit, #workoutmotivation, #fitnessgoals, #healthylifestyle, #weightlossjourney, #homeworkouts, #noequipmentneeded, #getmoving, #feeltheburn, #fitnessinspiration, #stayactive, #healthyhabits, #exerciseeveryday, #fatburning #lowimpact #kneefriendly \n\ncardio dance workout, dance cardio workout, cardio dance, dance cardio, cardio workout dance, cardio dance fitness, step workout cardio dance fitness, dance cardio workout at home, cardio zumba dance workout, cardio dance, dance cardio workout, diet dance cardio, cardio dance workout at home, dance cardio, dance workout cardio, cardio dance workout for beginners, cardio dance, cardio workout, cardio workout at home dance, latin cardio dance workout, 30 minute dance cardio workout, cardio dance, dance cardio workout to lose belly fat, cardio dance music, zumba, zumba dance, zumba class, cardio aerobics, zumba aerobics, we love dance, lose 3-5kg, exercise to lose belly fat, aerobic dance, beginner dance workout",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "Dance",
+                "Aerobics",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "🎄TONE YOUR CORE & ARMS 26 MINUTES | Christmas Pilates Strength Workout with light dumbbells",
+          "sequenceOrder": 10,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "y1hfG1P6Q-k",
+              "externalUrl": "https://www.youtube.com/watch?v=y1hfG1P6Q-k",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "🎄TONE YOUR CORE & ARMS 26 MINUTES | Christmas Pilates Strength Workout with light dumbbells",
+              "durationSeconds": 1586,
+              "description": "Get into the festive spirit while strengthening and toning your body with this 26-minute Christmas Pilates Core & Arms workout 🎄✨\n\nThis all-floor Pilates session focuses on sculpting the abs, waist, arms, and shoulders using wrist weights for added resistance (or light hand weights if you prefer). Expect controlled, low-impact movements that build strength, improve posture, and create a deep, satisfying burn all without standing up.\n\nPerfect for cosy holiday workouts, this class helps you stay consistent while feeling strong, centred, and energised during the festive season.\n\n✨ Equipment:\nWrist weights\nor light hand weights (0.5g to 1kg suggested)\nMat\n\n✨ What You’ll Get From This Workout:\nStronger, toned arms and shoulders\nDeep core and waist engagement\nImproved posture and upper-body control\nLow-impact, joint-friendly movement\nA festive Pilates burn you’ll love 🎄\n\nThis workout is ideal for days when you want something effective, grounding, and easy to fit into your holiday schedule.\n\n🗓️ Download your FREE weekly workout schedules! Transform your POSTURE & physique ► \nhttps://www.posturetonic.com/weekly-schedule-1\n\n🤎 Using BAHE Pilates equipment\nYou can use my affiliate code for a discount: POSTURETONIC\n\n❤️💬🔔 SUBSCRIBE to my channel for weekly uploads ► https://www.youtube.com/posturetonic\n\n🌐 My website + weekly blog ► \nwww.posturetonic.com\n\n💌 Let's be friends ► \nIG: https://www.instagram.com/posturetonic/\nTIK TOK: https://www.tiktok.com/@posturetonic\n\n🤝 Business enquiries or collaborations ► \ncontact@posturetonic.com\n\n🫶 YouTube Membership ► Join this channel to get access to extra perks:\nhttps://www.youtube.com/channel/UCYz8py6ayo0veMzZwQI9djw/join\n\nMusic:  Epidemic Sound ► \nhttps://www.epidemicsound.com/referral/phougf\n\nDisclaimer:\nTo avoid any injuries or harm, make sure you check your health with your doctor before exercising. This channel offers health and fitness information. You should not rely on this information as a substitute for, nor does it replace, professional medical advice, diagnosis, or treatment. By performing any fitness exercises without supervision like with this video, you are performing them at your own risk. See a fitness professional to give you advice on your exercise form. Posture Tonic will not be responsible or liable for any injury or harm you sustain as a result of this video.\n\n___________________________________________________________________________\nFree Home Workouts, Free home workout, Transformational results with consistency, Free weekly schedule, Full body Pilates, Quick Fitness Routines 15-45 Minutes long, All Levels Fitness and Pilates, workout for everybody, Home Gym Equipment Substitutes, Build Strength at Home, Pilates, Yoga, Movement, Stretching, Free Pilates class, Build lean muscles at home, Flexibility Exercises for Beginners to Advanced, Increase mobility and flexibility, Improve posture, Versatile Home Workout Routines,\nStrength and Flexibility Workouts, Free 20 min 30 min 45 min Pilates home workout, At home workout, Pilates Strength",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength",
+                "Pilates"
+              ],
+              "bodyParts": [
+                "core",
+                "arms"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all",
+              "channelName": "Posture Tonic by Jacinta Brown",
+              "channelUrl": "https://www.youtube.com/@PostureTonic"
+            }
+          ]
+        },
+        {
+          "name": "20 Min PILATES YOGA WORKOUT + Christmas Music | Full Body Strengthen & Stretch | Relaxation",
+          "sequenceOrder": 11,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "vyq3SoJh0Us",
+              "externalUrl": "https://www.youtube.com/watch?v=vyq3SoJh0Us",
+              "externalPlaylistId": "PLJXJ2eW7SwFU",
+              "externalPlaylistTitle": "Christmas Cardio, Strength & Stretch",
+              "title": "20 Min PILATES YOGA WORKOUT + Christmas Music | Full Body Strengthen & Stretch | Relaxation",
+              "durationSeconds": 1216,
+              "description": "Strengthen and stretch your full body with this 20 min workout and enjoy the christmas music in the background! Happy Holidays❤️\n\nTO SHOW YOUR SUPPORT🤍\nYouTube Membership: Join this channel to get access to extra perks:\nhttps://www.youtube.com/channel/UC6TSBn2RAx036n04GaN6McA/join\n\n❀Full Body Workout\n❀Time: 40 sec on/ 10 sec rest\n\n❀ My Supplements: https://www.esn.com (Code: \"ELENI\")\n❀ My Amazon Storefront: https://www.amazon.de/shop/elenifit\n❀ Music:  https://www.epidemicsound.com\n\n❀ Don’t forget to Subscribe and turn on notifications so that you don’t miss any Workouts, Community Updates or Surprises:\nhttps://www.youtube.com/channel/UC6TSBn2RAx036n04GaN6McA\n\n❀Join the Community:\nFitness Channel\nInstagram:  http://instagram.com/eleni.fit_\n\nDISCLAIMER\nIf you are new to exercise, you should understand that there is the possibility of physical injury. Please notice that if you performing any exercise or program, you agree that you do so at your own risk. This channel offers health, fitness and nutritional information and is not intended to be a substitute for professional medical advice, diagnosis or treatment.",
+              "equipment": [],
+              "trainingType": [
+                "Body & Mind",
+                "Strength",
+                "Yoga",
+                "Pilates",
+                "Stretching"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "all",
+              "channelName": "Eleni Fit",
+              "channelUrl": "https://www.youtube.com/@EleniFit"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "en": "Six indoor walking workouts with growwithjo, from easy low-impact walks to longer 32-minute sessions, plus a 90s dance-party walk.",
+    "pl": "Sześć domowych marszów z growwithjo, od spokojnych marszów bez skakania do dłuższych 32-minutowych sesji, plus marsz z imprezą w stylu lat 90."
+  },
+  "credits": [
+    {
+      "name": "growwithjo",
+      "url": "https://www.youtube.com/@growwithjo"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-12-01",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "noEquipment": true,
+  "noJumping": true,
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "low-impact",
+    "cardio"
+  ]
+}

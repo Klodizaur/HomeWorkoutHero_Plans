@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "en": "Move and play along with Mario, the Ninja Turtles, Moana, Elsa, Encanto and the Minions: short yoga, dance and walking adventures for kids.",
+    "pl": "Ruch i zabawa z Mario, Żółwiami Ninja, Vaianą, Elsą, Encanto i Minionkami: krótkie przygody z jogą, tańcem i marszem dla dzieci."
+  },
+  "credits": [
+    {
+      "name": "Cosmic Kids Yoga",
+      "url": "https://www.youtube.com/@CosmicKidsYoga"
+    },
+    {
+      "name": "Kyra Pro",
+      "url": "https://www.youtube.com/@KyraPro"
+    },
+    {
+      "name": "Momosh Yoga",
+      "url": "https://www.youtube.com/@MomoshYoga"
+    },
+    {
+      "name": "growwithjo",
+      "url": "https://www.youtube.com/@growwithjo"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-11-29",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "noEquipment": true,
+  "languages": [
+    "en"
+  ],
+  "collections": [
+    "kids-family"
+  ],
+  "order": 2,
+  "categories": [
+    "kids",
+    "yoga",
+    "dance"
+  ]
+}

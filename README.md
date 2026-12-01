@@ -45,9 +45,47 @@ days, videos, length and tags — is read from `plan.json` itself.
    **Credit every channel whose videos the plan uses.** The videos stay on
    their creators' channels; the plan only links to them.
 
-   Add `"easy": true` to a gentle plan (stretching, mobility, walks). The
-   app offers those first when someone picks **Take it easy** for a few
-   lighter days.
+   Then the plan's at-a-glance facts, shown as badges on its card and used
+   as filters in the app and on the website:
+
+   ```json
+   {
+     "level": "beginner",
+     "focus": ["core", "back"],
+     "light": true,
+     "noEquipment": true,
+     "noJumping": true,
+     "languages": ["en"],
+     "collections": ["kids-family"],
+     "order": 1
+   }
+   ```
+
+   - **level**: `beginner`, `intermediate` or `advanced`. Who it's for.
+   - **focus**: the one or two body parts the plan works most, or
+     `["full_body"]` when it works everything. Not every part it touches.
+   - **light**: a light plan (stretching, mobility, walks). The app offers
+     these first when someone picks **Take it easy** for a few lighter days.
+   - **noEquipment**: nothing needed but a mat.
+   - **noJumping**: quiet and easy on the joints. Set automatically when
+     every video is tagged No Jumping.
+   - **languages**: the language(s) the videos are in, as codes: `["en"]`,
+     `["pl"]`, `["en", "pl"]`. People can filter by it on the website.
+   - **collections**: website collections with a page of their own. Only
+     `"kids-family"` for now (`homeworkouthero.com/plans/kids/`).
+   - **order**: where it sits in its collection, lowest first.
+   - **categories**: its main categories, one to three, from `reduction`,
+     `strength`, `cardio`, `dance`, `low-impact`, `stretching`, `yoga`, `balance` and `kids`, e.g.
+     `["reduction", "low-impact"]`. It shows under each. The kinds of
+     workout inside (Yoga, Pilates, HIIT…) come from the videos' tags and
+     are a filter of their own, so they don't go here.
+
+   Themes (Christmas, Halloween, a film or game the workouts are built
+   around) need nothing here either: tag the videos with a **Theme** in the
+   app before exporting, and the plan shows under that theme in the filters.
+
+   Leave out what doesn't apply. Without a level or focus the check still
+   passes, but it prints a suggestion worked out from the videos' tags.
 4. Covers: a plan you exported with a cover brings it along inside
    `plan.json`, and it's saved as `cover.<ext>` for you. Or add your own
    `cover.jpg` (or `.png` / `.webp`, under 1.5 MB). With neither, the plan's

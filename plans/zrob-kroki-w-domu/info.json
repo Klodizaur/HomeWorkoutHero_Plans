@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "en": "Six indoor walking workouts over two weeks, finishing with a 35-minute, 10,000-step session.",
+    "pl": "Sześć marszowych treningów w domu na dwa tygodnie, na koniec 35-minutowy trening na 10 000 kroków."
+  },
+  "credits": [
+    {
+      "name": "Codziennie fit",
+      "url": "https://www.youtube.com/@codziennie_fit"
+    },
+    {
+      "name": "Trening Domowy",
+      "url": "https://www.youtube.com/@TreningDomowy"
+    },
+    {
+      "name": "Misja Fit",
+      "url": "https://www.youtube.com/@MisjaFit"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-11-29",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "noEquipment": true,
+  "noJumping": true,
+  "languages": [
+    "pl"
+  ],
+  "categories": ["low-impact", "reduction"]
+}

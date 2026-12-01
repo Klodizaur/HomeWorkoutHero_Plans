@@ -1,0 +1,394 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-12-01T18:09:12.598Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Treadmill Adventures with Video Game Run Club: 4 Weeks",
+      "category": null,
+      "description": "Four weeks of treadmill routes through video-game worlds. Train on days 1, 3 and 5 each week. Start with 15–25 minute outings and build toward longer routes. Walk scenic sessions at your own pace or jog if comfortable. On guided intervals, change pace only as much as feels manageable. The finale is a scenic Witcher 3 route.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "Baldur's Gate Run Club - Treadmill Run Along",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "_k4xzngajWo",
+              "externalUrl": "https://www.youtube.com/watch?v=_k4xzngajWo",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Baldur's Gate Run Club - Treadmill Run Along",
+              "durationSeconds": 889,
+              "description": "Quick run around Baldur's Gate starting from the Elfsong.",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Land of Shadow - Elden Ring - Treadmill Run Along",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "hcPAHO53knQ",
+              "externalUrl": "https://www.youtube.com/watch?v=hcPAHO53knQ",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Land of Shadow - Elden Ring - Treadmill Run Along",
+              "durationSeconds": 1034,
+              "description": "",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Couch To 5K with Link - Guided Treadmill Workout - Week 1 - Virtual Run Along",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "edLAtt0l6FE",
+              "externalUrl": "https://www.youtube.com/watch?v=edLAtt0l6FE",
+              "externalPlaylistId": "PLJMP7E2jflv51bDNJCM-PZBom_eLhVYg3",
+              "externalPlaylistTitle": "Breath of the Wild Run Along",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Couch To 5K with Link - Guided Treadmill Workout - Week 1 - Virtual Run Along",
+              "durationSeconds": 1526,
+              "description": "Week 1 of the Couch to 5k training plan. Do this workout 3 times in a week with at least one rest day between each workout. \n\nIf by the end of the 3rd session you feel it's still too hard, repeat the week. \n\nDon't go too fast. Slow down until the pace feels sustainable, even if it feels too easy at first. It's better to be slow then to overwork yourself and miss the next session.\n\nMore info and future look into the training plan: \nhttps://c25k.com/c25k_metric/\n\nYou've got this!\n\nAny feedback on how these workouts can be improved or any issues you had is appreciated!\n\n00:00 Instructions\n00:18 Warm Up Walk\n05:08 Workout Start\n07:45 Interval 2\n10:15 Interval 3\n12:45 Interval 4\n15:15 Interval 5\n17:45 Interval 4\n20:15 Interval 5\n22:45 Interval 6\n23:49 Cooldown Walk",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "Running from Nilfgaard Army Camp to Novigrad - Witcher 3",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "NMGOrA707ig",
+              "externalUrl": "https://www.youtube.com/watch?v=NMGOrA707ig",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Running from Nilfgaard Army Camp to Novigrad - Witcher 3",
+              "durationSeconds": 1373,
+              "description": "Getting lost in Velen",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Hyrule Field Intervals w Zelda - Guided Cardio Workout - TotK",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "2MaXIgj3RYw",
+              "externalUrl": "https://www.youtube.com/watch?v=2MaXIgj3RYw",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Hyrule Field Intervals w Zelda - Guided Cardio Workout - TotK",
+              "durationSeconds": 2084,
+              "description": "Classic threshold session - make sure to have a good warm up beforehand.\nWalk, stand or jog the rest. Up to you.",
+              "equipment": [],
+              "trainingType": [
+                "HIIT",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Easy Run with Wattson Around Olympus - Cardio Workout Follow Along",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "40OoPoeh3tc",
+              "externalUrl": "https://www.youtube.com/watch?v=40OoPoeh3tc",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Easy Run with Wattson Around Olympus - Cardio Workout Follow Along",
+              "durationSeconds": 2546,
+              "description": "Wattson goes for a little run around Olympus.",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Cardio",
+                "Running"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "low",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Dornman Port to Mondstadt Jog - Treadmill Run Along - Genshin",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "GsJqiurbMGY",
+              "externalUrl": "https://www.youtube.com/watch?v=GsJqiurbMGY",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Dornman Port to Mondstadt Jog - Treadmill Run Along - Genshin",
+              "durationSeconds": 2192,
+              "description": "Barbara goes for a nice little jog to check out the new area.",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "8x3 Minute Intervals - Tears of the Kingdom - Treadmill Run Along",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "TR7szf6dTUs",
+              "externalUrl": "https://www.youtube.com/watch?v=TR7szf6dTUs",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "8x3 Minute Intervals - Tears of the Kingdom - Treadmill Run Along",
+              "durationSeconds": 1944,
+              "description": "",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "HIIT",
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Run Around Miraland - Cardio Workout - Infinity Nikki",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "R8mzfOd7nrc",
+              "externalUrl": "https://www.youtube.com/watch?v=R8mzfOd7nrc",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Run Around Miraland - Cardio Workout - Infinity Nikki",
+              "durationSeconds": 2161,
+              "description": "Nikki & Momo goes for a little jog from Florawish to the Palace Ruins and Stoneville.",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Cardio",
+                "Running"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Mirror's Edge Story Run - Guided Cardio Workout",
+          "sequenceOrder": 9,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "5lkL0gF2F9U",
+              "externalUrl": "https://www.youtube.com/watch?v=5lkL0gF2F9U",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Mirror's Edge Story Run - Guided Cardio Workout",
+              "durationSeconds": 2242,
+              "description": "A visual version of the Mirror's Edge Catalyst story run that used to be available on runtastic.",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Cardio",
+                "Running"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "3x10 Min Intervals - Skyrim - Guided Cardio Workout",
+          "sequenceOrder": 10,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "yjA_Zp6BW3o",
+              "externalUrl": "https://www.youtube.com/watch?v=yjA_Zp6BW3o",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "3x10 Min Intervals - Skyrim - Guided Cardio Workout",
+              "durationSeconds": 2850,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "HIIT",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Novigrad to Oxenfurt - Treadmill Run Along - Witcher 3",
+          "sequenceOrder": 11,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "X4XQEc6vZkk",
+              "externalUrl": "https://www.youtube.com/watch?v=X4XQEc6vZkk",
+              "externalPlaylistId": "PLVA-oC8K19ms",
+              "externalPlaylistTitle": "Treadmill Adventures with Video Game Run Club",
+              "channelName": "Video Game Run Club",
+              "channelUrl": "https://www.youtube.com/@VideoGameRunClub",
+              "title": "Novigrad to Oxenfurt - Treadmill Run Along - Witcher 3",
+              "durationSeconds": 3581,
+              "description": "Ciri goes for a little jog around the northern parts of Novigrad.\n\n\n00:00 Novigrad\n03:30 Oxenfurt Gate\n04:30 Arette\n05:45 Honeyfill Meadworks\n08:30 Moldavie Residence\n09:45 Yantra\n11:00 Sarrasin Grange\n14:00 Bowdon\n16:22 Garin Estate\n18:25 Martin Feuille's Farmstead\n21:00 Brunwich\n23:40 Upper Mill\n25:43 Von Everic Estate\n28:54 Erde\n32:40 Heddel\n35:30 Oxenfurt\n41:00 Carsten\n42:45 Vegelbud Estate\n48:20 South Cat's Inn / Novigrad Outskirts\n53:43 Novigrad",
+              "equipment": [
+                "treadmill"
+              ],
+              "trainingType": [
+                "Running",
+                "Cardio"
+              ],
+              "bodyParts": [],
+              "themes": [
+                "video_games"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

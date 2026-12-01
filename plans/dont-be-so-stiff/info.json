@@ -15,5 +15,15 @@
   ],
   "author": "Home Workout Hero",
   "added": "2026-10-15",
-  "easy": true
+  "level": "beginner",
+  "focus": [
+    "back"
+  ],
+  "light": true,
+  "noEquipment": true,
+  "noJumping": true,
+  "languages": [
+    "en"
+  ],
+  "categories": ["stretching"]
 }

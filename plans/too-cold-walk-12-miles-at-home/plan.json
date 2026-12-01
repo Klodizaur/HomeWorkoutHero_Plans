@@ -1,0 +1,188 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-12-01T18:09:12.607Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Too Cold? Walk 12 Miles at Home",
+      "category": null,
+      "description": "Two ordered 1–2–3 mile indoor walking sequences, using every selected video exactly once for 12 advertised miles. Build pace across each sequence; on the final intense 3-mile walk, reduce speed and marching range as needed for a lower-intensity option.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "1 Mile Beginner Walk the Weight Off Workout",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "jh_5SuWsSUY",
+              "externalUrl": "https://www.youtube.com/watch?v=jh_5SuWsSUY",
+              "externalPlaylistId": "PLXTIGEJnWxZw",
+              "externalPlaylistTitle": "Walking Cardio: Disney & Indoor Miles",
+              "channelName": "growwithjo",
+              "channelUrl": "https://www.youtube.com/@growwithjo",
+              "title": "1 Mile Beginner Walk the Weight Off Workout",
+              "durationSeconds": 1301,
+              "description": "It’s day 1 of our walk the weight off challenge! \nOver the next 2 weeks we will walk a total of 20 miles together and will see the fat melting off our bodies. \n\nSign up for the full challenge here: https://growwithjo.com/programs/collection-walk-the-weight-off?category_id=188672\n\nOnly 2 out of the 10 workouts in this challenge will be available here on YouTube, all the rest you can find either on growwithjo home or in the growwithjo app.\n\nWalking is one of the best ways to get into the fat burning zone and see sustainable results over a relatively short period of time. \n\nWith this challenge we start with 1 mile walks and work our way all the way up to 3 miles! \n\nIf you’re taking on the challenge, comment below: “I’m joining the growwithjo walk the weight off challenge”\n\nRemember today is day one, so make sure to take your “before” pictures and say hello in the community tab on our website! https://growwithjo.com/community\n\n\nyou can support my channel and get workout challenges (in YouTube format) ad free & monthly calendars here: https://growwithjo.com\n_______\n\nGENERAL INQUIRY EMAIL → support@growwithjo.ca\nPARTNERSHIPS EMAIL → mgmt@growwithjo.ca\n\n_______\nDISCLAIMER:\nAll information provided by growwithjo is of a general nature and is furnished only for educational/entertainment purposes only. No information is to be taken as medical or other health advice pertaining to any individual specific health or medical condition. You agree that use of this information is at your own risk and hold growwithjo harmless from any and all losses, liabilities, injuries or damages resulting from any and all claims.",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "themes": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "30 Minute Walking Exercise | 2 Mile Walk at Home | Walk with the Docs 2025!",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "AEREJOT_Mpc",
+              "externalUrl": "https://www.youtube.com/watch?v=AEREJOT_Mpc",
+              "externalPlaylistId": "PLAT1U6KiGKbk",
+              "externalPlaylistTitle": "Walking Cardio: Indoor Miles — New Edition",
+              "channelName": "Walk at Home",
+              "channelUrl": "https://www.youtube.com/@LeslieSansonesWalkatHome",
+              "title": "30 Minute Walking Exercise | 2 Mile Walk at Home | Walk with the Docs 2025!",
+              "durationSeconds": 1818,
+              "description": "Happy National Walking Day Everybody!\nEstablished by the American Heart Association, celebrated the first Wednesday in April, is to encourage people to move more! \n\nLet's all go MOVE more with our latest workout featuring our dear friends at Walk with a Doc.org\n\nThey have BIG news too! \n\nThis year is their 20th Year of Doctors WALKING with their Patients all around the World! \n\nCongratulations Walk with a Doc.org! \n\nThank you for all you do to keep the world healthy through WALKING!\n\nUse the links to learn more and please SPREAD the HEALTHY NEWS!\n\nNational Walking Day - 2025\nhttps://www.heart.org/en/healthy-living/fitness\n\nWalk with a Doc\nhttps://walkwithadoc.org/\n\n00:00 Mile 1\n14:06 Mile 2\n28:00 Stretch\n\nGet More Workouts!\n\n🚶‍♀️ Subscribe to our top rated app at https://walktv.walkathome.com/\n➡️ Fitness BANDS available on Amazon: https://www.amazon.com/walkathome\n💻 Visit our official website: http://walkathome.com/\n\nAbout Walk at Home®:\n\n🔹  Walk at Home is the world's leading fitness walking program. Created by Leslie Sansone, Walk at Home has helped MILLIONS of people live active and healthy lives for over 30 years. Walk at Home is one of the top-selling fitness brands at mass retail, including Walmart, Target, and QVC. Walk at Home's popular YouTube channel has over 5.7 Million subscribers and is ranked as one of the TOP FITNESS CHANNELS on YouTube. Walk at Home's best-selling app offers a fresh plan of video workouts every month! Learn more at https://walkathome.com 🔹 \n\nFollow Walk at Home:\n📸 Instagram: @WalkAtHome\n👍 Facebook: @WalkAtHomeOfficial\n🐦 Twitter: @WalkAtHome\n📺 YouTube: @WalkAtHomebyLeslieSansone\n📱 Tik Tok: @WalkAtHome\n\nWalk at Home by Leslie Sansone® is a YouTube channel for at-home walking workouts and fitness exercises. Join the Walk at Home crew on mile walk workouts, fat burning workouts, workout plans and more. We also love to post videos on strength training, cardio exercises, fast and easy workouts, firming routines, and more! Make sure you hit the subscribe button and turn on the \"bell\" icon 🔔 for notifications on new workout videos. Happy Walking!\n\n#walkathome #fitness #workouts",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "3 Mile Fast Walking Workout – 5000 Steps Fat Burn at Home (No Equipment, Knee Friendly)",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "mdUmbgwNxiE",
+              "externalUrl": "https://www.youtube.com/watch?v=mdUmbgwNxiE",
+              "externalPlaylistId": "PLAT1U6KiGKbk",
+              "externalPlaylistTitle": "Walking Cardio: Indoor Miles — New Edition",
+              "channelName": "Tess & Yoann",
+              "channelUrl": "https://www.youtube.com/@tessandyoann",
+              "title": "3 Mile Fast Walking Workout – 5000 Steps Fat Burn at Home (No Equipment, Knee Friendly)",
+              "durationSeconds": 2069,
+              "description": "Smash 5000 Steps at home with this Cardio HIIT Workout in 30 minute! Let’s GO!! 😃🔥\n\n🚀 Join the 7 Day Step Challenge and crush those steps with us on YouTube 👉 https://www.youtube.com/watch?v=i3tcotiae1M&list=PLUVYgejtdKb_DrNx0czLs-ZlPfwdxSXv9&index=1\n\n🎁 Claim your FREE 7-day pass on our fitness app here 👉 https://joinmoveapp.com\n\n\nSupport the Channel:\n💖 Love this workout? Drop a like & comment below – your feedback helps us bring more awesome workouts to you!\n💜 Want to support us even more? Click \"Super Thanks\" or join our channel membership to get early access: https://www.youtube.com/channel/UCbt5DIGZXEfxsZZPyAN1Vjw/join\n\nStay Connected:\n📺 Subscribe for more workouts: https://www.youtube.com/@tessandyoann?sub_confirmation=1\n📸 Follow Us on Instagram: https://www.instagram.com/tessandyoann/\n🎵 Follow Us on TikTok: https://www.tiktok.com/@tessandyoann\n\nDISCLAIMER:\nYour journey to a healthier you starts with a consultation with your physician. Ensure you're in top physical and mental condition to engage in these exercises. Remember, any workout carries the risk of physical injury, so proceed at your own risk. By participating, you voluntarily assume all risks and agree to our terms. We absolve ourselves of any responsibility and cannot be held liable for any physical or material damage resulting from our advice, sessions, or training programs.",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Walk at Home - 1 Mile for National Walking Day! | Walking Workout",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "l3s_PaD6ngs",
+              "externalUrl": "https://www.youtube.com/watch?v=l3s_PaD6ngs",
+              "externalPlaylistId": "PLAT1U6KiGKbk",
+              "externalPlaylistTitle": "Walking Cardio: Indoor Miles — New Edition",
+              "channelName": "Walk at Home",
+              "channelUrl": "https://www.youtube.com/@LeslieSansonesWalkatHome",
+              "title": "Walk at Home - 1 Mile for National Walking Day! | Walking Workout",
+              "durationSeconds": 1221,
+              "description": "Hello Walkers!\nThe first Wednesday of every April has been designated by the American Heart Association as \n\nNational Walking Day! \n\nThis year we celebrated in Pittsburgh PA by inviting the Pittsburgh Executive Team of the American Heart Association (AHA) to teach us \"Hands Only\" CPR! \nDon't miss this life-saving demonstration after The Walk!\n\nPlease consider getting involved with your local AHA chapters to keep hearts healthy!\n\nhttps://www.heart.org \n\nThank YOU our wonderful Walk at Home walkers!\nEnjoy the healthy workout!\n\n-Your Walk at Home Team!\nAlways spreading the GOOD NEWS of what WALKING can do for the health of our World!\n\nGet a large library of 1 Mile, 2 Mile, 3 Mile, 4 Mile and 5 Mile Workouts on the Walk at Home App!\n\nNo ads - only $6.99 per month - cancel fast and easy anytime!\n\n🚶‍♀️ Subscribe to our top rated app at https://walktv.walkathome.com/\n➡️ Check out our store on Amazon: https://www.amazon.com/walkathome\n💻 Visit our official website: http://walkathome.com/\n\nAbout Walk at Home®:\n\n🔹  Walk at Home is the world's leading fitness walking brand. Created by Leslie Sansone, Walk at Home has helped MILLIONS of people live active and healthy lives for over 30 years. Walk at Home is one of the top-selling fitness brands at mass retail, including Walmart, Target, and QVC. Walk at Home's popular YouTube channel has over 5.3 Million subscribers and is ranked as one of the TOP FITNESS CHANNELS on YouTube. Walk at Home's best-selling app offers a fresh, new set of workouts every month! Learn more at https://walkathome.com 🔹 \n\nFollow Walk at Home:\n📸 Instagram: @WalkAtHome\n👍 Facebook: @WalkAtHomeOfficial\n🐦 Twitter: @WalkAtHome\n📺 YouTube: @WalkAtHomebyLeslieSansone\n📱 Tik Tok: @WalkAtHome\n\nWalk at Home by Leslie Sansone® is a YouTube channel for at-home walking workouts and fitness exercises. Join the Walk at Home crew on mile walk workouts, fat burning workouts, workout plans and more. We also love to post videos on strength training, cardio exercises, fast and easy workouts, firming routines, and more! Make sure you hit the subscribe button and turn on the \"bell\" icon 🔔 for notifications on new workout videos. Happy walking!\n\n#walkathome #fitness #workouts",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Walking Exercise | 30 Minute FAST Walk with Taja Wilson - 2 Mile Workout",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "oqo7iNdRoaw",
+              "externalUrl": "https://www.youtube.com/watch?v=oqo7iNdRoaw",
+              "externalPlaylistId": "PLAT1U6KiGKbk",
+              "externalPlaylistTitle": "Walking Cardio: Indoor Miles — New Edition",
+              "channelName": "Walk at Home",
+              "channelUrl": "https://www.youtube.com/@LeslieSansonesWalkatHome",
+              "title": "Walking Exercise | 30 Minute FAST Walk with Taja Wilson - 2 Mile Workout",
+              "durationSeconds": 1831,
+              "description": "There's NO PLACE like HOME to WALK Yourself Healthy! Walk with Taja Wilson and a big lively group of Walkers from Pittsburgh PA! \nWalking Workouts that exercise the whole body from head to toe! Exercise the waistline while you Walk! Challenge the arms, back and chest muscles for lean slimming! \nMoving at a fat-burning pace is the way to a fit body!\n\nThis brand new 2 Miler has all the features of the #1 name in fitness Walking Workouts - Walk at Home®\n\nGet More Workouts in the Walk at Home® APP!\n\n🚶‍♀️ Subscribe to our top rated app at https://walktv.walkathome.com/\n➡️ Fitness BANDS available on Amazon: https://www.amazon.com/walkathome\n💻 Visit our official website: http://walkathome.com/\n\nAbout Walk at Home®:\n\n🔹  Walk at Home is the world's leading fitness walking program. Created by Leslie Sansone, Walk at Home has helped MILLIONS of people live active and healthy lives for over 30 years. Walk at Home is one of the top-selling fitness brands at mass retail, including Walmart, Target, and QVC. Walk at Home's popular YouTube channel has over 5.7 Million subscribers and is ranked as one of the TOP FITNESS CHANNELS on YouTube. Walk at Home's best-selling app offers a fresh plan of video workouts every month! Learn more at https://walkathome.com 🔹 \n\nFollow Walk at Home:\n📸 Instagram: @WalkAtHome\n👍 Facebook: @WalkAtHomeOfficial\n🐦 Twitter: @WalkAtHome\n📺 YouTube: @WalkAtHomebyLeslieSansone\n📱 Tik Tok: @WalkAtHome\n\nWalk at Home by Leslie Sansone® is a YouTube channel for at-home walking workouts and fitness exercises. Join the Walk at Home crew on mile walk workouts, fat burning workouts, workout plans and more. We also love to post videos on strength training, cardio exercises, fast and easy workouts, firming routines, and more! Make sure you hit the subscribe button and turn on the \"bell\" icon 🔔 for notifications on new workout videos. Happy Walking!\n\n#walkathome #fitness #workouts",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "3 Mile INTENSE Speed Walking Workout at HOME!",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "3Sdw_PBXmsk",
+              "externalUrl": "https://www.youtube.com/watch?v=3Sdw_PBXmsk",
+              "externalPlaylistId": "PLAT1U6KiGKbk",
+              "externalPlaylistTitle": "Walking Cardio: Indoor Miles — New Edition",
+              "channelName": "MRLONDON",
+              "channelUrl": "https://www.youtube.com/@MrLondonTV",
+              "title": "3 Mile INTENSE Speed Walking Workout at HOME!",
+              "durationSeconds": 2622,
+              "description": "Work 1-1 With Me ✅ - https://mrlondoncoaching.typeform.com/1-1coaching\n\nBusiness Inquires📧: Mrlondontv@gmail.com\n\nDesire by Joel Corry, https://lickd.lnk.to/Oo8Iy2ID License ID: wXzvwv3qPle\nIf you want to use music from famous artists, try Lickd to get track credits and unlimited stock music: https://app.lickd.co/r/e2b8c4bede864a7ba5b24f6b784bcc97\n\nTIMESTAMPS\n0:00 - INTRO\n0:25 - SIMPLE WARM UP\n5:29 - SET 1\n24:28 -  SET 2\n43:11 - END OF WORKOUT",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "high",
+              "level": "all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

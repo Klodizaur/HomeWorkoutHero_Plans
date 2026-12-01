@@ -1,0 +1,183 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-11-29T14:56:34.405Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Character Quest: Kids’ Move & Play",
+      "category": "Yoga",
+      "description": "Two weeks of instructor-led character movement for kids. Follow along with Mario, Ninja Turtles, Elsa and Minions yoga, Moana vs. Stitch walking, and Encanto dance. Three sessions per week, with room to slow down, pause or join in at your own pace.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "Teenage Mutant Ninja Turtles Mutant Mayhem - Cosmic Kids Yoga Adventure!",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "RGMj6yBKSTM",
+              "externalUrl": "https://www.youtube.com/watch?v=RGMj6yBKSTM",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "Cosmic Kids Yoga",
+              "channelUrl": "https://www.youtube.com/@CosmicKidsYoga",
+              "title": "Teenage Mutant Ninja Turtles Mutant Mayhem - Cosmic Kids Yoga Adventure!",
+              "durationSeconds": 759,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Yoga"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "MOANA vs LILO AND STITCH WALKING WORKOUT (1,400 Steps/Low Impact)",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "wG3ULL65PG8",
+              "externalUrl": "https://www.youtube.com/watch?v=wG3ULL65PG8",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "Kyra Pro",
+              "channelUrl": "https://www.youtube.com/@KyraPro",
+              "title": "MOANA vs LILO AND STITCH WALKING WORKOUT (1,400 Steps/Low Impact)",
+              "durationSeconds": 735,
+              "description": "🌺🏄‍♀️ Moana vs Lilo and Stitch Walking Workout – Island Vibes Showdown! 🌊👟\n\nGet ready to walk, sway, and soak up the tropical vibes in this low-impact walking workout inspired by your favorite island adventures! Whether you’re channeling Moana’s fearless spirit or Stitch’s mischievous energy, this workout brings the best of both worlds with fun beats and gentle moves that’ll keep you smiling and stepping. Perfect for all fitness levels, it’s a joyful journey through waves, laughter, and good vibes. Who will win this island dance-off? Let’s find out—one step at a time! 🌴🎶🌺\n\nFULL WORKOUT INCLUDES:\n- Song Of The Ancestors\n- I Can't Help Falling In love\n- Logo Te Pate\n- Burnin Love\n- We Know The Way\n- How Far I'll Go\n- You're Welcome\nFind It On My Patreon 💪 https://www.patreon.com/KyraPro\n\nSUBSCRIBE TO MY SECOND CHANNEL 😃 https://www.youtube.com/channel/UCfwcJ6nITrIqoXRG7EDNJsQ\n\nSHOP MY MERCH 👚 https://www.youtube.com/c/KyraPro/store\n\n▪️ I N S T A G R A M: @kyrapro.ig\n▪️ T I K  T O K: @kyrapro\n▪️ C O N T A C T (for business only): kyraprovost@gmail.com\n_____________________________\nNEED TO WARMUP? 🥵  - https://www.youtube.com/watch?v=DRfaPduDGes&t=1s\n\nKEEP YOUR WORKOUT GOING 💃  -  https://www.youtube.com/watch?v=VCRvu167mro&list=PLAUNlQUjaBD8oiuANIuX0hZTIHVrkQCju\n\nHERE'S A COOLDOWN🧘‍♀️  - https://www.youtube.com/watch?v=JvL1giR2x8s\n_________________________\nPLAYLIST\n0:00 Where You Are\n3:24 Hawaiian Rollercoaster Ride\n6:51 He Mele No Lilo\n9:18 Shiny\n\nPlease take into consideration your fitness level and any health conditions prior to doing this workout. THANKS!\n\nOn this Youtube channel, you can find fun home workouts and healthy living tips! The workouts vary from dance workouts to follow alongs... With a little twist. TWIST YOU ASK?! Yes, Disney, Marvel, Musicals, Movies, Superheroes... Anything to make home workouts a little bit more exciting!",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Super Mario Yoga 🍄  | Yoga for Kids | Cosmic Kids Yoga Adventure",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "gXg4nq_C0vU",
+              "externalUrl": "https://www.youtube.com/watch?v=gXg4nq_C0vU",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "Cosmic Kids Yoga",
+              "channelUrl": "https://www.youtube.com/@CosmicKidsYoga",
+              "title": "Super Mario Yoga 🍄  | Yoga for Kids | Cosmic Kids Yoga Adventure",
+              "durationSeconds": 1049,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Yoga"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Elsa Frozen Yoga | Fun Yoga Poses for Children | Yoga for Flexibility & Focus | Kids Yoga",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "6owdVoXVTqk",
+              "externalUrl": "https://www.youtube.com/watch?v=6owdVoXVTqk",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "Momosh Yoga",
+              "channelUrl": "https://www.youtube.com/@MomoshYoga",
+              "title": "Elsa Frozen Yoga | Fun Yoga Poses for Children | Yoga for Flexibility & Focus | Kids Yoga",
+              "durationSeconds": 293,
+              "description": "Elsa Frozen Yoga | Fun Yoga Poses for Children | Yoga for Flexibility & Focus | Kids Yoga\n\nWelcome to this fun Elsa Frozen Yoga session! ❄️🧘‍♀️\nIn this video, kids will enjoy practicing fun yoga poses for children together with Elsa. These simple and exciting kids yoga exercises help improve balance, flexibility, focus, and body control.\n\nThis Yoga for Flexibility & Focus routine is perfect for children who want to stay active, relax their minds, and build healthy habits. The poses are easy to follow and designed especially for kids to enjoy while learning yoga in a playful way.\n\nJoin Elsa and start your Kids Yoga adventure today! Let’s stretch, balance, and have fun together! ✨\n\nBenefits of this Kids Yoga Video:\n• Improves flexibility and balance\n• Helps children focus and relax\n• Builds strength and body awareness\n• Fun and easy yoga for kids\n\n\nkids yoga, yoga for kids, elsa frozen yoga, frozen yoga for kids, balance yoga for kids, kids yoga exercises, fun yoga for children, yoga for flexibility, kids flexibility yoga, beginner yoga for kids, children yoga routine, yoga poses for kids, daily kids yoga, easy yoga for children, kids workout yoga, yoga for focus kids, healthy exercise for kids, stretching for kids, kids fitness yoga, fun workout for kids, elsa kids yoga, frozen kids workout, kids balance exercises, yoga training for kids, kids yoga poses\n\n#KidsYoga #YogaForKids #ElsaYoga #FlexibilityYoga #BalanceYoga #FrozenYoga",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Yoga",
+                "Flexibility",
+                "Body & Mind"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Encanto Dance Workout | We Don't Talk About Bruno, Surface Pressure & More",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "d6iKiQUYvmk",
+              "externalUrl": "https://www.youtube.com/watch?v=d6iKiQUYvmk",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "growwithjo",
+              "channelUrl": "https://www.youtube.com/@growwithjo",
+              "title": "Encanto Dance Workout | We Don't Talk About Bruno, Surface Pressure & More",
+              "durationSeconds": 863,
+              "description": "This new film from Disney just blew my mind, and after quite a few requests from the community, and \"we dont talk about bruno\" reaching number on on the charts (WOW), I decided to give this dance party my best shot!\n\nThis quick and fun workout is perfect to do with your kids, grandkids or even just to bring your own inner child out! If you haven't seen the film, I highly recommend it. The unconventional characters, bright colors, and energetic music make the film really fun to watch even for adults!\n\nMake sure to comment below if you were asking for this one or are just plain excited to see it here on my channel, and if you end up doing it on your own or with your kids, make sure to tag me! I already have so many of you telling me that you will send me videos of your kiddos doing the workouts and I cant wait to just melt in the cuteness hehe\n\nPlaylist:\nThe Family Madrigal\nSurface Pressure\nWe Dont Talk About Bruno\nWhat Else Can I Do\n\nWorkout Stats:\nApple Watch Setting: Indoor Walk\nCalories Burned: 115\nLevel of Intensity: 6/10\nLevel of Fun: 10/10\n\nOutfit details: skort - twirl skort from Popflex Active. top - Lululemon Align Tank Top\n\nIf you have read this description through, make sure to comment below if you have watched Encanto, and who your favorite character is!\n\n\nGiveaway Link: POPFLEX ACTIVE (where I got this cute skirt) https://www.popflexactive.com\n\n*good luck!*\n\nspecial note for the mamas: I am so proud of you - I know its not easy to choose to be selfless everyday and sometimes we feel like \"am I doing this right\" but you are pushing through and doing your best and that is what matters! Sending love and warmth your way today xo\n\n\nKEEP UP WITH ME\n\nINSTAGRAM → https://www.instagram.com/growwithjo/?hl=en\nFACEBOOK → https://www.facebook.com/growwithjoofficial/\nPINTEREST → https://www.pinterest.ca/growwithjo/\nTIKTOK → https://www.tiktok.com/@growwithjo?lang=en\nCONTACT EMAIL → support@growwithjo.com\n\n_________________________________________________________________\nDISCLAIMER:\nAll information provided by growwithjo is of a general nature and is furnished only for educational/entertainment purposes only. No information is to be taken as medical or other health advice pertaining to any individual specific health or medical condition. You agree that use of this information is at your own risk and hold growwithjo harmless from any and all losses, liabilities, injuries or damages resulting from any and all claims.\n\ngrowwithjo beginner workouts abs workout walking all standing low impact fun fitness videos",
+              "equipment": [],
+              "trainingType": [
+                "Dance"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Minions | A Cosmic Kids Yoga Adventure!",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "gBYhgQnVRGw",
+              "externalUrl": "https://www.youtube.com/watch?v=gBYhgQnVRGw",
+              "externalPlaylistId": "PLNctGCsLLQgk",
+              "externalPlaylistTitle": "Character Quest: Kids’ Move & Play",
+              "channelName": "Cosmic Kids Yoga",
+              "channelUrl": "https://www.youtube.com/@CosmicKidsYoga",
+              "title": "Minions | A Cosmic Kids Yoga Adventure!",
+              "durationSeconds": 936,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Yoga",
+                "Body & Mind"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,5 +18,14 @@
     }
   ],
   "author": "Home Workout Hero",
-  "added": "2026-10-15"
+  "added": "2026-10-15",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "noEquipment": true,
+  "languages": [
+    "en"
+  ],
+  "categories": ["reduction"]
 }

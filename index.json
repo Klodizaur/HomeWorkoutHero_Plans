@@ -2,9 +2,1260 @@
   "version": 1,
   "plans": [
     {
+      "slug": "advanced-christmas-strength-conditioning",
+      "name": "Advanced Christmas Strength & Conditioning: 4 Weeks",
+      "category": "strength",
+      "categories": [
+        "strength",
+        "cardio"
+      ],
+      "description": "Four weeks of advanced Christmas strength and conditioning from eight creators. Train on days 1, 3 and 5 each week. Workouts run 22–48 minutes, with longer conditioning in weeks 3 and 4. Have dumbbells and a mat ready. Warm up first, use lighter weights for fast circuits, and step through jumps if you want less impact. The finale is fitness__kaykay’s full-body Christmas special.",
+      "summary": {
+        "en": "Four weeks of advanced Christmas strength and HIIT from eight creators: dumbbell circuits, Tabata and longer conditioning in the last two weeks.",
+        "pl": "Cztery tygodnie zaawansowanego świątecznego treningu siłowego i HIIT od ośmiu twórców: obwody z hantlami, Tabata i dłuższe treningi kondycyjne w ostatnich dwóch tygodniach."
+      },
+      "credits": [
+        {
+          "name": "Caroline Girvan",
+          "url": "https://www.youtube.com/@CarolineGirvan"
+        },
+        {
+          "name": "RC Fitness Official",
+          "url": "https://www.youtube.com/@RCFitnessOfficial"
+        },
+        {
+          "name": "growingannanas",
+          "url": "https://www.youtube.com/@growingannanas"
+        },
+        {
+          "name": "Heather Robertson",
+          "url": "https://www.youtube.com/@Heatherrobertsoncom"
+        },
+        {
+          "name": "ByBlondie",
+          "url": "https://www.youtube.com/@ByBlondie"
+        },
+        {
+          "name": "Eleni Fit",
+          "url": "https://www.youtube.com/@EleniFit"
+        },
+        {
+          "name": "Millionaire Hoy Fitness",
+          "url": "https://www.youtube.com/@MillionaireHoyFitness"
+        },
+        {
+          "name": "fitness__kaykay",
+          "url": "https://www.youtube.com/@fitness__kaykay"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "advanced",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/advanced-christmas-strength-conditioning/plan.json",
+      "cover": null,
+      "preview": [
+        "kO_b0D8P1Jg",
+        "vI-kZWnAEHY",
+        "psdB0huQnwY",
+        "ZZI__bqlBkQ"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 28,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "HIIT",
+          "Circuit",
+          "Cardio",
+          "No Jumping",
+          "Pilates",
+          "Strength",
+          "Tabata"
+        ],
+        "bodyParts": [
+          "full_body",
+          "back",
+          "legs",
+          "lower_body",
+          "upper_body"
+        ],
+        "equipment": [
+          "dumbbells"
+        ],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "advanced-christmas-training-caroline-girvan",
+      "name": "Advanced Christmas Training with Caroline Girvan: 4 Weeks",
+      "category": "strength",
+      "categories": [
+        "strength"
+      ],
+      "description": "Four weeks of advanced strength and conditioning from Caroline Girvan’s Christmas series. Train on days 1, 3 and 5 each week. Sessions run 24–28 minutes and finish with Christmas Strength & Cardio. Have dumbbells and a mat handy. Warm up first, choose lighter weights for fast complexes, and step through jumps for a lower-impact option.",
+      "summary": {
+        "en": "Four weeks of Caroline Girvan's 20-minute Christmas series: dumbbell strength for legs, back and upper body, plus sweaty full-body cardio.",
+        "pl": "Cztery tygodnie świątecznej serii Caroline Girvan po 20 minut: siła z hantlami na nogi, plecy i górę ciała oraz intensywne cardio na całe ciało."
+      },
+      "credits": [
+        {
+          "name": "Caroline Girvan",
+          "url": "https://www.youtube.com/@CarolineGirvan"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "advanced",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/advanced-christmas-training-caroline-girvan/plan.json",
+      "cover": null,
+      "preview": [
+        "ZZI__bqlBkQ",
+        "kO_b0D8P1Jg",
+        "Cvchap5oZSE",
+        "0tN8gx1_7sI"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 26,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Circuit",
+          "Calisthenics",
+          "HIIT",
+          "Strength"
+        ],
+        "bodyParts": [
+          "full_body",
+          "legs",
+          "upper_body",
+          "back",
+          "hips",
+          "lower_body"
+        ],
+        "equipment": [
+          "dumbbells"
+        ],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "christmas-cardio-strength-stretch",
+      "name": "Christmas Cardio, Strength & Stretch: 4 Weeks",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio",
+        "stretching"
+      ],
+      "description": "Four weeks of low-impact Christmas workouts, with three sessions a week. Each week pairs a festive walk or dance with strength work and a gentler stretch, yoga or Pilates session. Sessions run 20–31 minutes. Week 3 opens with a Christmas music timer for Japanese interval walking: walk in place and alternate easy and brisk paces as cued. Use light dumbbells for the weighted sessions and a mat for floor work. Take smaller steps or slow the pace when you need to.",
+      "summary": {
+        "en": "Four weeks of low-impact Christmas workouts: each week a festive walk or dance, gentle strength work and a stretch, yoga or Pilates session.",
+        "pl": "Cztery tygodnie świątecznych treningów bez skakania: co tydzień marsz lub taniec, spokojny trening siłowy oraz rozciąganie, joga albo pilates."
+      },
+      "credits": [
+        {
+          "name": "Improved Health",
+          "url": "https://www.youtube.com/@ImprovedHealth"
+        },
+        {
+          "name": "RC Fitness Official",
+          "url": "https://www.youtube.com/@RCFitnessOfficial"
+        },
+        {
+          "name": "Glowwithalexandra",
+          "url": "https://www.youtube.com/@Glowwithalexandra"
+        },
+        {
+          "name": "SeniorShape Fitness",
+          "url": "https://www.youtube.com/@SeniorShapeFitness"
+        },
+        {
+          "name": "Little Ocean Yoga",
+          "url": "https://www.youtube.com/@littleoceanyoga"
+        },
+        {
+          "name": "VITA MUSIC - Wellness Timer",
+          "url": "https://www.youtube.com/@vitamusic_ch"
+        },
+        {
+          "name": "Heather Robertson",
+          "url": "https://www.youtube.com/@Heatherrobertsoncom"
+        },
+        {
+          "name": "Sculpt with Beth",
+          "url": "https://www.youtube.com/@sculpt.withbeth"
+        },
+        {
+          "name": "BurpeeGirl",
+          "url": "https://www.youtube.com/@BurpeeGirlLiss"
+        },
+        {
+          "name": "Posture Tonic by Jacinta Brown",
+          "url": "https://www.youtube.com/@PostureTonic"
+        },
+        {
+          "name": "Eleni Fit",
+          "url": "https://www.youtube.com/@EleniFit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/christmas-cardio-strength-stretch/plan.json",
+      "cover": null,
+      "preview": [
+        "jTN3Mu-Y1NQ",
+        "fH69AZjDBPU",
+        "o_Bd0unVcds",
+        "fcXbL8JMTIw"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 26,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "No Jumping",
+          "Cardio",
+          "Pilates",
+          "Strength",
+          "Stretching",
+          "Walking",
+          "Body & Mind",
+          "Dance",
+          "Yoga",
+          "Aerobics",
+          "HIIT"
+        ],
+        "bodyParts": [
+          "full_body",
+          "arms",
+          "back",
+          "core"
+        ],
+        "equipment": [
+          "dumbbells"
+        ],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": [
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "christmas-dance-party",
+      "name": "Christmas Dance Party: All Levels: 4 Weeks",
+      "category": "dance",
+      "categories": [
+        "dance",
+        "cardio"
+      ],
+      "description": "Four weeks of Christmas dance cardio, with three sessions per week and no equipment needed. Start with 10–22-minute routines in week one and build toward the 40-minute no-jumping mashup. Keep steps small, slow the pace or step instead of hopping whenever you like.",
+      "summary": {
+        "en": "Four weeks of Christmas dance cardio for all levels, from 10-minute routines to a 40-minute low-impact mashup.",
+        "pl": "Cztery tygodnie świątecznego tanecznego cardio dla każdego, od 10-minutowych układów do 40-minutowego miksu bez skakania."
+      },
+      "credits": [
+        {
+          "name": "Pamela Reif",
+          "url": "https://www.youtube.com/@PamelaRf1"
+        },
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        },
+        {
+          "name": "Dr.Emeljana | BeatFlow 💗",
+          "url": "https://www.youtube.com/@dr.emeljana.beatflow"
+        },
+        {
+          "name": "and8 Fitness",
+          "url": "https://www.youtube.com/@and8Fitness"
+        },
+        {
+          "name": "Fabfit50plus",
+          "url": "https://www.youtube.com/@fabfit50plus"
+        },
+        {
+          "name": "MadFit",
+          "url": "https://www.youtube.com/@MadFit"
+        },
+        {
+          "name": "Glowild Wellness",
+          "url": "https://www.youtube.com/@GlowildWellness"
+        },
+        {
+          "name": "Glowwithalexandra",
+          "url": "https://www.youtube.com/@Glowwithalexandra"
+        },
+        {
+          "name": "BurpeeGirl",
+          "url": "https://www.youtube.com/@BurpeeGirlLiss"
+        },
+        {
+          "name": "Up to the BEat Fit",
+          "url": "https://www.youtube.com/@uptothebeatfit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/christmas-dance-party/plan.json",
+      "cover": null,
+      "preview": [
+        "0kS0Q-x08c4",
+        "BCMtrC9Xb0k",
+        "QWYwVaUlyys",
+        "ySB2P3Z1eNI"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 24,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Dance",
+          "No Jumping",
+          "Aerobics",
+          "Seniors",
+          "Walking"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "japanese-interval-walking",
+      "name": "Japanese Interval Walking: 4-Week Plan",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio"
+      ],
+      "description": "Twelve distinct Japanese interval-walking follow-alongs progress from 20-minute beginner sessions toward 30–36 minute workouts. Use an easy pace for the gentle blocks and a comfortably brisk pace for the faster blocks.",
+      "summary": {
+        "en": "Four weeks of Japanese 3×3 interval walking at home, from 20-minute beginner walks to 35-minute sessions, alternating easy and brisk minutes.",
+        "pl": "Cztery tygodnie japońskiego marszu interwałowego 3×3 w domu, od 20-minutowych marszów dla początkujących do 35-minutowych sesji, na zmianę spokojnie i szybko."
+      },
+      "credits": [
+        {
+          "name": "Glow Walk with Lumi",
+          "url": "https://www.youtube.com/@littlelightdanceworkout"
+        },
+        {
+          "name": "KeikoFlex",
+          "url": "https://www.youtube.com/@KeikoFlex"
+        },
+        {
+          "name": "Millionaire Hoy Fitness",
+          "url": "https://www.youtube.com/@MillionaireHoyFitness"
+        },
+        {
+          "name": "Lucy Wyndham-Read",
+          "url": "https://www.youtube.com/@lucywyndhamread"
+        },
+        {
+          "name": "Improved Health",
+          "url": "https://www.youtube.com/@ImprovedHealth"
+        },
+        {
+          "name": "Tess & Yoann",
+          "url": "https://www.youtube.com/@tessandyoann"
+        },
+        {
+          "name": "Jamie Mckagan Fitness",
+          "url": "https://www.youtube.com/@jamiemckaganfitness"
+        },
+        {
+          "name": "Get Fit With Rick",
+          "url": "https://www.youtube.com/@rickbhullarfitness"
+        },
+        {
+          "name": "SeniorShape Fitness",
+          "url": "https://www.youtube.com/@SeniorShapeFitness"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/japanese-interval-walking/plan.json",
+      "cover": null,
+      "preview": [
+        "ViAd_UnKxvE",
+        "ftkyLz2E7gM",
+        "F4gRvJB9CuQ",
+        "kBGgxvSVbFE"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 33,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Walking",
+          "HIIT",
+          "Stretching"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "shrek-swamp-sweat-and-stretch",
+      "name": "Shrek: Swamp Sweat & Stretch",
+      "category": "dance",
+      "categories": [
+        "dance",
+        "cardio"
+      ],
+      "description": "Five trips to the swamp: two Kyra Pro dance workouts, two emkfit dance HIIT sessions, and a Shannon Stretches break in the middle. Each session runs 21–26 minutes. No equipment needed.",
+      "summary": {
+        "en": "Five trips to the swamp: Shrek dance workouts, dance HIIT and a stretch break in the middle, 21–26 minutes each.",
+        "pl": "Pięć wypraw na bagna: taneczne treningi ze Shrekiem, taneczny HIIT i rozciąganie w połowie, po 21–26 minut."
+      },
+      "credits": [
+        {
+          "name": "Kyra Pro",
+          "url": "https://www.youtube.com/@KyraPro"
+        },
+        {
+          "name": "emkfit",
+          "url": "https://www.youtube.com/@emkfit"
+        },
+        {
+          "name": "Shannon Stretches",
+          "url": "https://www.youtube.com/@shannon_stretches"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "intermediate",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/shrek-swamp-sweat-and-stretch/plan.json",
+      "cover": "plans/shrek-swamp-sweat-and-stretch/cover.jpg",
+      "preview": [
+        "hfWEPVTLGzI",
+        "FfOHDOqUhac",
+        "f2RUPnbhjdw",
+        "KQbftHWXKXI"
+      ],
+      "stats": {
+        "workouts": 5,
+        "videos": 5,
+        "sessionMinutes": 23,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Dance",
+          "HIIT",
+          "Body & Mind",
+          "Stretching"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [],
+        "themes": [
+          "movies",
+          "Shrek"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "too-cold-walk-12-miles-at-home",
+      "name": "Too Cold? Walk 12 Miles at Home",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio"
+      ],
+      "description": "Two ordered 1–2–3 mile indoor walking sequences, using every selected video exactly once for 12 advertised miles. Build pace across each sequence; on the final intense 3-mile walk, reduce speed and marching range as needed for a lower-intensity option.",
+      "summary": {
+        "en": "Too cold to go out? Walk 12 miles at home over two weeks, in two 1, 2 and 3-mile sequences that build your pace.",
+        "pl": "Za zimno na spacer? Przejdź 12 mil w domu w dwa tygodnie, w dwóch seriach po 1, 2 i 3 mile, coraz szybszym tempem."
+      },
+      "credits": [
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        },
+        {
+          "name": "Walk at Home",
+          "url": "https://www.youtube.com/@LeslieSansonesWalkatHome"
+        },
+        {
+          "name": "Tess & Yoann",
+          "url": "https://www.youtube.com/@tessandyoann"
+        },
+        {
+          "name": "MRLONDON",
+          "url": "https://www.youtube.com/@MrLondonTV"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/too-cold-walk-12-miles-at-home/plan.json",
+      "cover": null,
+      "preview": [
+        "jh_5SuWsSUY",
+        "AEREJOT_Mpc",
+        "mdUmbgwNxiE",
+        "l3s_PaD6ngs"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 6,
+        "sessionMinutes": 30,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Walking"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [],
+        "intensity": [
+          "high"
+        ]
+      }
+    },
+    {
+      "slug": "treadmill-adventures-video-game-run-club",
+      "name": "Treadmill Adventures with Video Game Run Club: 4 Weeks",
+      "category": "cardio",
+      "categories": [
+        "cardio"
+      ],
+      "description": "Four weeks of treadmill routes through video-game worlds. Train on days 1, 3 and 5 each week. Start with 15–25 minute outings and build toward longer routes. Walk scenic sessions at your own pace or jog if comfortable. On guided intervals, change pace only as much as feels manageable. The finale is a scenic Witcher 3 route.",
+      "summary": {
+        "en": "Four weeks of treadmill runs and walks through Zelda, Witcher, Elden Ring, Skyrim and other game worlds, from 15-minute outings to a 60-minute finale.",
+        "pl": "Cztery tygodnie biegów i marszów na bieżni przez światy Zeldy, Wiedźmina, Elden Ring, Skyrima i innych gier, od 15-minutowych tras do 60-minutowego finału."
+      },
+      "credits": [
+        {
+          "name": "Video Game Run Club",
+          "url": "https://www.youtube.com/@VideoGameRunClub"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "intermediate",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/treadmill-adventures-video-game-run-club/plan.json",
+      "cover": null,
+      "preview": [
+        "_k4xzngajWo",
+        "hcPAHO53knQ",
+        "edLAtt0l6FE",
+        "NMGOrA707ig"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 12,
+        "sessionMinutes": 35,
+        "weeks": 4,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Running",
+          "HIIT"
+        ],
+        "bodyParts": [],
+        "equipment": [
+          "treadmill"
+        ],
+        "themes": [
+          "video_games"
+        ],
+        "intensity": [
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "walk-at-home-with-disney",
+      "name": "Walk at Home with Disney: 3-Week Walking Cardio",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio"
+      ],
+      "description": "Nine single-video walking cardio sessions in the requested order, progressing from shorter Disney step walks and beginner miles toward faster, longer indoor walks. The advertised total is 9 miles plus 8,570 steps, roughly 13.3 miles combined.",
+      "summary": {
+        "en": "Three weeks of walking cardio to Disney songs and indoor miles, building from 13-minute step walks to a 3-mile walk.",
+        "pl": "Trzy tygodnie marszowego cardio do piosenek Disneya i domowych mil, od 13-minutowych marszów do 3-milowego spaceru."
+      },
+      "credits": [
+        {
+          "name": "Kyra Pro",
+          "url": "https://www.youtube.com/@KyraPro"
+        },
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/walk-at-home-with-disney/plan.json",
+      "cover": "plans/walk-at-home-with-disney/cover.jpg",
+      "preview": [
+        "alCo7nu9QGY",
+        "jh_5SuWsSUY",
+        "1NJQw5sBidY",
+        "N-2MMkhBfm4"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 21,
+        "weeks": 3,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Walking",
+          "Dance"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "mat",
+          "no_equipment"
+        ],
+        "themes": [
+          "movies"
+        ],
+        "intensity": [
+          "low",
+          "medium"
+        ]
+      }
+    },
+    {
+      "slug": "walking-cardio-with-growwithjo",
+      "name": "Walking Cardio with growwithjo",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio"
+      ],
+      "description": "A beginner-friendly six-session indoor walking progression that starts with low-impact walks and builds toward longer 32–39 minute sessions for consistency and stamina. Keep any weights optional and prioritize a comfortable, sustainable pace.",
+      "summary": {
+        "en": "Six indoor walking workouts with growwithjo, from easy low-impact walks to longer 32-minute sessions, plus a 90s dance-party walk.",
+        "pl": "Sześć domowych marszów z growwithjo, od spokojnych marszów bez skakania do dłuższych 32-minutowych sesji, plus marsz z imprezą w stylu lat 90."
+      },
+      "credits": [
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-01",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/walking-cardio-with-growwithjo/plan.json",
+      "cover": "plans/walking-cardio-with-growwithjo/cover.jpg",
+      "preview": [
+        "nmNCH-Ueq8E",
+        "N-2MMkhBfm4",
+        "fGTP6CzMtrE",
+        "yV4jyj8Hr1g"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 5,
+        "sessionMinutes": 26,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Walking",
+          "Dance"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "character-quest",
+      "name": "Character Quest: Kids’ Move & Play",
+      "category": "kids",
+      "categories": [
+        "kids",
+        "yoga",
+        "dance"
+      ],
+      "description": "Two weeks of instructor-led character movement for kids. Follow along with Mario, Ninja Turtles, Elsa and Minions yoga, Moana vs. Stitch walking, and Encanto dance. Three sessions per week, with room to slow down, pause or join in at your own pace.",
+      "summary": {
+        "en": "Move and play along with Mario, the Ninja Turtles, Moana, Elsa, Encanto and the Minions: short yoga, dance and walking adventures for kids.",
+        "pl": "Ruch i zabawa z Mario, Żółwiami Ninja, Vaianą, Elsą, Encanto i Minionkami: krótkie przygody z jogą, tańcem i marszem dla dzieci."
+      },
+      "credits": [
+        {
+          "name": "Cosmic Kids Yoga",
+          "url": "https://www.youtube.com/@CosmicKidsYoga"
+        },
+        {
+          "name": "Kyra Pro",
+          "url": "https://www.youtube.com/@KyraPro"
+        },
+        {
+          "name": "Momosh Yoga",
+          "url": "https://www.youtube.com/@MomoshYoga"
+        },
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-11-29",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [
+        "kids-family"
+      ],
+      "order": 2,
+      "file": "plans/character-quest/plan.json",
+      "cover": null,
+      "preview": [
+        "RGMj6yBKSTM",
+        "wG3ULL65PG8",
+        "gXg4nq_C0vU",
+        "6owdVoXVTqk"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 6,
+        "sessionMinutes": 14,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Kids",
+          "Yoga",
+          "Body & Mind",
+          "Dance",
+          "Flexibility",
+          "No Jumping",
+          "Walking"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "kids-ball-and-balance",
+      "name": "Kids’ Ball & Balance",
+      "category": "kids",
+      "categories": [
+        "kids",
+        "balance"
+      ],
+      "description": "Two weeks of playful balance and coordination. Each week mixes two gym-ball activities with a no-equipment movement break. Includes both Pilates by Agi Ball and Fun sessions, a follow-along balance class and an animal-movement game. Have a grown-up nearby for gym-ball work, use a ball sized for the child on a nonslip surface, and pause the Emerge video to try each movement together.",
+      "summary": {
+        "en": "Two weeks of playful balance and coordination for kids, with fun gym-ball sessions and animal moves.",
+        "pl": "Dwa tygodnie zabawy w równowagę i koordynację dla dzieci: ćwiczenia z piłką gimnastyczną i ruchy zwierząt."
+      },
+      "credits": [
+        {
+          "name": "Kids Fitness",
+          "url": "https://www.youtube.com/@KidsFitnessFun"
+        },
+        {
+          "name": "Prime Coaching Sport",
+          "url": "https://www.youtube.com/@PrimeCoachingSport"
+        },
+        {
+          "name": "Pilates by Agi",
+          "url": "https://www.youtube.com/@Pilatesbyagi"
+        },
+        {
+          "name": "Emerge Pediatric Therapy",
+          "url": "https://www.youtube.com/@emergepediatrictherapy"
+        },
+        {
+          "name": "Move with Luna",
+          "url": "https://www.youtube.com/@movewithluna50"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-11-29",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [
+        "kids-family"
+      ],
+      "order": 3,
+      "file": "plans/kids-ball-and-balance/plan.json",
+      "cover": null,
+      "preview": [
+        "eU-0zXYcHL4",
+        "CwdbEUjyf8U",
+        "BzJtlkBDh-8",
+        "Yb1C1QeY2y4"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 6,
+        "sessionMinutes": 10,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Kids",
+          "Pilates",
+          "Body & Mind",
+          "Strength",
+          "Yoga"
+        ],
+        "bodyParts": [
+          "hips"
+        ],
+        "equipment": [
+          "gym_ball"
+        ],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "quick-movement-breaks",
+      "name": "Quick Movement Breaks with Joe Wicks",
+      "category": "kids",
+      "categories": [
+        "kids",
+        "cardio"
+      ],
+      "description": "Six playful movement breaks from Joe Wicks, spread across two weeks. Most take about 6 minutes, with a longer quiz, teddy-bear workout, and Spin the Wheel. Bring a soft toy for the teddy-bear session. Pause for water or swap hops for steps whenever you like.",
+      "summary": {
+        "en": "Six short, playful movement breaks with Joe Wicks, about 6 to 11 minutes each. Nothing to set up: press play and move.",
+        "pl": "Sześć krótkich, zabawnych przerw na ruch z Joe Wicksem, każda około 6–11 minut. Nic nie trzeba przygotowywać: włącz i ruszaj się."
+      },
+      "credits": [
+        {
+          "name": "The Body Coach TV by Joe Wicks",
+          "url": "https://www.youtube.com/@TheBodyCoachTV"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-11-29",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [
+        "kids-family"
+      ],
+      "order": 1,
+      "file": "plans/quick-movement-breaks/plan.json",
+      "cover": null,
+      "preview": [
+        "IEC0If4oVtE",
+        "H1qPzxQDj2w",
+        "casrkhQmxus",
+        "vzA8wMx-gew"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 6,
+        "sessionMinutes": 8,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Kids"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "zrob-kroki-w-domu",
+      "name": "Zrób kroki w domu",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "reduction"
+      ],
+      "description": "Sześć chodzonych sesji ułożonych na dwa tygodnie: po trzy treningi w każdym, z marszami Trening Domowy rozłożonymi między oba tygodnie. Każdy film występuje dokładnie raz, a finałem jest 35-minutowy trening Misja Fit.",
+      "summary": {
+        "en": "Six indoor walking workouts over two weeks, finishing with a 35-minute, 10,000-step session.",
+        "pl": "Sześć marszowych treningów w domu na dwa tygodnie, na koniec 35-minutowy trening na 10 000 kroków."
+      },
+      "credits": [
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        },
+        {
+          "name": "Trening Domowy",
+          "url": "https://www.youtube.com/@TreningDomowy"
+        },
+        {
+          "name": "Misja Fit",
+          "url": "https://www.youtube.com/@MisjaFit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-11-29",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/zrob-kroki-w-domu/plan.json",
+      "cover": null,
+      "preview": [
+        "kgvspF5sj8I",
+        "jStNI9FvNow",
+        "loD92GzBMtI",
+        "oh7D-7g-iJo"
+      ],
+      "stats": {
+        "workouts": 6,
+        "videos": 6,
+        "sessionMinutes": 20,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Standing",
+          "Walking",
+          "No Jumping"
+        ],
+        "bodyParts": [],
+        "equipment": [],
+        "themes": [],
+        "intensity": []
+      }
+    },
+    {
       "slug": "dont-be-so-stiff",
       "name": "Don't Be So Stiff",
-      "category": "flexibility",
+      "category": "stretching",
+      "categories": [
+        "stretching"
+      ],
       "description": "Short, approachable stretching sessions that build toward fuller 30-minute routines from the third week.",
       "summary": {
         "en": "Short, approachable stretching sessions that build toward fuller 30-minute routines from the third week.",
@@ -22,7 +1273,18 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "level": "beginner",
+      "focus": [
+        "back"
+      ],
+      "light": true,
       "easy": true,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
       "file": "plans/dont-be-so-stiff/plan.json",
       "cover": null,
       "preview": [
@@ -63,6 +1325,7 @@
           "full_body"
         ],
         "equipment": [],
+        "themes": [],
         "intensity": [
           "low"
         ]
@@ -71,7 +1334,11 @@
     {
       "slug": "reduction-endurance",
       "name": "Reduction & Endurance",
-      "category": "Reduction & Endurance",
+      "category": "reduction",
+      "categories": [
+        "reduction",
+        "cardio"
+      ],
       "description": "A 14-session progression built around cardio endurance, HIIT, and full-body strength work, with lower-intensity and low-impact sessions placed regularly for recovery. Most sessions land close to 30 minutes by combining warm-ups, focused training blocks, and lighter finishers.",
       "summary": {
         "en": "Cardio endurance, HIIT and full-body strength, with lower-intensity sessions placed in for recovery.",
@@ -89,7 +1356,18 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "level": "intermediate",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
       "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
       "file": "plans/reduction-endurance/plan.json",
       "cover": null,
       "preview": [
@@ -130,6 +1408,7 @@
           "lower_body"
         ],
         "equipment": [],
+        "themes": [],
         "intensity": []
       }
     },
@@ -137,6 +1416,9 @@
       "slug": "reduction-for-beginners",
       "name": "Reduction for Beginners",
       "category": "reduction",
+      "categories": [
+        "reduction"
+      ],
       "description": "A gradual beginner-focused reduction plan blending low-impact cardio, functional strength, occasional HIIT, and regular mobility sessions. Strength-focused sessions appear consistently while easier Pilates, stretching, and low-impact days keep the progression manageable.",
       "summary": {
         "en": "Low-impact cardio, functional strength and regular mobility — a gradual start you can actually keep up.",
@@ -158,7 +1440,18 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
       "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
       "file": "plans/reduction-for-beginners/plan.json",
       "cover": null,
       "preview": [
@@ -205,6 +1498,7 @@
           "core"
         ],
         "equipment": [],
+        "themes": [],
         "intensity": [
           "low"
         ]
@@ -213,7 +1507,11 @@
     {
       "slug": "stay-active-20-minutes-a-day",
       "name": "Stay Active - Just 20 MINUTES a Day!",
-      "category": "20-min workouts",
+      "category": "cardio",
+      "categories": [
+        "cardio",
+        "strength"
+      ],
       "description": "A balanced 14-session rotation of cardio, strength, Pilates, core work, and mobility, with easier sessions regularly placed between higher-intensity workouts. Most sessions land close to 20 minutes using a warm-up and cool-down where appropriate.",
       "summary": {
         "en": "Cardio, strength, Pilates and core work in a balanced rotation, with most sessions landing near 20 minutes.",
@@ -235,7 +1533,18 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
       "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
       "file": "plans/stay-active-20-minutes-a-day/plan.json",
       "cover": null,
       "preview": [
@@ -283,6 +1592,7 @@
           "lower_body"
         ],
         "equipment": [],
+        "themes": [],
         "intensity": [
           "low",
           "high"
@@ -293,6 +1603,9 @@
       "slug": "strong-core-back",
       "name": "Strong Core & Back",
       "category": "strength",
+      "categories": [
+        "strength"
+      ],
       "description": "A gradual 20-session core and back strength plan alternating emphasis to keep it manageable. Every fourth session is dedicated to stretching or low-intensity mobility, with warm-ups and cool-downs included around most strength sessions.",
       "summary": {
         "en": "Core and back strength that alternates its focus, with a stretching or mobility session every fourth workout.",
@@ -310,7 +1623,19 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-10-15",
+      "level": "intermediate",
+      "focus": [
+        "core",
+        "back"
+      ],
+      "light": false,
       "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
       "file": "plans/strong-core-back/plan.json",
       "cover": null,
       "preview": [
@@ -356,6 +1681,7 @@
           "chest"
         ],
         "equipment": [],
+        "themes": [],
         "intensity": [
           "low"
         ]

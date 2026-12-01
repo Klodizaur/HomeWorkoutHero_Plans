@@ -1,0 +1,175 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-11-29T14:56:34.404Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Quick Movement Breaks with Joe Wicks",
+      "category": "Movement breaks",
+      "description": "Six playful movement breaks from Joe Wicks, spread across two weeks. Most take about 6 minutes, with a longer quiz, teddy-bear workout, and Spin the Wheel. Bring a soft toy for the teddy-bear session. Pause for water or swap hops for steps whenever you like.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "5 Minute Move Energising Kids Workout | The Body Coach TV",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "IEC0If4oVtE",
+              "externalUrl": "https://www.youtube.com/watch?v=IEC0If4oVtE",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "5 Minute Move Energising Kids Workout | The Body Coach TV",
+              "durationSeconds": 371,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "5 Minute Move Kids fun Workout | The Body Coach TV",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "H1qPzxQDj2w",
+              "externalUrl": "https://www.youtube.com/watch?v=H1qPzxQDj2w",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "5 Minute Move Kids fun Workout | The Body Coach TV",
+              "durationSeconds": 360,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "10 Minute Kids Quiz Workout | The Body Coach TV",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "casrkhQmxus",
+              "externalUrl": "https://www.youtube.com/watch?v=casrkhQmxus",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "10 Minute Kids Quiz Workout | The Body Coach TV",
+              "durationSeconds": 664,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "5 Minute Energising Fun Kids Workout | The Body Coach TV",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "vzA8wMx-gew",
+              "externalUrl": "https://www.youtube.com/watch?v=vzA8wMx-gew",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "5 Minute Energising Fun Kids Workout | The Body Coach TV",
+              "durationSeconds": 365,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "10 Minute Kids Teddy Bear Workout | The Body Coach TV",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "W-BuvorksC8",
+              "externalUrl": "https://www.youtube.com/watch?v=W-BuvorksC8",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "10 Minute Kids Teddy Bear Workout | The Body Coach TV",
+              "durationSeconds": 689,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "8 Minute SPIN THE WHEEL Kids Workout | The Body Coach TV",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "Qjcw2Vov_5k",
+              "externalUrl": "https://www.youtube.com/watch?v=Qjcw2Vov_5k",
+              "externalPlaylistId": "PLZ8z1F9GcZWw",
+              "externalPlaylistTitle": "Quick Movement Breaks with Joe Wicks",
+              "channelName": "The Body Coach TV by Joe Wicks",
+              "channelUrl": "https://www.youtube.com/@TheBodyCoachTV",
+              "title": "8 Minute SPIN THE WHEEL Kids Workout | The Body Coach TV",
+              "durationSeconds": 551,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

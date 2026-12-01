@@ -1,0 +1,180 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-11-29T14:58:30.397Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Zrób kroki w domu",
+      "category": "Walking",
+      "description": "Sześć chodzonych sesji ułożonych na dwa tygodnie: po trzy treningi w każdym, z marszami Trening Domowy rozłożonymi między oba tygodnie. Każdy film występuje dokładnie raz, a finałem jest 35-minutowy trening Misja Fit.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "GET YOUR STEPS IN AT HOME! 🔥 15 MIN | walking cardio workout to music 🎵",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "kgvspF5sj8I",
+              "externalUrl": "https://www.youtube.com/watch?v=kgvspF5sj8I",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "GET YOUR STEPS IN AT HOME! 🔥 15 MIN | walking cardio workout to music 🎵",
+              "durationSeconds": 1081,
+              "description": "A co gdyby na treningu po prostu… robić kroki? 🚶‍♀️🎶 Czas na zupełnie NOWY format na Codziennie Fit! Dzisiaj zapraszam Was na 15-minutowy WALKING CARDIO, czyli trening, podczas którego będziemy nabijać kroki w rytm muzyki! ❤️\n\nJeśli czujecie, że za mało się ruszacie, chcecie dorzucić trochę aktywności do swojego dnia albo po prostu macie ochotę na przyjemne cardio bez skakania i wielkiej intensywności – ten trening jest dla Was!\n\nCZEGO SIĘ SPODZIEWAĆ?\n\nPrzez 15 minut będziemy wykonywać proste kroki w rytm muzyki: marsz w miejscu, kroki w bok, do przodu, unoszenie kolan i wiele innych!\n\nNie musicie znać żadnej choreografii ani mieć tanecznych zdolności. Wszystkie ruchy są łatwe do powtórzenia, więc wystarczy włączyć trening i ruszać się razem ze mną!\n\n✅ 15 minut ruchu do muzyki\n✅ Bez skakania\n✅ Bez sprzętu\n✅ Cały trening na stojąco\n✅ Proste kroki, bez skomplikowanej choreografii\n\nTo świetna opcja na dodatkową porcję ruchu, aktywną przerwę od siedzenia albo po prostu poprawę humoru! 🥰\n\nKoniecznie dajcie znać w komentarzach, jak podoba Wam się WALKING CARDIO i czy chcecie więcej takich treningów! ❤️\n\n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/pobierz\n\nMatę z której korzystam podczas treningów to oryginalna mata Codziennie Fit - możesz ją dostać tutaj:\nhttps://sklep.codzienniefit.pl/maty\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka:\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\nSave Your Tears by The Weeknd, https://t.lickd.co/l/vgB6KLEvJN4\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\nPompeii by Bastille, https://t.lickd.co/l/ArvW1zmnGdy\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\nFamily Affair (Dance For Me) by David Guetta, https://t.lickd.co/l/NQn2dxlvpK6\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\n2 Be Loved (Am I Ready) by Lizzo, https://t.lickd.co/l/YmDzGBq30QV\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\nDon't Start Now by Dua Lipa, https://t.lickd.co/l/dqlG14MXEXb",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "Walking"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "20 MIN TRENING CARDIO NA SPALANIE KALORII - Szybki Marsz - Walking Workout for Weight Loss",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "jStNI9FvNow",
+              "externalUrl": "https://www.youtube.com/watch?v=jStNI9FvNow",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Trening Domowy",
+              "channelUrl": "https://www.youtube.com/@TreningDomowy",
+              "title": "20 MIN TRENING CARDIO NA SPALANIE KALORII - Szybki Marsz - Walking Workout for Weight Loss",
+              "durationSeconds": 1205,
+              "description": "20 MIN TRENING NA STOJĄCO - Szybki Marsz na Spalanie Kalorii - Walking Workout for Weight Loss\nZapraszam na 20 min maszerowanie świetne na spalanie kalorii, wszytskie ćwiczenia wykonywane na stojąco.\n\nAby szybko zobaczyć efekty trenuj regularnie i dbaj o zdrową dietę ☺️\n\ntrening na spalanie kalorii, maszerowanie w domu, trening na stojaco, walking workout,weight loss, calorie burning workout",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "Walking"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "NO-JUMP WORKOUT 🔥 20 MIN. | quick cardio no mat, standing | low impact",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "loD92GzBMtI",
+              "externalUrl": "https://www.youtube.com/watch?v=loD92GzBMtI",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "NO-JUMP WORKOUT 🔥 20 MIN. | quick cardio no mat, standing | low impact",
+              "durationSeconds": 1408,
+              "description": "20 minut cardio bez skakania - z tym treningiem naprawdę nie ma wymówek, bo to idealny zestaw na wyjazd, święta, kiedy macie mało czasu albo nie możecie skakać, bo sąsiadka będzie się gniewać XD\n\nPrzed Wami szybki trening express - low impact cardio, czyli ciche cardio bez skakania i bez tupania, a także bez maty i na stojąco. Zrobiłam tutaj pełen serwis dla Was XD\n\nPopracujemy nad kondycją, podkręcimy tętno, rozruszamy się, spalimy trochę kalorii i poprawimy sobie humory - a to wszystko w 20 minut.  🔥\n\nTym razem nie ćwiczę sama – towarzyszą mi dwie dziewczyny z naszej społeczności Codziennie Fit #druzynaCF ❤️ które wygrały udział w nagraniach dzięki relacjonowaniu wyzwania ❤️ \nAnia https://www.instagram.com/lo_dy_zan_ka/\nKamila https://www.instagram.com/kamila.jaskot.5/\n\nCZEGO SIĘ SPODZIEWAĆ?\n🔥 20 minut treningu cardio bez skakania (LOW IMPACT)\n🔥 bez maty, na stojąco\n🔥 proste ćwiczenia na całe ciało,\n🔥 popracujemy nad kondycją i wytrzymałością,\n🔥 spalimy kalorie i zrobimy naprawdę porządny, ale krótki trening\n\n00:00 - 00:45 Wstęp\n00:46 - 05:16 Rozgrzewka\n05:17 - 12:41 Obwód 1\n12:42 - 19:31 Obwód 2\n19:32 - 21:16 Schłodzenie\n21:17 - 23:28 Wspierający\n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/pobierz\n\nMatę z której korzystam podczas treningów to oryginalna mata Codziennie Fit - możesz ją dostać tutaj:\nhttps://sklep.codzienniefit.pl/maty\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "No Jumping"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "20 MIN SZYBKI MARSZ NA SPALANIE KALORII🔥Trening na Stojąco - Maszerowanie Spalanie",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "oh7D-7g-iJo",
+              "externalUrl": "https://www.youtube.com/watch?v=oh7D-7g-iJo",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Trening Domowy",
+              "channelUrl": "https://www.youtube.com/@TreningDomowy",
+              "title": "20 MIN SZYBKI MARSZ NA SPALANIE KALORII🔥Trening na Stojąco - Maszerowanie Spalanie",
+              "durationSeconds": 1221,
+              "description": "TRENING NA SPALANIE KALORII - Maszerowanie - Ćwiczenia na Stojąco\nZapraszam na 20 minutowy marsz w domu, jest to trening na stojąco świetny na spalanie.\n\nAby szybko zobaczyć efekty trenuj regularnie i dbaj o zdrową dietę ☺️\n\nmaszerowanie w domu, maszerowanie na spalanie, spalanie kalorii, trening na spalanie tłuszczu,CAMINHADA EM CASA, cwiczeniana stojaco",
+              "equipment": [],
+              "trainingType": [
+                "Walking",
+                "Standing"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "20 MIN BRIGHT MARCH - Standing Cardio Workout - BURN CALORIES🔥",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "GX_45aCN6zU",
+              "externalUrl": "https://www.youtube.com/watch?v=GX_45aCN6zU",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Trening Domowy",
+              "channelUrl": "https://www.youtube.com/@TreningDomowy",
+              "title": "20 MIN BRIGHT MARCH - Standing Cardio Workout - BURN CALORIES🔥",
+              "durationSeconds": 1219,
+              "description": "20 MIN SZYBKI MARSZ - Cardio Trening na Stojąco - SPALAMY KALORII🔥\nZapraszam na trening cardio na stojąco, jest to szybki marsz na spalanie!\n\nAby szybko zobaczyć efekty trenuj regularnie i dbaj o zdrową dietę ☺️\n\nmaszerowanie na spalanie kalorii, szybki marsz na spalanie, trening cardio",
+              "equipment": [],
+              "trainingType": [
+                "Cardio",
+                "Standing"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "name": "Misja Fit Dzień 25 👣 TRENING 10 000 KROKÓW W 30 MINUT 👣| TRENING SPALAJĄCY TŁUSZCZ NA STOJĄCO",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "2FlJGCpuakA",
+              "externalUrl": "https://www.youtube.com/watch?v=2FlJGCpuakA",
+              "externalPlaylistId": "PLYPoeKvdJR4s",
+              "externalPlaylistTitle": "Zrób kroki w domu",
+              "channelName": "Misja Fit",
+              "channelUrl": "https://www.youtube.com/@MisjaFit",
+              "title": "Misja Fit Dzień 25 👣 TRENING 10 000 KROKÓW W 30 MINUT 👣| TRENING SPALAJĄCY TŁUSZCZ NA STOJĄCO",
+              "durationSeconds": 2115,
+              "description": "Trening 10 000 kroków, który dla Was przygotowałam jest innowacją! To trening wykonany w całości na stojąco! To trening spalający tkankę tłuszczową! Jest on idealny dla osób początkujących! 👣 To 30 minutowy trening cardio! \n\nJeżeli film Ci się podoba - daj kciuk w górę. Subskrybuj mój kanał, by być ze mną na bieżąco. \n\n➞ www.youtube.com/c/MisjaFit?sub_confirmation=1 \n\nSOCIAL MEDIA: \n➞ http://instagram.com/misja.fit \n➞ https://www.facebook.com/misja.fit/ \n\n♡ Kontakt i zapytania: misja.fit@gmail.com ♡",
+              "equipment": [],
+              "trainingType": [
+                "Standing"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "beginner"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

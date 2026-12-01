@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "en": "Two weeks of playful balance and coordination for kids, with fun gym-ball sessions and animal moves.",
+    "pl": "Dwa tygodnie zabawy w równowagę i koordynację dla dzieci: ćwiczenia z piłką gimnastyczną i ruchy zwierząt."
+  },
+  "credits": [
+    {
+      "name": "Kids Fitness",
+      "url": "https://www.youtube.com/@KidsFitnessFun"
+    },
+    {
+      "name": "Prime Coaching Sport",
+      "url": "https://www.youtube.com/@PrimeCoachingSport"
+    },
+    {
+      "name": "Pilates by Agi",
+      "url": "https://www.youtube.com/@Pilatesbyagi"
+    },
+    {
+      "name": "Emerge Pediatric Therapy",
+      "url": "https://www.youtube.com/@emergepediatrictherapy"
+    },
+    {
+      "name": "Move with Luna",
+      "url": "https://www.youtube.com/@movewithluna50"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-11-29",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "languages": [
+    "en"
+  ],
+  "collections": [
+    "kids-family"
+  ],
+  "order": 3,
+  "categories": [
+    "kids",
+    "balance"
+  ]
+}

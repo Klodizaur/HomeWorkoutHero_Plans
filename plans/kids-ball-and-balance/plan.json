@@ -1,0 +1,182 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-11-29T14:56:34.406Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Kids’ Ball & Balance",
+      "category": "Balance",
+      "description": "Two weeks of playful balance and coordination. Each week mixes two gym-ball activities with a no-equipment movement break. Includes both Pilates by Agi Ball and Fun sessions, a follow-along balance class and an animal-movement game. Have a grown-up nearby for gym-ball work, use a ball sized for the child on a nonslip surface, and pause the Emerge video to try each movement together.",
+      "workoutPattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "Kids Fitness Fun Fit Ball Workout",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "eU-0zXYcHL4",
+              "externalUrl": "https://www.youtube.com/watch?v=eU-0zXYcHL4",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Kids Fitness",
+              "channelUrl": "https://www.youtube.com/@KidsFitnessFun",
+              "title": "Kids Fitness Fun Fit Ball Workout",
+              "durationSeconds": 260,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Follow along Fitness Class - Balance exercises (all ages)",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "CwdbEUjyf8U",
+              "externalUrl": "https://www.youtube.com/watch?v=CwdbEUjyf8U",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Prime Coaching Sport",
+              "channelUrl": "https://www.youtube.com/@PrimeCoachingSport",
+              "title": "Follow along Fitness Class - Balance exercises (all ages)",
+              "durationSeconds": 523,
+              "description": "Fitness circuits 1: https://www.teacherspayteachers.com/Product/Fitness-Circuit-Station-cards-36-PE-gym-activities-Elementary-middle-school-3762896\n\nFitness circuits 2: https://www.teacherspayteachers.com/Product/Fitness-Circuit-Station-cards-Volume-2-36-more-PE-activities-for-grades-K-8-5849063\n\n• Website: https://www.PrimeCoachingSport.com\n• FB: https://www.facebook.com/PrimeCoachingSport\n• IG: @PrimeCoachingSport\n• TpT resource store: https://www.teacherspayteachers.com/Store/Prime-Coaching-Sport",
+              "equipment": [],
+              "trainingType": [],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Ball and Fun 2 - Kids Pilates with Gym Ball",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "BzJtlkBDh-8",
+              "externalUrl": "https://www.youtube.com/watch?v=BzJtlkBDh-8",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Pilates by Agi",
+              "channelUrl": "https://www.youtube.com/@Pilatesbyagi",
+              "title": "Ball and Fun 2 - Kids Pilates with Gym Ball",
+              "durationSeconds": 1238,
+              "description": "Pilates inspired fun exercises for kids  - with gym ball - part 2\nAfter months of lockdown and remote learning we really need to work hard on our posture. Most kids spent months with their mobiles, computers and other devices. Round neck, back and tight hamstrings are the most common problems now. We are working here on opening the front of the body and shortening the back. \nTime to rebalance our bodies\nJoin us for 20 minutes play and fun.\n\nFor more workout ideas visit:\n\nshopilates.co.uk\nInstagram/Equitness/\nFacebook/Equitness/",
+              "equipment": [
+                "gym_ball"
+              ],
+              "trainingType": [
+                "Kids",
+                "Pilates"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Ball and Fun - Kids Pilates with Equitness",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "Yb1C1QeY2y4",
+              "externalUrl": "https://www.youtube.com/watch?v=Yb1C1QeY2y4",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Pilates by Agi",
+              "channelUrl": "https://www.youtube.com/@Pilatesbyagi",
+              "title": "Ball and Fun - Kids Pilates with Equitness",
+              "durationSeconds": 721,
+              "description": "Pilates inspired fun exercises for kids  - with gym ball. \nNever too early to start to work on your child's balance, sensory development and development of gross motor skills. \nJoin us for 10 minutes play and fun.\n\nFor more workout ideas visit:\n\nhttps://equitness.com\nhttps://www.instagram.com/equitness/\nhttps://www.facebook.com/Equitness/",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Pilates",
+                "Body & Mind"
+              ],
+              "bodyParts": [
+                "hips"
+              ],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Muscle Strengthening for Children Using a Yoga Ball",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "sa4fuJ5nKnw",
+              "externalUrl": "https://www.youtube.com/watch?v=sa4fuJ5nKnw",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Emerge Pediatric Therapy",
+              "channelUrl": "https://www.youtube.com/@emergepediatrictherapy",
+              "title": "Muscle Strengthening for Children Using a Yoga Ball",
+              "durationSeconds": 687,
+              "description": "This week, Dr. Clara explains and demonstrates strengthening exercises you can do with your child at home using a yoga ball! These activities target the core, legs, ankles, hips, and arms while also incorporating games to keep your child motivated!\n\nIf you're concerned about your child's balance, coordination, or muscle tone, reach out to us today to speak with a Physical Therapist!\nhttps://emergepediatrictherapy.com/get_started/\n\nInsta: @emergepediatrictherapy\nFacebook: https://www.facebook.com/emergepediatrictherapy\n.\n.\n.\n#physicaltherapy #childdevelopment #pediatrictherapy #occupationaltherapy #speechtherapy #emergepediatrictherapy #durhamnc #carync #carrboronc\n\nMusic by www.bensound.com",
+              "equipment": [],
+              "trainingType": [
+                "Kids",
+                "Strength",
+                "Yoga"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        },
+        {
+          "name": "Animal Workout for Kids 🐸 5-Minute Move Like Animals | Brain Break Exercise | Move With Luna",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "N7tlCsjcqYQ",
+              "externalUrl": "https://www.youtube.com/watch?v=N7tlCsjcqYQ",
+              "externalPlaylistId": "PLD6tSun16tTc",
+              "externalPlaylistTitle": "Kids’ Ball & Balance",
+              "channelName": "Move with Luna",
+              "channelUrl": "https://www.youtube.com/@movewithluna50",
+              "title": "Animal Workout for Kids 🐸 5-Minute Move Like Animals | Brain Break Exercise | Move With Luna",
+              "durationSeconds": 321,
+              "description": "",
+              "equipment": [],
+              "trainingType": [
+                "Kids"
+              ],
+              "bodyParts": [],
+              "intensity": "",
+              "level": "all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "en": "Six short, playful movement breaks with Joe Wicks, about 6 to 11 minutes each. Nothing to set up: press play and move.",
+    "pl": "Sześć krótkich, zabawnych przerw na ruch z Joe Wicksem, każda około 6–11 minut. Nic nie trzeba przygotowywać: włącz i ruszaj się."
+  },
+  "credits": [
+    {
+      "name": "The Body Coach TV by Joe Wicks",
+      "url": "https://www.youtube.com/@TheBodyCoachTV"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-11-29",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "noEquipment": true,
+  "languages": [
+    "en"
+  ],
+  "collections": [
+    "kids-family"
+  ],
+  "order": 1,
+  "categories": [
+    "kids",
+    "cardio"
+  ]
+}

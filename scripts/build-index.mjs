@@ -11,7 +11,25 @@
  * A plan is a folder, plans/<slug>/, holding:
  *   plan.json   the file the app exports (Plans → ⋯ → Export). Read as-is.
  *   info.json   what the file doesn't say: a short summary, creator credits, date,
- *               and "easy": true for a gentle plan the app offers for Take it easy.
+ *               and the plan's at-a-glance facts:
+ *                 level        "beginner" | "intermediate" | "advanced"
+ *                 focus        1–2 body parts it works most, or ["full_body"]
+ *                 light        true: a light plan, offered first for Take it easy
+ *                              ("easy" is the older name and still works)
+ *                 noEquipment  true: nothing needed but a mat
+ *                 noJumping    true: quiet, joint-friendly (also true when every
+ *                              video is tagged No Jumping)
+ *                 languages    the language(s) its videos are in, as codes:
+ *                              ["en"], ["pl"], ["en", "pl"]
+ *                 collections  the website collections it's in, e.g.
+ *                              ["kids-family"] (its own page at /plans/kids/)
+ *                 order        its place in its collections, lowest first
+ *                 categories   its main categories, one to three, from: reduction,
+ *                              strength, cardio, dance, low-impact, stretching, yoga, balance, kids,
+ *                              e.g. ["reduction", "low-impact"]: it shows
+ *                              under each. The kinds of workout inside (Yoga,
+ *                              HIIT…) come from the videos' tags.
+ *               Missing level or focus is a warning, with a suggestion, not an error.
  *   cover.jpg   optional cover image (.jpg, .jpeg, .png or .webp). A plan
  *               exported with a cover carries it inside plan.json; when there's
  *               no cover file, that one is saved here as cover.<ext>. Without
@@ -37,9 +55,18 @@ const COVERS = ['cover.jpg', 'cover.jpeg', 'cover.png', 'cover.webp'];
 const MAX_PLAN_BYTES = 8 * 1024 * 1024;
 const EMBEDDED_TYPES = { 'image/jpeg': 'cover.jpg', 'image/png': 'cover.png', 'image/webp': 'cover.webp' };
 const MAX_COVER_BYTES = 1536 * 1024;
+const LEVELS = ['beginner', 'intermediate', 'advanced'];
+// The app's built-in body parts (server/src/tags.ts in the app).
+const BODY_PARTS = ['full_body', 'upper_body', 'lower_body', 'core', 'back', 'legs', 'arms', 'shoulders', 'glutes', 'chest', 'hips', 'pelvic_floor', 'neck'];
+const MAX_FOCUS = 2;
+// Website collections a plan can be in (each has its own page on the site).
+const COLLECTIONS = ['kids-family'];
+const LANGUAGE = /^[a-z]{2}$/;
 
 const errors = [];
 const fail = (slug, message) => errors.push(`${slug}: ${message}`);
+const warnings = [];
+const warn = (slug, message) => warnings.push(`${slug}: ${message}`);
 
 const readJson = (file, slug) => {
   try {
@@ -58,6 +85,13 @@ const median = values => {
 };
 
 /** Tag values across the plan's videos, most used first. */
+/* The main categories a plan can be listed under: few, with plain names, so
+   the website and the app can show them as one simple row. What kind of
+   workouts are inside (Yoga, HIIT, Dance…) comes from the videos' tags and is
+   a filter of its own. */
+const CATEGORIES = ['reduction', 'strength', 'cardio', 'dance', 'low-impact', 'stretching', 'yoga', 'balance', 'kids'];
+const MAX_CATEGORIES = 3;
+
 const tally = lists => {
   const counts = new Map();
   for (const list of lists) for (const value of new Set(list || [])) counts.set(value, (counts.get(value) || 0) + 1);
@@ -109,8 +143,51 @@ function checkInfo(slug, info) {
     }
   }
   if (typeof info.added !== 'string' || !DATE.test(info.added)) fail(slug, 'info.json needs added: "YYYY-MM-DD"');
-  if (info.easy !== undefined && typeof info.easy !== 'boolean') fail(slug, 'info.json easy must be true or false');
+  for (const flag of ['easy', 'light', 'noEquipment', 'noJumping']) {
+    if (info[flag] !== undefined && typeof info[flag] !== 'boolean') fail(slug, `info.json ${flag} must be true or false`);
+  }
+  if (info.level !== undefined && !LEVELS.includes(info.level)) fail(slug, `info.json level must be one of ${LEVELS.join(', ')}`);
+  if (info.focus !== undefined) {
+    if (!Array.isArray(info.focus) || info.focus.length === 0 || info.focus.length > MAX_FOCUS) {
+      fail(slug, `info.json focus must list 1–${MAX_FOCUS} body parts, or ["full_body"]`);
+    } else {
+      for (const part of info.focus) if (!BODY_PARTS.includes(part)) fail(slug, `info.json focus: "${part}" isn't a body part (use one of ${BODY_PARTS.join(', ')})`);
+      if (info.focus.includes('full_body') && info.focus.length > 1) fail(slug, 'info.json focus: "full_body" goes on its own');
+    }
+  }
+  if (info.languages !== undefined && (!Array.isArray(info.languages) || info.languages.length === 0 || !info.languages.every(l => typeof l === 'string' && LANGUAGE.test(l)))) {
+    fail(slug, 'info.json languages must list two-letter codes, e.g. ["en"] or ["en", "pl"]');
+  }
+  if (info.collections !== undefined && (!Array.isArray(info.collections) || !info.collections.every(c => COLLECTIONS.includes(c)))) {
+    fail(slug, `info.json collections can only name ${COLLECTIONS.join(', ')}`);
+  }
+  if (info.order !== undefined && !Number.isInteger(info.order)) fail(slug, 'info.json order must be a whole number');
+  if (info.categories !== undefined && (!Array.isArray(info.categories) || info.categories.length === 0 || info.categories.length > MAX_CATEGORIES
+    || !info.categories.every(c => CATEGORIES.includes(c)))) {
+    fail(slug, `info.json categories must list 1–${MAX_CATEGORIES} of ${CATEGORIES.join(', ')}, e.g. ["reduction", "low-impact"]`);
+  }
   return info;
+}
+
+/** The at-a-glance facts shown on cards and used as filters. */
+function facts(slug, plan, info) {
+  const hint = suggestions(plan);
+  if (!info.level) warn(slug, `no level in info.json${hint.level ? ` (its videos suggest "${hint.level}")` : ''}`);
+  if (!info.focus) warn(slug, `no focus in info.json (its videos suggest ${JSON.stringify(hint.focus)})`);
+  if (!info.languages) warn(slug, 'no languages in info.json (say what language its videos are in, e.g. ["en"])');
+  const light = info.light === true || info.easy === true;
+  return {
+    level: info.level || hint.level || null,
+    focus: info.focus || hint.focus,
+    light,
+    // The older name for light; apps before 2.4 read this one.
+    easy: light,
+    noEquipment: info.noEquipment === true,
+    noJumping: info.noJumping === true || hint.allQuiet,
+    languages: Array.isArray(info.languages) ? [...new Set(info.languages)] : [],
+    collections: Array.isArray(info.collections) ? [...new Set(info.collections)] : [],
+    ...(Number.isInteger(info.order) ? { order: info.order } : {}),
+  };
 }
 
 function stats(plan) {
@@ -141,9 +218,34 @@ function stats(plan) {
       trainingType: tally(videos.map(v => v.trainingType)),
       bodyParts: tally(videos.map(v => v.bodyParts)),
       equipment: tally(videos.map(v => v.equipment)),
+      // Christmas, Halloween, a film or game it's built around: from the videos'
+      // own Theme tags, when at least half the videos have it (one Halloween
+      // video doesn't make a Disney walking plan a Halloween plan).
+      themes: tally(videos.map(v => v.themes)).filter(theme => videos.filter(v => (v.themes || []).includes(theme)).length * 2 >= videos.length),
       intensity: tally(videos.map(v => (v.intensity ? [v.intensity] : []))),
     },
   };
+}
+
+/**
+ * What the videos suggest, for plans that don't say: the commonest video level,
+ * and the body parts most of its tagged videos work — or full body when nothing
+ * stands out.
+ */
+function suggestions(plan) {
+  const videos = plan.workouts.filter(w => w.placeholder !== true).flatMap(w => w.videos || []);
+  const levels = tally(videos.map(v => (v.level ? [v.level] : [])));
+  const tagged = videos.filter(v => Array.isArray(v.bodyParts) && v.bodyParts.length > 0);
+  const counts = new Map();
+  for (const v of tagged) for (const part of new Set(v.bodyParts)) counts.set(part, (counts.get(part) || 0) + 1);
+  const ranked = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  let focus = ['full_body'];
+  if (ranked.length && ranked[0][0] !== 'full_body') {
+    const strong = ranked.filter(([part, n]) => part !== 'full_body' && n >= tagged.length * 0.3).slice(0, MAX_FOCUS).map(([part]) => part);
+    if (strong.length) focus = strong;
+  }
+  const allQuiet = videos.length > 0 && videos.every(v => (v.trainingType || []).includes('No Jumping'));
+  return { level: levels[0] || null, focus, allQuiet };
 }
 
 const entries = [];
@@ -179,22 +281,29 @@ for (const slug of slugs) {
   }
   if (cover && fs.statSync(path.join(dir, cover)).size > MAX_COVER_BYTES) fail(slug, `${cover} is over 1.5 MB; please shrink it`);
 
+  const numbers = stats(plan);
   entries.push({
     slug,
     name: plan.name.trim(),
-    category: plan.category || null,
+    // Every category it's listed under; `category` (the first) is for apps from before there could be several.
+    ...(() => {
+      // The first is the plan's main one.
+      const categories = Array.isArray(info.categories) ? [...new Set(info.categories)] : [];
+      return { category: categories[0] ?? null, categories };
+    })(),
     description: plan.description || null,
     summary: { en: info.summary.en.trim(), ...(info.summary.pl ? { pl: info.summary.pl.trim() } : {}) },
     credits: info.credits.map(c => ({ name: c.name.trim(), url: c.url })),
     author: typeof info.author === 'string' && info.author.trim() ? info.author.trim() : null,
     added: info.added,
-    // Gentle enough for the app's Take it easy days.
-    easy: info.easy === true,
+    ...facts(slug, plan, info),
     file: `plans/${slug}/plan.json`,
     cover: cover ? `plans/${slug}/${cover}` : null,
-    ...stats(plan),
+    ...numbers,
   });
 }
+
+if (warnings.length > 0) console.warn(`! ${warnings.length} suggestion(s):\n  ${warnings.join('\n  ')}`);
 
 if (errors.length > 0) {
   console.error(`✗ ${errors.length} problem(s) found:\n  ${errors.join('\n  ')}`);
