@@ -1,0 +1,411 @@
+{
+  "format": "homeworkouthero.plan",
+  "version": 1,
+  "exportedAt": "2026-12-02T14:28:55.343Z",
+  "appVersion": "2.4.0",
+  "plans": [
+    {
+      "name": "Świąteczna siła w domu",
+      "category": "strength",
+      "description": "12 sesji w sześciu rundach. W każdej rundzie najpierw spokojniejsza kalistenika z masą ciała, potem trening siłowy z hantlami. Po obu sesjach dzień przerwy. Jeśli obie sesje są dla Ciebie wymagające, zrób dodatkowy dzień odpoczynku.",
+      "workoutPattern": [
+        1,
+        1,
+        0
+      ],
+      "backgroundBlur": 0,
+      "workouts": [
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 9,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+          "sequenceOrder": 10,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "dnM8os2jrGo",
+              "externalUrl": "https://www.youtube.com/watch?v=dnM8os2jrGo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "Trening siłowy BEZ SPRZĘTU | 30 MIN | kalistenika na całe ciało  | FITMAS STRONG 🎄",
+              "durationSeconds": 2162,
+              "description": "Ho, ho, ho, czas na FITMAS STRONG! Inspirowany kalisteniką, 30-minutowy trening siłowy bez sprzętu na całe ciało w świątecznym klimacie 🎄\nAle zaraz, czy da się w ogóle zrobić trening siłowy bez hantli? Owszem!\n\nKalistenika to znana od lat forma treningu polegająca na  pracy z masą własnego ciała i użyciu ćwiczeń wielostawowych. To świetny sposób na wzmocnienie mięśni, poprawę równowagi i oczywiście rzeźbienie sylwetki.\n\n✨ Co na Was czeka?\n🎄 32 minuty treningu razem z rozgrzewką i rozciąganiem,\n🎄 ćwiczenia wzmacniające całe ciało,\n🎄 spokojna praca nad siłą, stabilizacją i sprawnością,\n🎄 trening na poziomie średniozaawansowanym i zaawansowani, ale ambitni początkujący mogą spróbować - w trakcie ćwiczeń podsuwam pomysły na modyfikację trudniejszych ruchów :)\n🎄świąąąąąąteczny klimat! \n\nFITMAS STRONG jest częścią wyzwania FITMAS – naszego najsłodszego, świątecznego wyzwania treningowego!\n\n00:00 - 00:31 Wstęp\n00:32 - 05:19 Rozgrzewka\n05:20 - 17:33 Dół ciała\n17:34 - 31:04 Góra ciała\n31:05 - 33:58 Schłodzenie\n33:59 - 36:02 Wspierający\n\nDOŁĄCZ DO ŚWIĄTECZNEGO WYZWANIA FITMAS! 🎄\nWyzwanie rusza 1 grudnia, ale możesz dołączyć w każdej chwili! Wyzwanie znajdziesz w mojej aplikacji Codziennie Fit - pobierz i dołącz do wyzwania za darmo! \n📱 https://codzienniefit.app/pobierz\nSzczegóły wyzwania znajdziesz na: https://codzienniefit.pl/fitmas 🎄\n\nMaty i skarpetki Codziennie Fit w promocyjnej cenie tylko do świąt możesz dostać tutaj:\nhttps://sklep.codzienniefit.pl/black-friday/ \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "no_equipment"
+              ],
+              "trainingType": [
+                "Calisthenics",
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "name": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+          "sequenceOrder": 11,
+          "videos": [
+            {
+              "source": "youtube",
+              "externalId": "rFJO0Uw-smo",
+              "externalUrl": "https://www.youtube.com/watch?v=rFJO0Uw-smo",
+              "externalPlaylistId": "PLYyzEowkbKaA",
+              "externalPlaylistTitle": "Świąteczna siła w domu",
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "title": "TRENING SIŁOWY Z HANTLAMI | FITMAS SHAPE | W DOMU I NA SIŁOWNIĘ | 40 MIN.",
+              "durationSeconds": 2623,
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ Ten trening wykonasz zarówno w domu, jak i na siłowni! Ten trening siłowy z hantlami to zestaw full body - na całe ciało. 😍\nNa siłowni: przygotuj hantle wcześniej i zapewnij sobie małe miejsce do pracy.\nNa treningu potrzebne są dwie pary hantli: cięższe na dół ciała i lżejsze na górę ciała.\nSugeruję przynajmniej 4/5 kg na dół ciała i min. 3 kg na górę ciała. Oczywiście jak najbardziej możesz trenować z większym czy mniejszym ciężarem.\n\nDOŁĄCZ DO WYZWANIA FITMAS!\nNa stronie https://codzienniefit.pl/fitmas znajdziecie już wszystkie szczegóły, kalendarz adwentowy z treningami i resztę informacji 🥰\n\nTRENING FITMAS SHAPE TO:\n🔥trening siłowy z hantlami,\n🔥świąteczna atmosfera!\n🔥poziom od średniozaawansowanych do zaawansowanych - utrudniasz trening ciężarem!\n🔥na całe ciało\n🔥możesz zrobić ten trening siłowy na siłowni i w domu,\n🔥 trening zawiera już rozgrzewkę i schłodzenie,\n🔥idealny dla każdej płci.\n\nProgresuj trening dokładając ciężar!\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony\n- odznaki wspierających\n- przynajmniej 8 zamkniętych LIVE w roku,\n- wpływ na treści na kanale - wybór treningów i tematyki,\n- priorytetowe odpowiadanie na komentarze\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "equipment": [
+                "dumbbells"
+              ],
+              "trainingType": [
+                "Strength"
+              ],
+              "bodyParts": [
+                "full_body"
+              ],
+              "themes": [
+                "christmas"
+              ],
+              "intensity": "",
+              "level": "intermediate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

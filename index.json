@@ -2,6 +2,308 @@
   "version": 1,
   "plans": [
     {
+      "slug": "swiateczna-forma-z-codziennie-fit",
+      "name": "Świąteczna forma z Codziennie Fit",
+      "category": "cardio",
+      "categories": [
+        "cardio",
+        "strength"
+      ],
+      "description": "14 treningów z Martą Kruk, autorką Codziennie Fit. Świąteczne cardio i treningi siłowe przeplatają się z pilatesem i rozciąganiem. Trenujesz przez dwa dni, a trzeciego odpoczywasz. W planie jest też 16-minutowy trening do świątecznych hitów.",
+      "summary": {
+        "en": "Christmas cardio, strength, Pilates and stretching with Marta Kruk.",
+        "pl": "Świąteczne cardio, treningi siłowe, pilates i rozciąganie z Martą Kruk."
+      },
+      "credits": [
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-02",
+      "level": "all",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/swiateczna-forma-z-codziennie-fit/plan.json",
+      "cover": null,
+      "preview": [
+        "rwG1W6BeAG0",
+        "Dgk_TDboeFg",
+        "xnp1rEgdbWQ",
+        "5X5H7l8qADA"
+      ],
+      "stats": {
+        "workouts": 14,
+        "videos": 13,
+        "sessionMinutes": 36,
+        "weeks": 3,
+        "rhythm": [
+          1,
+          0,
+          1
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Strength",
+          "No Jumping",
+          "Stretching",
+          "Calisthenics",
+          "Dance",
+          "Pilates"
+        ],
+        "bodyParts": [
+          "full_body",
+          "arms",
+          "core",
+          "glutes",
+          "lower_body",
+          "upper_body"
+        ],
+        "equipment": [
+          "mat",
+          "no_equipment",
+          "dumbbells"
+        ],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "swiateczna-sila-w-domu",
+      "name": "Świąteczna siła w domu",
+      "category": "strength",
+      "categories": [
+        "strength"
+      ],
+      "description": "12 sesji w sześciu rundach. W każdej rundzie najpierw spokojniejsza kalistenika z masą ciała, potem trening siłowy z hantlami. Po obu sesjach dzień przerwy. Jeśli obie sesje są dla Ciebie wymagające, zrób dodatkowy dzień odpoczynku.",
+      "summary": {
+        "en": "Two festive strength videos across six rounds: bodyweight calisthenics and dumbbell strength.",
+        "pl": "Dwa świąteczne treningi w sześciu rundach: kalistenika i siła z hantlami."
+      },
+      "credits": [
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-02",
+      "level": "intermediate",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/swiateczna-sila-w-domu/plan.json",
+      "cover": null,
+      "preview": [
+        "dnM8os2jrGo",
+        "rFJO0Uw-smo"
+      ],
+      "stats": {
+        "workouts": 12,
+        "videos": 2,
+        "sessionMinutes": 40,
+        "weeks": 3,
+        "rhythm": [
+          1,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Strength",
+          "Calisthenics"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "dumbbells",
+          "no_equipment"
+        ],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "swiateczne-cardio-na-redukcje",
+      "name": "Świąteczne cardio na redukcję",
+      "category": "reduction",
+      "categories": [
+        "reduction",
+        "cardio",
+        "dance"
+      ],
+      "description": "Pięć krótkich treningów w świątecznym rytmie: trzy sesje taneczne, marsz w domu i ćwiczenia na brzuch na stojąco. Dwa dni ruchu, potem dzień odpoczynku.",
+      "summary": {
+        "en": "Five short sessions with Christmas dance cardio, indoor walking and standing core work.",
+        "pl": "Pięć krótkich sesji: świąteczny taniec, marsz w domu i ćwiczenia na brzuch."
+      },
+      "credits": [
+        {
+          "name": "zuzdmi",
+          "url": "https://www.youtube.com/@zuzdmi"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-02",
+      "level": "all",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/swiateczne-cardio-na-redukcje/plan.json",
+      "cover": null,
+      "preview": [
+        "e8ko6GBKSMc",
+        "Ef_WH136RJ0",
+        "mlFdcJStEvg",
+        "a-rlWUTJAoc"
+      ],
+      "stats": {
+        "workouts": 5,
+        "videos": 5,
+        "sessionMinutes": 11,
+        "weeks": 1,
+        "rhythm": [
+          1,
+          0,
+          1
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Dance",
+          "Standing",
+          "No Jumping",
+          "Walking"
+        ],
+        "bodyParts": [
+          "core"
+        ],
+        "equipment": [],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": []
+      }
+    },
+    {
+      "slug": "swieta-bez-podskokow",
+      "name": "Święta bez podskoków",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio"
+      ],
+      "description": "Siedem różnych świątecznych treningów od zuzdmi i Codziennie Fit. Zacznij od marszu do świątecznych hitów, a potem przeplataj pilates, mobilność, ćwiczenia na brzuch i cardio bez skakania. Dwa dni ruchu, potem dzień odpoczynku.",
+      "summary": {
+        "en": "Seven distinct low-impact Christmas sessions with walking, quiet cardio, Pilates and mobility.",
+        "pl": "Siedem różnych świątecznych sesji bez podskoków: marsz, spokojne cardio, pilates i mobilność."
+      },
+      "credits": [
+        {
+          "name": "zuzdmi",
+          "url": "https://www.youtube.com/@zuzdmi"
+        },
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-02",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": true,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/swieta-bez-podskokow/plan.json",
+      "cover": null,
+      "preview": [
+        "mlFdcJStEvg",
+        "jLN_WiUOSvI",
+        "xnp1rEgdbWQ",
+        "aqDlYrJ3xJk"
+      ],
+      "stats": {
+        "workouts": 7,
+        "videos": 7,
+        "sessionMinutes": 11,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "No Jumping",
+          "Pilates",
+          "Standing",
+          "Stretching",
+          "Cardio",
+          "Mobility",
+          "Walking"
+        ],
+        "bodyParts": [
+          "core",
+          "glutes",
+          "lower_body",
+          "arms",
+          "upper_body"
+        ],
+        "equipment": [],
+        "themes": [
+          "christmas"
+        ],
+        "intensity": [
+          "high",
+          "low"
+        ]
+      }
+    },
+    {
       "slug": "advanced-christmas-strength-conditioning",
       "name": "Advanced Christmas Strength & Conditioning: 4 Weeks",
       "category": "strength",
