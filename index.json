@@ -561,7 +561,7 @@
       ],
       "author": "Home Workout Hero",
       "added": "2026-12-01",
-      "level": "intermediate",
+      "level": "beginner",
       "focus": [
         "full_body"
       ],
@@ -574,7 +574,7 @@
       ],
       "collections": [],
       "file": "plans/shrek-swamp-sweat-and-stretch/plan.json",
-      "cover": "plans/shrek-swamp-sweat-and-stretch/cover.jpg",
+      "cover": null,
       "preview": [
         "hfWEPVTLGzI",
         "FfOHDOqUhac",
