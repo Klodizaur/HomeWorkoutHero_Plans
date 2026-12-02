@@ -25,7 +25,8 @@
  *                              ["kids-family"] (its own page at /plans/kids/)
  *                 order        its place in its collections, lowest first
  *                 categories   its main categories, one to three, from: reduction,
- *                              strength, cardio, dance, low-impact, stretching, yoga, balance, kids,
+ *                              strength, cardio, dance, low-impact, stretching, yoga, balance,
+ *                              balanced, kids,
  *                              e.g. ["reduction", "low-impact"]: it shows
  *                              under each. The kinds of workout inside (Yoga,
  *                              HIIT…) come from the videos' tags.
@@ -89,7 +90,7 @@ const median = values => {
    the website and the app can show them as one simple row. What kind of
    workouts are inside (Yoga, HIIT, Dance…) comes from the videos' tags and is
    a filter of its own. */
-const CATEGORIES = ['reduction', 'strength', 'cardio', 'dance', 'low-impact', 'stretching', 'yoga', 'balance', 'kids'];
+const CATEGORIES = ['reduction', 'strength', 'cardio', 'dance', 'low-impact', 'stretching', 'yoga', 'balance', 'balanced', 'kids'];
 const MAX_CATEGORIES = 3;
 
 const tally = lists => {

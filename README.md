@@ -75,7 +75,8 @@ days, videos, length and tags — is read from `plan.json` itself.
      `"kids-family"` for now (`homeworkouthero.com/plans/kids/`).
    - **order**: where it sits in its collection, lowest first.
    - **categories**: its main categories, one to three, from `reduction`,
-     `strength`, `cardio`, `dance`, `low-impact`, `stretching`, `yoga`, `balance` and `kids`, e.g.
+     `strength`, `cardio`, `dance`, `low-impact`, `stretching`, `yoga`, `balance`,
+     `balanced` and `kids`, e.g.
      `["reduction", "low-impact"]`. It shows under each. The kinds of
      workout inside (Yoga, Pilates, HIIT…) come from the videos' tags and
      are a filter of their own, so they don't go here.

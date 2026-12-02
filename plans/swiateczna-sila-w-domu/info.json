@@ -1,12 +1,20 @@
 {
   "summary": {
-    "pl": "Dwa świąteczne treningi w sześciu rundach: kalistenika i siła z hantlami.",
-    "en": "Two festive strength videos across six rounds: bodyweight calisthenics and dumbbell strength."
+    "pl": "Świąteczny plan z kalisteniką i hantlami, przeplatany rozciąganiem, pilatesem i jogą. Po każdych trzech treningach dzień przerwy.",
+    "en": "A Christmas workout plan that mixes bodyweight and dumbbell training with stretching, Pilates and yoga. Take a rest day after every three workouts."
   },
   "credits": [
     {
       "name": "Codziennie fit",
       "url": "https://www.youtube.com/@codziennie_fit"
+    },
+    {
+      "name": "Pilatesówna - Twoja trenerka osobista",
+      "url": "https://www.youtube.com/@Pilatesówna"
+    },
+    {
+      "name": "YogaFlow with Ann",
+      "url": "https://www.youtube.com/@yogaflowwithann7096"
     }
   ],
   "author": "Home Workout Hero",
@@ -14,10 +22,11 @@
   "languages": [
     "pl"
   ],
+  "level": "intermediate",
   "focus": [
     "full_body"
   ],
   "categories": [
-    "strength"
+    "balanced"
   ]
 }

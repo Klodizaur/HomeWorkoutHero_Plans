@@ -85,19 +85,27 @@
     {
       "slug": "swiateczna-sila-w-domu",
       "name": "Świąteczna siła w domu",
-      "category": "strength",
+      "category": "balanced",
       "categories": [
-        "strength"
+        "balanced"
       ],
-      "description": "12 sesji w sześciu rundach. W każdej rundzie najpierw spokojniejsza kalistenika z masą ciała, potem trening siłowy z hantlami. Po obu sesjach dzień przerwy. Jeśli obie sesje są dla Ciebie wymagające, zrób dodatkowy dzień odpoczynku.",
+      "description": "Na początek kalistenika i trening z hantlami. Dalej są treningi na całe ciało, a między nimi rozciąganie, pilates i joga. Po każdych trzech treningach masz dzień przerwy.",
       "summary": {
-        "en": "Two festive strength videos across six rounds: bodyweight calisthenics and dumbbell strength.",
-        "pl": "Dwa świąteczne treningi w sześciu rundach: kalistenika i siła z hantlami."
+        "en": "A Christmas workout plan that mixes bodyweight and dumbbell training with stretching, Pilates and yoga. Take a rest day after every three workouts.",
+        "pl": "Świąteczny plan z kalisteniką i hantlami, przeplatany rozciąganiem, pilatesem i jogą. Po każdych trzech treningach dzień przerwy."
       },
       "credits": [
         {
           "name": "Codziennie fit",
           "url": "https://www.youtube.com/@codziennie_fit"
+        },
+        {
+          "name": "Pilatesówna - Twoja trenerka osobista",
+          "url": "https://www.youtube.com/@Pilatesówna"
+        },
+        {
+          "name": "YogaFlow with Ann",
+          "url": "https://www.youtube.com/@yogaflowwithann7096"
         }
       ],
       "author": "Home Workout Hero",
@@ -118,14 +126,17 @@
       "cover": null,
       "preview": [
         "dnM8os2jrGo",
-        "rFJO0Uw-smo"
+        "rFJO0Uw-smo",
+        "Dgk_TDboeFg",
+        "Yg1iRKvTSwc"
       ],
       "stats": {
-        "workouts": 12,
-        "videos": 2,
-        "sessionMinutes": 40,
-        "weeks": 3,
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 36,
+        "weeks": 2,
         "rhythm": [
+          1,
           1,
           1,
           0
@@ -134,19 +145,36 @@
       "tags": {
         "trainingType": [
           "Strength",
-          "Calisthenics"
+          "Cardio",
+          "No Jumping",
+          "Pilates",
+          "Body & Mind",
+          "Calisthenics",
+          "Circuit",
+          "Flexibility",
+          "Mobility",
+          "Stretching",
+          "Yoga"
         ],
         "bodyParts": [
-          "full_body"
+          "full_body",
+          "arms",
+          "core",
+          "glutes",
+          "lower_body",
+          "upper_body"
         ],
         "equipment": [
-          "dumbbells",
-          "no_equipment"
+          "mat",
+          "no_equipment",
+          "dumbbells"
         ],
         "themes": [
           "christmas"
         ],
-        "intensity": []
+        "intensity": [
+          "low"
+        ]
       }
     },
     {
