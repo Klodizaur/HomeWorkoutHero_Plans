@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+  Home Workout Hero: YouTube player for the app on a local network.
+
+  YouTube won't play many videos on a page whose address is a bare IP
+  (http://192.168.1.20:7777), and that is how phones, tablets and the TV
+  reach the app. So there the app puts this page in a frame, and the
+  player lives here, on a real website. The app stays in charge: it sends
+  play, pause, seek and speed, and this page reports back what the player
+  is doing (state, time, length, errors) for the app's own controls,
+  auto-advance and "mark done".
+
+  Nothing is stored or tracked here. The page only talks to the window
+  that framed it, at the address the app passed in ?origin=.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Home Workout Hero player</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #player, iframe { display: block; width: 100%; height: 100%; border: 0; }
+  p { margin: 0; padding: 2rem; color: #fff; font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+</style>
+</head>
+<body>
+<div id="player"></div>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var videoId = params.get('v') || '';
+  var appOrigin = params.get('origin') || '';
+
+  // Only ever run inside the app, for a real YouTube ID, talking to the
+  // address the app gave.
+  var framed = window.parent && window.parent !== window;
+  var validId = /^[A-Za-z0-9_-]{6,20}$/.test(videoId);
+  var validOrigin = /^https?:\/\/[^\/?#]+$/.test(appOrigin);
+  if (!framed || !validId || !validOrigin) {
+    document.body.innerHTML = '<p>This page plays videos inside the Home Workout Hero app.</p>';
+    return;
+  }
+
+  var player = null;
+  var ready = false;
+
+  function send(type, extra) {
+    var msg = { hwhYt: 1, type: type };
+    if (ready && player) {
+      try {
+        msg.state = player.getPlayerState();
+        msg.time = player.getCurrentTime() || 0;
+        msg.duration = player.getDuration() || 0;
+        msg.muted = player.isMuted();
+        msg.volume = player.getVolume();
+        msg.rate = player.getPlaybackRate();
+      } catch (e) { /* the player is still settling */ }
+    }
+    if (extra) for (var k in extra) msg[k] = extra[k];
+    window.parent.postMessage(msg, appOrigin);
+  }
+
+  // What the app may ask for. Anything else is ignored.
+  var commands = {
+    play: function () { player.playVideo(); },
+    pause: function () { player.pauseVideo(); },
+    seek: function (v) { if (typeof v === 'number' && v >= 0) player.seekTo(v, true); },
+    rate: function (v) { if (typeof v === 'number' && v > 0) player.setPlaybackRate(v); },
+    mute: function () { player.mute(); },
+    unmute: function () { player.unMute(); },
+    volume: function (v) { if (typeof v === 'number') player.setVolume(Math.max(0, Math.min(100, v))); }
+  };
+
+  window.addEventListener('message', function (e) {
+    if (e.source !== window.parent || e.origin !== appOrigin) return;
+    var d = e.data;
+    if (!d || d.hwhYt !== 1 || !ready || !commands.hasOwnProperty(d.cmd)) return;
+    commands[d.cmd](d.value);
+    send('tick');
+  });
+
+  window.onYouTubeIframeAPIReady = function () {
+    player = new YT.Player('player', {
+      videoId: videoId,
+      playerVars: { autoplay: 1, rel: 0, playsinline: 1, mute: 1 },
+      events: {
+        onReady: function () {
+          ready = true;
+          send('ready');
+          // YouTube reports nothing on its own; the app's controls and
+          // up-next card read the time from these.
+          setInterval(function () { send('tick'); }, 250);
+        },
+        onStateChange: function (e) { send('state', { state: e.data }); },
+        onError: function (e) { send('error', { code: e.data }); }
+      }
+    });
+  };
+
+  var api = document.createElement('script');
+  api.src = 'https://www.youtube.com/iframe_api';
+  api.onerror = function () { send('error', { code: 'api' }); };
+  document.head.appendChild(api);
+})();
+</script>
+</body>
+</html>
