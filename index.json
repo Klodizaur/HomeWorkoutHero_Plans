@@ -937,7 +937,10 @@
         "bodyParts": [
           "full_body"
         ],
-        "equipment": [],
+        "equipment": [
+          "mat",
+          "no_equipment"
+        ],
         "themes": [
           "movies",
           "Shrek"
