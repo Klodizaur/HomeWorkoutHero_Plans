@@ -2,6 +2,841 @@
   "version": 1,
   "plans": [
     {
+      "slug": "dance-your-way-into-2027",
+      "name": "Dance Your Way into 2027",
+      "category": "dance",
+      "categories": [
+        "dance",
+        "cardio"
+      ],
+      "description": "Nothing but dancing. It opens with an easy New Year routine, then moves through Taylor Swift, 2000s throwbacks and the top hits of 2026. The sessions get longer and sweatier until the finale, a 41-minute New Year's Eve dance party. With The Fitness Marshall, MadFit, emkfit and Kyra Pro. For all levels.",
+      "summary": {
+        "en": "Nothing but dancing. It opens with an easy New Year routine, then moves through Taylor Swift, 2000s throwbacks and the top hits of 2026. The sessions get longer and sweatier until the finale, a 41-minute New Year's Eve dance party. With The Fitness Marshall, MadFit, emkfit and Kyra Pro. For all levels.",
+        "pl": "Tylko taniec i nic więcej. Na start prosty noworoczny układ, potem Taylor Swift, hity lat 2000 i największe przeboje 2026 roku. Treningi są coraz dłuższe i bardziej intensywne, a w finale czeka 41-minutowa sylwestrowa impreza. Tańczysz m.in. z The Fitness Marshall, MadFit, emkfit i Kyrą Pro. Dla każdego."
+      },
+      "credits": [
+        {
+          "name": "Trishala Bothra",
+          "url": "https://www.youtube.com/@trishalabothra"
+        },
+        {
+          "name": "MadFit",
+          "url": "https://www.youtube.com/@MadFit"
+        },
+        {
+          "name": "Fit & Fab",
+          "url": "https://www.youtube.com/@Fitandfabcrew"
+        },
+        {
+          "name": "Kyra Pro",
+          "url": "https://www.youtube.com/@KyraPro"
+        },
+        {
+          "name": "emkfit",
+          "url": "https://www.youtube.com/@emkfit"
+        },
+        {
+          "name": "Up to the BEat Fit",
+          "url": "https://www.youtube.com/@uptothebeatfit"
+        },
+        {
+          "name": "The Fitness Marshall",
+          "url": "https://www.youtube.com/@TheFitnessMarshall"
+        },
+        {
+          "name": "AGUŚBI FITNESS",
+          "url": "https://www.youtube.com/@abielecka"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/dance-your-way-into-2027/plan.json",
+      "cover": null,
+      "preview": [
+        "34IyuHdo2P8",
+        "8zfm1HlwJvQ",
+        "JmG0cDuIaaE",
+        "tEXqYvCYsQQ"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 25,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Dance",
+          "HIIT"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "no_equipment"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "medium",
+          "high",
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "gentle-new-year-reset",
+      "name": "Gentle New Year Reset",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "cardio",
+        "stretching"
+      ],
+      "description": "A kind way back into moving after the holidays. You start with slow morning yoga, then mix walking workouts, light strength, mobility and stretching, four days a week. It's low impact throughout, and the walks get longer until you finish with a 2-mile one. With Joe Wicks, fabulous50s, MIZI and Up to the BEat Fit. You'll need a mat, plus light dumbbells for one workout.",
+      "summary": {
+        "en": "A kind way back into moving after the holidays. You start with slow morning yoga, then mix walking workouts, light strength, mobility and stretching, four days a week. It's low impact throughout, and the walks get longer until you finish with a 2-mile one. With Joe Wicks, fabulous50s, MIZI and Up to the BEat Fit. You'll need a mat, plus light dumbbells for one workout.",
+        "pl": "Łagodny powrót do ruchu po świętach. Zaczynasz od spokojnej porannej jogi, a potem cztery razy w tygodniu przeplatasz marsz w domu, lekkie wzmacnianie, mobilność i rozciąganie. Cały plan ma niską intensywność, a marsze stopniowo się wydłużają, aż do finałowych 2 mil. Ćwiczysz m.in. z Joe Wicksem, fabulous50s, MIZI i Up to the BEat Fit. Sprzęt: mata oraz lekkie hantle na jeden trening."
+      },
+      "credits": [
+        {
+          "name": "Flow With Charlene Town",
+          "url": "https://www.youtube.com/@FlowWithCharleneTown"
+        },
+        {
+          "name": "fabulous50s",
+          "url": "https://www.youtube.com/@fabulous50s"
+        },
+        {
+          "name": "mobility by julia reppel",
+          "url": "https://www.youtube.com/@julia.reppel"
+        },
+        {
+          "name": "MIZI",
+          "url": "https://www.youtube.com/@MIZILEE"
+        },
+        {
+          "name": "Up to the BEat Fit",
+          "url": "https://www.youtube.com/@uptothebeatfit"
+        },
+        {
+          "name": "The Body Coach TV by Joe Wicks",
+          "url": "https://www.youtube.com/@TheBodyCoachTV"
+        },
+        {
+          "name": "Nicole Lelito Fitness",
+          "url": "https://www.youtube.com/@nicolelelitofitness"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": true,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/gentle-new-year-reset/plan.json",
+      "cover": null,
+      "preview": [
+        "--0Bzvy35rY",
+        "mweSYZHxRgE",
+        "G6rlRGzcGdo",
+        "t2KmNliMoOo"
+      ],
+      "stats": {
+        "workouts": 8,
+        "videos": 10,
+        "sessionMinutes": 30,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Stretching",
+          "Seniors",
+          "Standing",
+          "Walking",
+          "Mobility",
+          "Strength",
+          "Yoga"
+        ],
+        "bodyParts": [
+          "full_body",
+          "hips",
+          "core"
+        ],
+        "equipment": [
+          "mat",
+          "no_equipment",
+          "dumbbells"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "mocny-start-2027",
+      "name": "Mocny Start 2027",
+      "category": "strength",
+      "categories": [
+        "strength",
+        "cardio"
+      ],
+      "description": "Wymagający plan dla osób, które regularnie trenują. Dłuższe treningi całego ciała i z hantlami przeplatają się z krótkim, intensywnym HIIT-em pięć razy w tygodniu. Jest też jeden trening z burpees i kettlebell, a na koniec rozciągająca joga. Ćwiczysz m.in. z Codziennie Fit, Agatą Zając, Olą Żelazo i Być Jak Jason Statham. Sprzęt: mata, hantle i kettlebell.",
+      "summary": {
+        "en": "A demanding plan for people who train regularly. Longer full-body and dumbbell workouts alternate with short, sharp HIIT, five days a week. There's one burpee and kettlebell session, and stretching yoga at the end. With Codziennie Fit, Agata Zając, Ola Żelazo and Być Jak Jason Statham. You'll need a mat, dumbbells and a kettlebell.",
+        "pl": "Wymagający plan dla osób, które regularnie trenują. Dłuższe treningi całego ciała i z hantlami przeplatają się z krótkim, intensywnym HIIT-em pięć razy w tygodniu. Jest też jeden trening z burpees i kettlebell, a na koniec rozciągająca joga. Ćwiczysz m.in. z Codziennie Fit, Agatą Zając, Olą Żelazo i Być Jak Jason Statham. Sprzęt: mata, hantle i kettlebell."
+      },
+      "credits": [
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        },
+        {
+          "name": "Ola Żelazo",
+          "url": "https://www.youtube.com/@OlaZelazo"
+        },
+        {
+          "name": "Misja Fit",
+          "url": "https://www.youtube.com/@MisjaFit"
+        },
+        {
+          "name": "zuzdmi",
+          "url": "https://www.youtube.com/@zuzdmi"
+        },
+        {
+          "name": "Agata Zając",
+          "url": "https://www.youtube.com/@AgataZając"
+        },
+        {
+          "name": "Być Jak Jason Statham",
+          "url": "https://www.youtube.com/@ByćJakJasonStatham"
+        },
+        {
+          "name": "Sylwia Yoga",
+          "url": "https://www.youtube.com/@SylwiaYoga"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "advanced",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/mocny-start-2027/plan.json",
+      "cover": null,
+      "preview": [
+        "z8WrI0QxsuE",
+        "slCNa7xACXk",
+        "SnIcOYTM-0E",
+        "NLGqqR1JPrs"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 35,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Strength",
+          "Cardio",
+          "HIIT",
+          "No Jumping",
+          "Stretching",
+          "Yoga"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "mat",
+          "dumbbells",
+          "kettlebell",
+          "no_equipment"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "high",
+          "medium",
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "new-year-family-dance",
+      "name": "New Year Family Dance",
+      "category": "kids",
+      "categories": [
+        "kids",
+        "dance"
+      ],
+      "description": "Short, playful sessions for the whole family. Kids' workouts alternate with dancing, and two mini dance videos work as a warm-up and a party finisher, one of them to ABBA's \"Happy New Year\". All real people, no cartoons. With nourishmovelove and her kids, growwithjo and GVO Kids.",
+      "summary": {
+        "en": "Short, playful sessions for the whole family. Kids' workouts alternate with dancing, and two mini dance videos work as a warm-up and a party finisher, one of them to ABBA's \"Happy New Year\". All real people, no cartoons. With nourishmovelove and her kids, growwithjo and GVO Kids.",
+        "pl": "Krótkie, wesołe treningi dla całej rodziny. Ćwiczenia dla dzieci przeplatają się z tańcem, a dwa mini układy służą jako rozgrzewka i imprezowy finał, w tym jeden do „Happy New Year” zespołu ABBA. Prawdziwi ludzie, zero kreskówek. Ćwiczycie z nourishmovelove i jej dziećmi, growwithjo i GVO Kids."
+      },
+      "credits": [
+        {
+          "name": "Sarah Reilly Dance",
+          "url": "https://www.youtube.com/@SarahReillyDance"
+        },
+        {
+          "name": "nourishmovelove",
+          "url": "https://www.youtube.com/@nourishmovelove"
+        },
+        {
+          "name": "growwithjo",
+          "url": "https://www.youtube.com/@growwithjo"
+        },
+        {
+          "name": "Ry Fitness Channel",
+          "url": "https://www.youtube.com/@Ry-Fitness-Channel"
+        },
+        {
+          "name": "GVO Kids",
+          "url": "https://www.youtube.com/@GVOKids"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [
+        "kids-family"
+      ],
+      "order": 4,
+      "file": "plans/new-year-family-dance/plan.json",
+      "cover": null,
+      "preview": [
+        "f-9ZDL2ahFI",
+        "vymYl5gwfZM",
+        "UxFhfJkTxes",
+        "KXsubPlogIY"
+      ],
+      "stats": {
+        "workouts": 7,
+        "videos": 9,
+        "sessionMinutes": 12,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Kids",
+          "Dance",
+          "Standing",
+          "Strength",
+          "Warmup"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "no_equipment"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "medium"
+        ]
+      }
+    },
+    {
+      "slug": "rodzinny-nowy-rok-w-ruchu",
+      "name": "Rodzinny Nowy Rok w ruchu",
+      "category": "kids",
+      "categories": [
+        "kids",
+        "dance"
+      ],
+      "description": "Wspólny ruch dla małych i dużych: lekcja baletu, K-pop, taniec do piosenek z filmów o Panu Kleksie, joga dla dzieci i trening mamy z dzieckiem. Każdy tydzień kończy taneczna impreza z hitami lat 2000. Ćwiczycie z zuzdmi, Codziennie Fit, Małgorzatą Mostowską i Anną Lewandowską. Sprzęt: mata oraz gumy mini band na jeden trening.",
+      "summary": {
+        "en": "Movement for the whole family: a ballet lesson, K-pop, dancing to songs from the \"Kleks\" films, kids' yoga and a workout for mum and child. Each week ends with a 2000s dance cardio party. With zuzdmi, Codziennie Fit, Małgorzata Mostowska and Anna Lewandowska. You'll need a mat, plus mini bands for one workout.",
+        "pl": "Wspólny ruch dla małych i dużych: lekcja baletu, K-pop, taniec do piosenek z filmów o Panu Kleksie, joga dla dzieci i trening mamy z dzieckiem. Każdy tydzień kończy taneczna impreza z hitami lat 2000. Ćwiczycie z zuzdmi, Codziennie Fit, Małgorzatą Mostowską i Anną Lewandowską. Sprzęt: mata oraz gumy mini band na jeden trening."
+      },
+      "credits": [
+        {
+          "name": "Nauka. To Lubię! Junior",
+          "url": "https://www.youtube.com/@naukatolubiejunior"
+        },
+        {
+          "name": "zuzdmi",
+          "url": "https://www.youtube.com/@zuzdmi"
+        },
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        },
+        {
+          "name": "fitappy2",
+          "url": "https://www.youtube.com/@fitappy2"
+        },
+        {
+          "name": "Małgorzata Mostowska",
+          "url": "https://www.youtube.com/@MagorzataMostowska"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [
+        "kids-family"
+      ],
+      "order": 5,
+      "file": "plans/rodzinny-nowy-rok-w-ruchu/plan.json",
+      "cover": null,
+      "preview": [
+        "YWLOljO9HHo",
+        "VINqoA3HA44",
+        "8VC0W1Uo_WI",
+        "G86z6Wy_jUM"
+      ],
+      "stats": {
+        "workouts": 8,
+        "videos": 9,
+        "sessionMinutes": 15,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Dance",
+          "Kids",
+          "Cardio",
+          "Warmup",
+          "Yoga"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "no_equipment",
+          "mat",
+          "mini_bands"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "medium",
+          "low",
+          "high"
+        ]
+      }
+    },
+    {
+      "slug": "spokojny-nowy-rok",
+      "name": "Spokojny Nowy Rok",
+      "category": "low-impact",
+      "categories": [
+        "low-impact",
+        "yoga",
+        "cardio"
+      ],
+      "description": "Spokojny początek roku bez presji. Łatwe cardio bez skakania przeplata się z jogą i pilatesem cztery razy w tygodniu, a poziom trudności rośnie powoli. Dobry wybór, jeśli dopiero zaczynasz albo wracasz po długiej przerwie. Ćwiczysz m.in. z Olą Żelazo, Sylwią Yoga, Codziennie Fit i Adą Chruściel. Sprzęt: mata oraz lekkie hantle na ostatni trening.",
+      "summary": {
+        "en": "A calm start to the year. Easy cardio without jumping alternates with yoga and Pilates, four days a week, and the difficulty rises slowly. A good pick if you're new to exercise or coming back after a long break. With Ola Żelazo, Sylwia Yoga, Codziennie Fit and Ada Chruściel. You'll need a mat, plus light dumbbells for the last workout.",
+        "pl": "Spokojny początek roku bez presji. Łatwe cardio bez skakania przeplata się z jogą i pilatesem cztery razy w tygodniu, a poziom trudności rośnie powoli. Dobry wybór, jeśli dopiero zaczynasz albo wracasz po długiej przerwie. Ćwiczysz m.in. z Olą Żelazo, Sylwią Yoga, Codziennie Fit i Adą Chruściel. Sprzęt: mata oraz lekkie hantle na ostatni trening."
+      },
+      "credits": [
+        {
+          "name": "Ola Żelazo",
+          "url": "https://www.youtube.com/@OlaZelazo"
+        },
+        {
+          "name": "Sylwia Yoga",
+          "url": "https://www.youtube.com/@SylwiaYoga"
+        },
+        {
+          "name": "Trening Fitness",
+          "url": "https://www.youtube.com/@TreningFitnessbyPaula"
+        },
+        {
+          "name": "SlowLandYoga",
+          "url": "https://www.youtube.com/@slowlandyoga"
+        },
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        },
+        {
+          "name": "Pilates z Adą Chruściel",
+          "url": "https://www.youtube.com/@adachruscielpilates"
+        },
+        {
+          "name": "Czuła Joga",
+          "url": "https://www.youtube.com/@Czula_Joga"
+        },
+        {
+          "name": "Paula Bartosiak",
+          "url": "https://www.youtube.com/@PaulaBartosiak"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": true,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/spokojny-nowy-rok/plan.json",
+      "cover": null,
+      "preview": [
+        "6QN2ybY4Yvw",
+        "4BZ4TJkyeKU",
+        "1f2s0jCkFGA",
+        "k6c04WgY6pk"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 10,
+        "sessionMinutes": 25,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "No Jumping",
+          "Yoga",
+          "Pilates",
+          "Standing",
+          "HIIT",
+          "Strength",
+          "Warmup"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "mat",
+          "no_equipment",
+          "dumbbells"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "low",
+          "medium"
+        ]
+      }
+    },
+    {
+      "slug": "strong-into-2027",
+      "name": "Strong Into 2027",
+      "category": "strength",
+      "categories": [
+        "strength",
+        "cardio"
+      ],
+      "description": "For people who already train and want a proper challenge. Expect HIIT, tabata and dumbbell strength five days a week, including two hour-long sessions with recovery time between them. A 30-minute deep stretch closes the plan. With growingannanas, Sydney Cummings Houdyshell, Lilly Sabri and Millionaire Hoy. You'll need dumbbells and a mat.",
+      "summary": {
+        "en": "For people who already train and want a proper challenge. Expect HIIT, tabata and dumbbell strength five days a week, including two hour-long sessions with recovery time between them. A 30-minute deep stretch closes the plan. With growingannanas, Sydney Cummings Houdyshell, Lilly Sabri and Millionaire Hoy. You'll need dumbbells and a mat.",
+        "pl": "Dla osób, które już regularnie ćwiczą i szukają prawdziwego wyzwania. Pięć razy w tygodniu czekają cię HIIT, tabata i trening siłowy z hantlami, w tym dwie godzinne sesje z czasem na regenerację pomiędzy nimi. Plan zamyka 30 minut głębokiego rozciągania. Ćwiczysz m.in. z growingannanas, Sydney Cummings Houdyshell, Lilly Sabri i Millionaire Hoy. Sprzęt: hantle i mata."
+      },
+      "credits": [
+        {
+          "name": "Sydney Cummings Houdyshell",
+          "url": "https://www.youtube.com/@sydneycummingshoudyshell"
+        },
+        {
+          "name": "ByBlondie",
+          "url": "https://www.youtube.com/@ByBlondie"
+        },
+        {
+          "name": "Penny Barnshaw - Garage Fitness Girl",
+          "url": "https://www.youtube.com/@garagefitnessgirl"
+        },
+        {
+          "name": "Lilly Sabri",
+          "url": "https://www.youtube.com/@LillySabri"
+        },
+        {
+          "name": "Millionaire Hoy Fitness",
+          "url": "https://www.youtube.com/@MillionaireHoyFitness"
+        },
+        {
+          "name": "MRLONDON",
+          "url": "https://www.youtube.com/@MrLondonTV"
+        },
+        {
+          "name": "growingannanas",
+          "url": "https://www.youtube.com/@growingannanas"
+        },
+        {
+          "name": "mobility by julia reppel",
+          "url": "https://www.youtube.com/@julia.reppel"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "advanced",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": false,
+      "noJumping": false,
+      "languages": [
+        "en"
+      ],
+      "collections": [],
+      "file": "plans/strong-into-2027/plan.json",
+      "cover": null,
+      "preview": [
+        "AFy12R_V8dI",
+        "QohR5c05mwo",
+        "TuaQWaPKGvA",
+        "vdEYoEt9ZjY"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 35,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Strength",
+          "Cardio",
+          "HIIT",
+          "Mobility",
+          "Pilates",
+          "Standing",
+          "Stretching",
+          "Tabata"
+        ],
+        "bodyParts": [
+          "full_body"
+        ],
+        "equipment": [
+          "dumbbells",
+          "mat"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "high",
+          "low"
+        ]
+      }
+    },
+    {
+      "slug": "wytancz-2027",
+      "name": "Wytańcz 2027",
+      "category": "dance",
+      "categories": [
+        "dance",
+        "cardio"
+      ],
+      "description": "Taneczna impreza rozłożona na trzy tygodnie. W planie są trzy sylwestrowe treningi zuzdmi, hity lat 90., największe przeboje 2024 roku i trening do Pitbulla. Na finał 39 minut sylwestrowej energii. Tańczysz z zuzdmi, Codziennie Fit i Karmię Tańcem. Dla każdego.",
+      "summary": {
+        "en": "A Polish dance party spread over three weeks. You get three of zuzdmi's New Year's Eve specials, 90s hits, the biggest songs of 2024 and a Pitbull workout. The finale is 39 minutes of New Year's Eve energy. With zuzdmi, Codziennie Fit and Karmię Tańcem. For all levels.",
+        "pl": "Taneczna impreza rozłożona na trzy tygodnie. W planie są trzy sylwestrowe treningi zuzdmi, hity lat 90., największe przeboje 2024 roku i trening do Pitbulla. Na finał 39 minut sylwestrowej energii. Tańczysz z zuzdmi, Codziennie Fit i Karmię Tańcem. Dla każdego."
+      },
+      "credits": [
+        {
+          "name": "zuzdmi",
+          "url": "https://www.youtube.com/@zuzdmi"
+        },
+        {
+          "name": "Karmię Tańcem",
+          "url": "https://www.youtube.com/@karmietancem"
+        },
+        {
+          "name": "Codziennie fit",
+          "url": "https://www.youtube.com/@codziennie_fit"
+        }
+      ],
+      "author": "Home Workout Hero",
+      "added": "2026-12-31",
+      "level": "beginner",
+      "focus": [
+        "full_body"
+      ],
+      "light": false,
+      "easy": false,
+      "noEquipment": true,
+      "noJumping": false,
+      "languages": [
+        "pl"
+      ],
+      "collections": [],
+      "file": "plans/wytancz-2027/plan.json",
+      "cover": null,
+      "preview": [
+        "iSZMGSDOEOA",
+        "DrBbUpmW2bY",
+        "wnRQmgkiR0o",
+        "LyIRWjgIhx8"
+      ],
+      "stats": {
+        "workouts": 9,
+        "videos": 9,
+        "sessionMinutes": 23,
+        "weeks": 2,
+        "rhythm": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "tags": {
+        "trainingType": [
+          "Cardio",
+          "Dance",
+          "HIIT",
+          "Strength"
+        ],
+        "bodyParts": [
+          "full_body",
+          "core"
+        ],
+        "equipment": [
+          "no_equipment"
+        ],
+        "themes": [
+          "new_year"
+        ],
+        "intensity": [
+          "medium",
+          "high"
+        ]
+      }
+    },
+    {
       "slug": "swiateczna-forma-z-codziennie-fit",
       "name": "Świąteczna forma z Codziennie Fit",
       "category": "cardio",

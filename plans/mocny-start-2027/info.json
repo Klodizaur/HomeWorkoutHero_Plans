@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "en": "A demanding plan for people who train regularly. Longer full-body and dumbbell workouts alternate with short, sharp HIIT, five days a week. There's one burpee and kettlebell session, and stretching yoga at the end. With Codziennie Fit, Agata Zając, Ola Żelazo and Być Jak Jason Statham. You'll need a mat, dumbbells and a kettlebell.",
+    "pl": "Wymagający plan dla osób, które regularnie trenują. Dłuższe treningi całego ciała i z hantlami przeplatają się z krótkim, intensywnym HIIT-em pięć razy w tygodniu. Jest też jeden trening z burpees i kettlebell, a na koniec rozciągająca joga. Ćwiczysz m.in. z Codziennie Fit, Agatą Zając, Olą Żelazo i Być Jak Jason Statham. Sprzęt: mata, hantle i kettlebell."
+  },
+  "credits": [
+    {
+      "name": "Codziennie fit",
+      "url": "https://www.youtube.com/@codziennie_fit"
+    },
+    {
+      "name": "Ola Żelazo",
+      "url": "https://www.youtube.com/@OlaZelazo"
+    },
+    {
+      "name": "Misja Fit",
+      "url": "https://www.youtube.com/@MisjaFit"
+    },
+    {
+      "name": "zuzdmi",
+      "url": "https://www.youtube.com/@zuzdmi"
+    },
+    {
+      "name": "Agata Zając",
+      "url": "https://www.youtube.com/@AgataZając"
+    },
+    {
+      "name": "Być Jak Jason Statham",
+      "url": "https://www.youtube.com/@ByćJakJasonStatham"
+    },
+    {
+      "name": "Sylwia Yoga",
+      "url": "https://www.youtube.com/@SylwiaYoga"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-12-31",
+  "level": "advanced",
+  "focus": [
+    "full_body"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "categories": [
+    "strength",
+    "cardio"
+  ]
+}

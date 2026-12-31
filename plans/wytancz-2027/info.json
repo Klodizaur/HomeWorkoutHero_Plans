@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "en": "A Polish dance party spread over three weeks. You get three of zuzdmi's New Year's Eve specials, 90s hits, the biggest songs of 2024 and a Pitbull workout. The finale is 39 minutes of New Year's Eve energy. With zuzdmi, Codziennie Fit and Karmię Tańcem. For all levels.",
+    "pl": "Taneczna impreza rozłożona na trzy tygodnie. W planie są trzy sylwestrowe treningi zuzdmi, hity lat 90., największe przeboje 2024 roku i trening do Pitbulla. Na finał 39 minut sylwestrowej energii. Tańczysz z zuzdmi, Codziennie Fit i Karmię Tańcem. Dla każdego."
+  },
+  "credits": [
+    {
+      "name": "zuzdmi",
+      "url": "https://www.youtube.com/@zuzdmi"
+    },
+    {
+      "name": "Karmię Tańcem",
+      "url": "https://www.youtube.com/@karmietancem"
+    },
+    {
+      "name": "Codziennie fit",
+      "url": "https://www.youtube.com/@codziennie_fit"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-12-31",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "categories": [
+    "dance",
+    "cardio"
+  ],
+  "noEquipment": true
+}

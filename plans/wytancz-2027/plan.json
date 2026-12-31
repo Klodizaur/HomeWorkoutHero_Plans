@@ -1,0 +1,308 @@
+{
+  "appVersion": "2.4.0",
+  "exportedAt": "2026-12-31T19:30:06.481Z",
+  "format": "homeworkouthero.plan",
+  "plans": [
+    {
+      "backgroundBlur": 0,
+      "category": "dance",
+      "description": "Taneczna impreza rozłożona na trzy tygodnie. W planie są trzy sylwestrowe treningi zuzdmi, hity lat 90., największe przeboje 2024 roku i trening do Pitbulla. Na finał 39 minut sylwestrowej energii. Tańczysz z zuzdmi, Codziennie Fit i Karmię Tańcem. Dla każdego.",
+      "name": "Wytańcz 2027",
+      "workoutPattern": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "workouts": [
+        {
+          "name": "TANECZNY SYLWESTER U ZUZDMI | Największe hity 2024 DANCE CARDIO Kizo, bletka, Doda, Modelki, Skolim",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Macie już plany na Sylwestra? Nieważne! Bo najlepsza impreza roku dzieje się właśnie tutaj – w Waszym salonie! 🏠💃 Przygotuj miejsce na parkiet i razem pożegnajmy 2024 rok w wielkim stylu! 🔥\n\nW tym odcinku czeka na Was coś specjalnego – składanka ulubionych choreografii z całego roku! Razem zatańczymy do hitów, które rozgrzewały nasze treningi przez ostatnie miesiące – od Kizo, bletki i Skolima, przez Dodę, aż po kultowe „Modelki”. To wspomnienie najlepszych momentów w tanecznej formie! 🎶✨\n\nTo nie tylko trening – to najbardziej taneczna impreza, która przeniesie Cię w 2025 rok tanecznym krokiem.\n\nZacznij ze mną rok 2025 z największą motywacją!! \n➞ Instagram  https://www.instagram.com/zuzdmi/ \n\nDziś tańczymy do: \n\n0:00 HERO, kizo bletka\n2:50 Chyba że z Tobą - Modelki\n5:04 Margaret - Głupia tańcz \n7:36 Nie żałuję - Doda Smolasty \n10:47 Wejde Wyjde - Skolim \n\nZapomnij o zatłoczonych imprezach – najlepszy parkiet to Twój salon! 🎇\nZatańczmy razem i sprawmy, by ten Sylwester był niezapomniany! 🎉 Zaczynamy noworoczną zabawę z ZUZDMI! ✨\n\nUwaga: Zdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń.\nPowinieneś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach, ponosisz wszelkie ryzyko związane z obrażeniami",
+              "durationSeconds": 793,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "iSZMGSDOEOA",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=iSZMGSDOEOA",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "TANECZNY SYLWESTER U ZUZDMI | Największe hity 2024 DANCE CARDIO Kizo, bletka, Doda, Modelki, Skolim",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FITCARDIO 🤍 TANIEC I WZMACNIANIE - trenuj w domu",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Karmię Tańcem",
+              "channelUrl": "https://www.youtube.com/@karmietancem",
+              "description": "Ten odcinek otwiera 5. i ostatni tydzień wyzwania Noworoczne Przebudzenie 🤍\nTydzień Wdzięczności.\nTo praktyka domykająca miesiąc —\n w ruchu, oddechu i słowie.\n\nW tym odcinku:\n ✨ taniec wdzięczności (bez presji, bez choreografii)\n ✨ moment wzmocnienia\n ✨ symboliczne zamknięcie stycznia w ciele\n\n📄 Pobierz PDF „Manifest Ciała 2026”\n — osobistą deklarację relacji z ruchem i ciałem na nowy rok.\nTo nie są postanowienia.\n To powrót do ciała jako domu.\nhttps://karmietancem.pl/manifest-ciala-2026/\n\n👇Napisz w komentarzu jedno zdanie,\n za które dziś dziękujesz swojemu ciału 🤍\n\n🔔Subskrybuj, aby obudzić szczęście:\nhttps://www.youtube.com/@karmietancem\n\n✨ Blog → https://karmietancem.pl/\n✨ TikTok → https://www.tiktok.com/@karmietancem\n✨ Instagram → https://www.instagram.com/karmietancem\n\ncardio - wzmacnianie - krótki trening - trenuj w domu\n\n #noworoczneprzebudzenie #fitness  #wzmacnianie  #treningwdomu  #wdzięczność",
+              "durationSeconds": 1564,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "DrBbUpmW2bY",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=DrBbUpmW2bY",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "FITCARDIO 🤍 TANIEC I WZMACNIANIE - trenuj w domu",
+              "trainingType": [
+                "Dance",
+                "Cardio",
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SYLWESTER U ZUZDMI 🎆  Taneczne pożegnanie 2023 | Doda, Smolasty,  2115, Roxie Węgiel, B.R.O.",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Brak planów na sylwestra? To zapraszam na moją imprezie! Mój salon pomieści nas wszystkich. \n\nTrening taneczny do absolutnych hitów 2023 by wejść w 2024 z nową energią z tym DANCE CARDIO. 🎆\n\nZapomnijcie o zatłoczonych sylwestrowych imprezach, bo w tym roku impreza jest u Was w domu! 🏠 Razem pożegnajmy 2023 rok w rytmie muzyki i tanecznych wibracji. Gotowi na taneczne powitanie nowego roku? To zaczynamy! 🎇💖 \n\n0:00 - TURYSTA \n2:50 - MIASTO \n5:14 - NIM ZAJDZIE SŁOŃCE \n7:43 - JESZCZE BĘDZIE PIĘKNIE\n11:00 - PIJEMY ZA LEPSZY CZAS\n\nWpadaj na mój instagram po dodatkową porcję motywacji i nie tylko! \n➞ Instagram  \nhttps://www.instagram.com/zuzdmi/ \n\nLinki do oryginałów: \nhttps://www.youtube.com/watch?v=f4b4IgCxvR0 \nhttps://www.youtube.com/watch?v=3e8u18rfvv0 \nhttps://www.youtube.com/watch?v=1D-H_7W6pZs\nhttps://www.youtube.com/watch?v=uNVBBXa6CB8\nhttps://www.youtube.com/watch?v=Hr8oqVHxYog\n\nUżyte w filmiku utwory nie są moją własnością, jeżeli masz zastrzeżenia do mojego użycia ww. utworów proszę skontaktuj się ze mną - zuzanna.dmi@.gmail.com\n\nUwaga: Zdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń.\nPowinieneś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach, ponosisz wszelkie ryzyko związane z obrażeniami.",
+              "durationSeconds": 815,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "wnRQmgkiR0o",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=wnRQmgkiR0o",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "SYLWESTER U ZUZDMI 🎆  Taneczne pożegnanie 2023 | Doda, Smolasty,  2115, Roxie Węgiel, B.R.O.",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DANCE CARDIO HITY 2024 | Taneczny trening 🕺do muzyki | SPALAJ KALORIE TAŃCZĄC! 🔥 | Codziennie Fit",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ 🔥 Ćwicz w rytmie największych hitów 2024! 🔥\nTen taneczny trening dance cardio 2024 to świetny sposób na spalanie kalorii, poprawę kondycji i dobrą zabawę. 🌟 Bez skomplikowanych kroków – idealny zarówno dla początkujących (łatwe do modyfikacji!) , jak i zaawansowanych!\n\nW tym treningu:\n✅ świetna muzyka, która doda Ci mocy! 🔥\n✅ proste i przyjemne ćwiczenia,\n✅ szybkie spalanie kalorii i poprawa samopoczucia 🌻\n✅ dobra zabawa gwarantowana!\n\nplaylista:\n00:00 - 3:29 Chappell Roan - Good Luck, Babe!\n3:30 - 6:29 Dua Lipa - Houdini\n6:30 - 9:52 Ariana Grande - we can't be friends\n9:53 - 13:18 Taylor Swift - I Can Do It With a Broken Heart\n13:19 - 16:13 Benson Boone - Beautiful Things\n16:14 - 19:06 Post Malone - I Had Some Help (feat. Morgan Wallen)\n19:07 - 22:20 CYRIL - Stumblin' In \n22:21 - 25:13 Sabrina Carpenter - Espresso\n\n🎶 SPALAJ KALORIE TAŃCZĄC! 🎶\nNie musisz być umieć tańczyć – sprawdziłam, policja nie przyjeżdża, możesz wykonywać ruchy tak, jak potrafisz💃🕺 Przygotuj wygodny strój, odpal trening i baw się dobrze!\n\n👟 Jeśli Ci się spodoba, nie zapomnij zostawić 👍 i zasubskrybować kanału Codziennie Fit, żeby nie przegapić kolejnych treningów. 💪🔥\n\nTen trening jest kolejnym zestawem z serii treningów muzycznych Ćwicz i tańcz 🔥 Dance cardio to seria, która będzie się ukazywała na kanale raz na jakiś czas. To też jedna seria na kanale, na której nie gadam! 😂\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze\n- dodatkowe treningi LIVE lub treści wideo tylko dla Fitnesiar,\n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw\n\ndance cardio, trening taneczny, taneczny trening cardio, spalaj kalorie tańcząc, fitness w rytmie muzyki, hity muzyczne 2024, trening w domu, proste ruchy taneczne, energetyczny trening, łatwy trening cardio, zabawa i spalanie kalorii, cardio bez skakania, taniec i fitness, taniec na spalanie kalorii, taneczna energia",
+              "durationSeconds": 1515,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "LyIRWjgIhx8",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=LyIRWjgIhx8",
+              "intensity": "medium",
+              "level": "all",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "DANCE CARDIO HITY 2024 | Taneczny trening 🕺do muzyki | SPALAJ KALORIE TAŃCZĄC! 🔥 | Codziennie Fit",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SYLWESTER U ZUZDMI 2025/26 - Mocne spalanie 🔥 HIIT JUMPING CARDIO do imprezowej muzyki 🪩",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "To już nasz 3. wspólny Sylwester! 🪅\nJak co roku zapraszam Was na wspólną imprezę – będzie dużo tańca, dużo skakania i mnóstwo spalonych kalorii.\n\nZamiast kolejnego Sylwestra w TV – odpal zuzdmi i lecimy z tym razem.\nZacznij 2026 rok jeszcze przed północą ❤️\n\nTo mocne HIIT JUMPING CARDIO, stworzone specjalnie na Sylwestra – imprezowa muzyka, wysoka energia i konkretne spalanie. Idealny trening, żeby się wyszaleć, rozgrzać i wejść w Nowy Rok w ruchu, a nie na kanapie 🪩🔥\n\nCo Cię czeka w tym treningu:\n\n➤ intensywne jumping cardio i dużo skakania\n➤ szybkie tempo i imprezowy vibe\n➤ solidne spalanie kalorii\n➤ idealny trening sylwestrowy – solo albo z ekipą\n➤ zero sprzętu, tylko Ty, muzyka i energia\n\nTańczymy do:\n\n00:00- 3:29 Tattoo (Topic Remix) – Loreen, Topic\n3:29 -7:23  Moth To A Flame – Swedish House Mafia & The Weeknd\n7:23 - 10:20 Pictures of You - Anyma  \n10:20 - 13:11 Bad Memories – MEDUZA, James Carter & Elley Duhé\n\nJeśli ćwiczysz ze mną od dawna, wiesz, że Sylwester u zuzdmi to już tradycja. A jeśli jesteś tu pierwszy raz – lepszego momentu na start nie będzie ✨\n\nUwaga:\n\nZdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń. Powinnaś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach i ponosisz wszelkie ryzyko związane z ewentualnymi kontuzjami.\n\nsylwester trening, sylwester 2025 2026 trening, sylwestrowe cardio, hiit jumping cardio, mocne spalanie kalorii, trening sylwestrowy w domu, dance cardio hiit, jumping workout, imprezowy trening, trening na sylwestra, cardio bez sprzętu, nowy rok trening, zuzdmi, Zuzanna Dmitruk, Zuza Dmitruk",
+              "durationSeconds": 791,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "Poa2jUSlU08",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=Poa2jUSlU08",
+              "intensity": "high",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "SYLWESTER U ZUZDMI 2025/26 - Mocne spalanie 🔥 HIIT JUMPING CARDIO do imprezowej muzyki 🪩",
+              "trainingType": [
+                "HIIT",
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "HITY LAT 90'🕺DANCE CARDIO | Taneczny trening do muzyki | SPALAJ KALORIE TAŃCZĄC!",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/\n\n🎉 Dance Cardio hity lat 90'  💃\n\nGotowa na najlepszą imprezę w swoim salonie? 💥 Wskakuj w sportowe ciuchy, włącz trening i baw się w rytmie karnawałowych hitów z lat 90.! 🎶 Tańcz, spalaj kalorie i poprawiaj humor – wszystko w jednym treningu!\n\n💜 Co znajdziesz w tym treningu?\n👉 Proste kroki taneczne, które ogarnie każdy – nawet totalny antytalent taneczny. 😉\n👉 Energetyczne hity, które znasz i kochasz: Macarena, Mambo No. 5 czy The Rhythm of the Night!\n👉 Dużo dobrej zabawy i zero nudy – obiecuję!\n\n🔥 Dla kogo jest ten trening?\n✔ Dla każdego – niezależnie, czy zaczynasz swoją przygodę z fitnessem, czy jesteś zaawansowany - kroki można modyfikować\n✔ Dla fanek i fanów lat 90. \n✔ Dla każdej osoby, która chce połączyć cardio z dobrą zabawą!\n\n💃 Dlaczego warto?\n➡ Spalisz kalorie i rozruszasz całe ciało.\n➡ Poprawisz kondycję, a przede wszystkim humor!\n➡ Poczujesz się jak gwiazda parkietu w rytmach karnawału.\n\n✨ Nie czekaj – tańcz teraz!\nJeśli podoba Ci się ten trening, zostaw 👍, daj znać w komentarzu, jak Ci poszło, i nie zapomnij zasubskrybować kanału! Dzięki temu nie przegapisz kolejnych treningów. ❤️ Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- listopadowe wyzwanie treningowe tylko dla Fitnesiar,\n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n- sezonowe dodatkowe treningi LIVE lub treści wideo, jak Q&A.\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nPlaylista:\n00:00 - 4:17 Corona - The Rhythm of the Night\n4:18 - 8:36 Haddaway - What Is Love (7'' Mix)\n8:36 - 12:12 Lou Bega - Mambo No. 5 (A Little Bit Of...)\n12:12 - 16:10 Ricky Martin - Livin' la Vida Loca\n16:10 - 19:07 SNAP! - Rhythm Is a Dancer (7'' Edit)\n19:09 - 22:47 Los Del Rio - Macarena\n22:47 - 26:15 Loona - Bailando\n26:15 - 30:02 Cher - Believe\n\ndance cardio, trening taneczny do muzyki, karnawałowy trening cardio, muzyka z lat 90., trening fitness w domu, proste kroki taneczne, trening dla początkujących, spalanie kalorii w domu, taneczny klimat karnawału, energiczne cardio, najlepsze hity z lat 90., zabawa i fitness, szybki trening taneczny, dance workout dla każdego, trening w rytmie muzyki",
+              "durationSeconds": 1795,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "Tjkps5kjqww",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=Tjkps5kjqww",
+              "intensity": "medium",
+              "source": "youtube",
+              "title": "HITY LAT 90'🕺DANCE CARDIO | Taneczny trening do muzyki | SPALAJ KALORIE TAŃCZĄC!",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "NAJWIĘKSZA TANECZNA IMPREZA - 20 minutowy trening HIIT remix by @yarski00​",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "description": "Wyobraź sobie najlepszą polską imprezę w klubie, ale ktoś nagle mówi: dobra, a teraz robimy z tego trening 🔥 \n\nUwaga: w utworach mogą pojawiać się niecenzuralne słowa.😈 \n\nTen odcinek to 20 minutowy trening HIIT Dance Cardio do polskiego rapu i klubowych remixów, które na żywo miksuje Yarski. On gra, ja tańczę, a Ty robisz razem z nami najbardziej imprezowy trening na kanale.\n\nTo nie jest klasyczne cardio.\nTo jest trochę klub, trochę koncert, trochę trening i trochę chaos, ale taki kontrolowany.\n\nBędzie dużo energii, szybkie przejścia, proste kroki, mocne tempo i polski rap w wersji, przy której naprawdę ciężko stać w miejscu. Idealny trening, jeśli chcesz się spocić, podkręcić tętno i poczuć vibe imprezy bez wychodzenia z domu.\n\nYarski to  DJ i producent związany z polską sceną klubową, a w tym odcinku robi dokładnie to, co robi najlepszy DJ na imprezie: trzyma energię od początku do końca.\n\n\n🎵 Lecimy do:\n\n00:00, Bambi - Grawitacja, Yarski Remix\n02:09, Modelki - Trochę za blisko, Yarski Remix\n04:57, Kuban - Chore jazdy, Yarski Remix\n07:10, OKI - Brand new SQ8, Yarski Remix ft. KacperSuperswag\n09:48, Sobel - Za kogo mnie masz?, Yarski Remix\n11:25, Malibu Barbie -  Yarski Remix ft. Moorah\n13:22, Bambi - Czemu nie śpisz?, Yarski Remix\n15:37, Żabson - Klasyk, Yarski Remix\n17:35, Mata - Będę Prezydentem, Yarski Remix\n18:28, Żabson - Cowabunga, Yarski Remix\n21:17, OKI - Dla Ziomali, Yarski Edit\n\nTo trening dla Ciebie, jeśli chcesz:\n➤ zrobić mocne cardio do polskiego rapu\n➤ potańczyć do klubowych remixów\n➤ poczuć klimat imprezy, ale w wersji treningowej\n➤ podkręcić tętno bez nudnych ćwiczeń\n➤ zrobić 20 minut ruchu, który serio szybko mija\n\nNie musisz znać kroków i nie musisz robić wszystkiego idealnie.\nWystarczy, że wejdziesz w rytm, zrobisz po swojemu i dasz się trochę ponieść muzyce.\n\nTo jest trening, po którym naprawdę można powiedzieć: była impreza.\n\nCredits:\nDJ / remix: Yarski @yarski00\nDOP / Edit / CG: Maksymilian Wójcik @vvooyas\nGaffer: Stefan Kawka @stefankkawka\nSpark: WITTI @witti.7\nChoreografia i wykonanie : zuzdmi ;) \n\n📲 𝗣𝗼 𝗽𝗹𝗮𝗻𝘆 𝘁𝗿𝗲𝗻𝗶𝗻𝗴𝗼𝘄𝗲 𝗶 𝘄𝗶𝗲̨𝗰𝗲𝗷 𝗿𝘂𝗰𝗵𝘂 𝘄𝗽𝗮𝗱𝗮𝗷 𝗻𝗮 𝗺𝗼́𝗷 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺 → @zuzdmi\n\nWięcej znajdziesz też na stronie zuzdmi.pl ✨\n\nMyślę, że spodoba Ci się ten trening, jeśli lubisz:\n➤ RAP LETNIAKI 2025, taneczny trening do Miss Dior, 1Day In LA, Adrenalina\n➤ SOBEL X MATA, szybki trening taneczny do rap hitów\n➤ TRENING TANECZNY OKI, jeszcze raz?, ile byś dał?\n➤ HIIT PARTY\n\nUwaga:\n\nZdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń. Powinnaś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach i ponosisz wszelkie ryzyko związane z ewentualnymi kontuzjami.\n\npolski rap workout, trening do polskiego rapu, polski rap dance cardio, hiit dance cardio, trening taneczny, dance workout, dance cardio, 20 min cardio, 20 min dance workout, trening hiit, hiit workout, imprezowy trening, klubowy trening, trening do remixów, yarski remix, yarski workout, bambi grawitacja remix, modelki trochę za blisko remix, kuban chore jazdy remix, sobel kochasz remix, bambi czemu nie śpisz remix, żabson klasyk remix, mata będę prezydentem remix, żabson cowabunga remix, oki dla ziomali yarski edit, cardio w domu, spalanie kalorii taniec, zuzdmi\n\nzid:v1:01010131041120000:z7",
+              "durationSeconds": 1383,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "aGE0314HMKo",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=aGE0314HMKo",
+              "intensity": "high",
+              "source": "youtube",
+              "title": "NAJWIĘKSZA TANECZNA IMPREZA - 20 minutowy trening HIIT remix by @yarski00​",
+              "trainingType": [
+                "HIIT",
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PITBULL DANCE CARDIO 🔥 Trening taneczny do imprezowych hitów | Tańcz i spalaj kcal z zuzdmi",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Mr. Worldwide wjeżdża na trening 🔥\n\nTen odcinek to PITBULL DANCE CARDIO, czyli taneczny trening do imprezowych hitów, przy których naprawdę trudno stać w miejscu. Będzie dużo energii, dużo ruchu i klimat jak na wakacyjnej imprezie, tylko że w wersji cardio.\n\nTańczymy do trzech klasyków Pitbulla: Give Me Everything, Fireball i I Know You Want Me. To taki trening, który bardziej czuje się jak impreza w salonie niż klasyczne ćwiczenia, ale spokojnie, tętno też zdąży pójść w górę.\n\n🎵 Tańczymy do:\n00:00, Give Me Everything, Pitbull, AFROJACK, Ne-Yo, Nayer\n04:13, Fireball, Pitbull, John Ryan\n08:10, I Know You Want Me, Pitbull\n\n📲 𝗣𝗼 𝗽𝗹𝗮𝗻𝘆 𝘁𝗿𝗲𝗻𝗶𝗻𝗴𝗼𝘄𝗲 𝗶 𝘄𝗶𝗲̨𝗰𝗲𝗷 𝗿𝘂𝗰𝗵𝘂 𝘄𝗽𝗮𝗱𝗮𝗷 𝗻𝗮 𝗺𝗼́𝗷 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺 → @zuzdmi\n\nWięcej znajdziesz też na stronie zuzdmi.pl ✨\n\nMyślę, że spodoba Ci się ten trening, jeśli lubisz:\n➤ Gorące Polskie Latino, Skolim\n➤ Taniec Latino, taneczny trening do hiszpańskich piosenek\n➤ HIIT PARTY\n➤ HOT GIRL DANCE WORKOUT do hitów Modelek\n\nUwaga:\nZdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń. Powinnaś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach i ponosisz wszelkie ryzyko związane z ewentualnymi kontuzjami.\n\npitbull dance cardio, pitbull workout, pitbull dance workout, mr worldwide workout, dance cardio, trening taneczny, taneczny trening, cardio do muzyki, cardio do imprezowych hitów, imprezowy trening, latin dance cardio, latino dance workout, trening do hitów, spalanie kalorii taniec, cardio w domu, trening bez sprzętu, dance workout, zuzdmi\n\nzid:v1:01010111030010100:gi",
+              "durationSeconds": 745,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "KaZoTl3nhkU",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=KaZoTl3nhkU",
+              "intensity": "medium",
+              "source": "youtube",
+              "title": "PITBULL DANCE CARDIO 🔥 Trening taneczny do imprezowych hitów | Tańcz i spalaj kcal z zuzdmi",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SUPER KONDYCJA | CARDIO FULL BODY | 35 min | Sylwestrowa energia",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body",
+                "core"
+              ],
+              "channelName": "Karmię Tańcem",
+              "channelUrl": "https://www.youtube.com/@karmietancem",
+              "description": "✨ Zamknij ten rok w ruchu – z oddechem, potem i lekkością w ciele.\n\nTo 36-minutowy Sylwestrowy Full Body Cardio Flow – taneczny, energetyczny, ale w ciepłym, łagodnym klimacie Karmię Tańcem.\nPrzed Tobą sekwencje: nogi – core – ramiona – całe ciało, bez presji, bez porównań. Tylko Ty i Twój rytm.\n\n🎧 Idealne:\n• na wieczorne oczyszczenie po świętach\n• jako ostatni trening roku\n• jako rozgrzewka przed zabawą sylwestrową\n• jako symboliczne zamknięcie + wejście w NOWE\n\n💛 Jeśli chcesz kontynuować – od 1 stycznia startujemy z NOWOROCZNYM WYZWANIEM 2026 → zapisz się i dołącz:\n👉 https://karmietancem.pl/noworoczne-przebudzenie/\n\n✉️ Skomentuj:\nJak chcesz czuć się w Nowym Roku w swoim ciele?\n\n🔔Subskrybuj kanał, jeśli chcesz odkrywać kolejne praktyki i emocje przez ruch:\nhttps://www.youtube.com/@karmietancem\n\n💌 Moja strona: https://karmietancem.pl/\n🎵 TikTok: https://www.tiktok.com/@karmietancem\n📸 Instagram: https://www.instagram.com/karmietancem\n\nfull body | cardio | imprezowy trening  | trening w domu \n\n#treningwdomu  #cardiofun #sylwester2025 #fitness",
+              "durationSeconds": 2312,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "40ns_HLzbLw",
+              "externalPlaylistId": "PLN8T8aY7nPdk",
+              "externalPlaylistTitle": "Wytańcz rok 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=40ns_HLzbLw",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "SUPER KONDYCJA | CARDIO FULL BODY | 35 min | Sylwestrowa energia",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

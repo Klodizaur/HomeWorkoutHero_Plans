@@ -1,0 +1,309 @@
+{
+  "appVersion": "2.4.0",
+  "exportedAt": "2026-12-31T19:30:06.468Z",
+  "format": "homeworkouthero.plan",
+  "plans": [
+    {
+      "backgroundBlur": 0,
+      "category": "strength",
+      "description": "Wymagający plan dla osób, które regularnie trenują. Dłuższe treningi całego ciała i z hantlami przeplatają się z krótkim, intensywnym HIIT-em pięć razy w tygodniu. Jest też jeden trening z burpees i kettlebell, a na koniec rozciągająca joga. Ćwiczysz m.in. z Codziennie Fit, Agatą Zając, Olą Żelazo i Być Jak Jason Statham. Sprzęt: mata, hantle i kettlebell.",
+      "name": "Mocny Start 2027",
+      "workoutPattern": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "workouts": [
+        {
+          "name": "Idealny TRENING NA NOWY ROK | Forma na 2026 🎉 | FULL BODY 38 MIN | Codziennie Fit",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "To jest Twój moment! 🎉 Zacznij nowy rok dbając o siebie - i dawaj na matę na trening noworoczny! 2026 nadchodzi i jedno jest pewne: to może być Twój rok, jeśli tylko zrobisz pierwszy krok.\n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/\n\nTen trening to idealny sposób nie tylko na rozpoczęcie nowego roku, ale też miesiąca, tygodnia albo nowego rozdziału. Za każdym razem, kiedy poczujesz, że potrzebujesz nowego startu - przypomnij sobie o tym zestawie, bo gwarantuję, że naładuje Cię motywacją do działania!\n\nCo my tutaj mamy? Trening full body, czyli na całe ciało, łączący cardio ze wzmacnianiem w 4 różnych blokach - bez nudy!\n\n🎉 trening zawiera już rozgrzewkę i schłodzenie,\n🎉 możliwość modyfikacji: sprawdzi się zarówno u średniozaawansowanych i zaawansowanych jak i ambitnych początkujących! W trakcie treningu podsuwam pomysły jak wykonać te ćwiczenia bez skakania.\n🎉 ćwiczenia na całe ciało,\n🎉 fajne cardio w domu,\n🎉 nastrój motywujący do działania!\n\n00:00 - 00:45 Wstęp\n00:46 - 07:24 Rozgrzewka\n07:25 - 15:57 Blok progresywny\n15:58 - 16:38 Przerwa\n16:39 - 25:22 Wzmacnianie\n25:23 - 26:04 Przerwa\n26:05 - 29:57 Tabata\n29:58 - 31:12 Przerwa \n31:13 - 38:06 Power\n38:07 - 40:28 Schłodzenie\n40:29 - 42:45 Wspierający \n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "durationSeconds": 2565,
+              "equipment": [
+                "mat"
+              ],
+              "externalId": "z8WrI0QxsuE",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=z8WrI0QxsuE",
+              "intensity": "medium",
+              "level": "intermediate",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Idealny TRENING NA NOWY ROK | Forma na 2026 🎉 | FULL BODY 38 MIN | Codziennie Fit",
+              "trainingType": [
+                "Cardio",
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "20 min mocny trening interwałowy na spalenie kalorii | Całe ciało | Bez sprzętu | Żelazny Dzień",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Ola Żelazo",
+              "channelUrl": "https://www.youtube.com/@OlaZelazo",
+              "description": "20 minut interwałów na spalanie kalorii, energię i wzmocnienie całego ciała 🔥 Dynamiczny trening z timerem, bez sprzętu, tylko z matą. Idealny, kiedy chcesz podkręcić tętno, poczuć power i zrobić konkretną pracę w krótkim czasie.\n\nNogi, pośladki, brzuch, ramiona i centrum pracują w interwałach, a timer odlicza czas za Ciebie, więc niczego nie musisz pilnować. Ćwiczymy razem od pierwszej do ostatniej sekundy.\n\nTo trening dla Ciebie, jeśli:\n✨ chcesz poczuć więcej energii,\n✨ szukasz krótkiego treningu na spalanie kalorii,\n✨ lubisz dynamiczne ćwiczenia z zegarem,\n✨ chcesz wzmocnić ciało bez sprzętu,\n✨ masz tylko 20 minut, ale chcesz poczuć konkretną pracę,\n✨ potrzebujesz mocy, potu i satysfakcji.\n\n\nTen trening nagraliśmy na dachu DoubleTree by Hilton Warsaw, dokładnie tam, gdzie 17 października spotkamy się na Żelaznym Dniu 2026.\n\nJeśli ćwiczysz ze mną na YouTube i czasem myślisz: \"fajnie byłoby kiedyś zrobić to wszystko razem na żywo\", to jest na to świetny moment.\n\nŻelazny Dzień to kilka godzin ruchu, spotkań i dobrej energii na żywo. Czekają na Ciebie m.in. pilates, trening siłowy, jogilates, bachata, tabata, mobility, regeneracja kręgosłupa i High Heels Dance, a między zajęciami przekąski, strefy Partnerów, prezenty, konkursy i czas na rozmowy 💪 Nie musisz robić wszystkiego: w jedną sobotę możesz spróbować kilku zupełnie różnych form ruchu i sprawdzić na sobie, co naprawdę Ci pasuje.\n\nŻELAZNY DZIEŃ 2026\n📅 17 października 2026\n📍 DoubleTree by Hilton Hotel & Conference Centre Warsaw\nRejestracja od 10:00 | Start o 11:00 | Główna część do ok. 18:30\n🎟️ Bilet Standard: 349 zł zamiast 399 zł\n\n👉 Sprawdź szczegóły i kup bilet:\nhttps://kursy.olazelazo.pl/zelazny-dzien-2026/\n\nJeśli ćwiczysz ze mną online, 17 października ekran zamieni się w prawdziwe spotkanie. Będzie ruch, pot, śmiech, rozmowy, trochę zmęczenia i bardzo dużo dobrej energii, dokładnie tak, jak lubimy 😊\n\nPrzygotuj matę, wygodny strój i zaczynamy 🤍\n\nZnajdziesz mnie również tutaj 👇\n🧘  Instagram: http://instagram.com/olazelazo.official\n🤸  Facebook: http://facebook.com/joga.zelazo\n🏋️  Strona internetowa: https://olazelazo.pl\n👯‍♀️ Kursy online: https://kursy.olazelazo.pl\n\n📩 Współpraca i kontakt: kontakt@olazelazo.pl\n\nCopyright © Ola Żelazo. All rights reserved",
+              "durationSeconds": 1128,
+              "equipment": [
+                "mat"
+              ],
+              "externalId": "slCNa7xACXk",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=slCNa7xACXk",
+              "intensity": "high",
+              "source": "youtube",
+              "title": "20 min mocny trening interwałowy na spalenie kalorii | Całe ciało | Bez sprzętu | Żelazny Dzień",
+              "trainingType": [
+                "HIIT",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "🎉NOWY ROK NOWA JA - Odchudzający trening całego ciała z hantlami | Spal tłuszcz i schudnij 🔥",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Misja Fit",
+              "channelUrl": "https://www.youtube.com/@MisjaFit",
+              "description": "Zapraszam Cię na trening całego ciała z hantlami! To wyjątkowy trening, który spala tłuszcz jeszcze długo po ćwiczeniach!\n\nJeżeli film Ci się podoba - daj kciuk w górę. Subskrybuj mój kanał, by być ze mną na bieżąco. \n\n➞ www.youtube.com/c/MisjaFit?sub_confirmation=1 \n\nSOCIAL MEDIA: \n\n➞ http://instagram.com/misja.fit \n➞ https://www.facebook.com/misja.fit/ \n\nJeśli lubisz moją twórczość i chcesz pomóc mi się rozwinąć zachęcam Cię do wparcia mnie:\n\n🔵https://www.paypal.com/donate/?hosted_button_id=DEUNBMRZVTEL2\n\n\n♡ Kontakt i zapytania: misja.fit@gmail.com ♡",
+              "durationSeconds": 2257,
+              "equipment": [
+                "dumbbells"
+              ],
+              "externalId": "SnIcOYTM-0E",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=SnIcOYTM-0E",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "🎉NOWY ROK NOWA JA - Odchudzający trening całego ciała z hantlami | Spal tłuszcz i schudnij 🔥",
+              "trainingType": [
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "11 MIN IMPREZOWEGO SPALANIA 🔥 Intensywny trening HIIT w rytm muzyki",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Ostatni trening w 2026? DAJMY Z SIEBIE WSZYSTKO! 🔥🪩\n\nPo tym treningu albo będziesz w imprezowym nastroju, albo mnie znienawidzisz. Są dwie opcje. 😂\n\nI uwaga, to NIE jest klasyczny trening taneczny! Tym razem lecimy z intensywnym HIIT na całe ciało, w którym tempo i intensywność ćwiczeń zmieniają się razem z muzyką. Kiedy wchodzi drop, wchodzimy na pełne obroty. 😈\n\nPartnerem tego treningu jest Red Bull Polska #wspolpracaplatna\n\n➤ 11 minut intensywnego cardio\n➤ Trening całego ciała bez sprzętu\n➤ Ćwiczenia zsynchronizowane z muzyką\n➤ Mocne interwały przeplatane chwilami na złapanie oddechu\n➤ Poziom średniozaawansowany i zaawansowany\n\nJeśli lubisz porządnie się zmęczyć, ale klasyczne cardio szybko Cię nudzi, to zdecydowanie trening dla Ciebie!\n\nPamiętaj o rozgrzewce przed rozpoczęciem treningu. Dostosuj tempo do swoich możliwości i w razie potrzeby rób dodatkowe przerwy.\n\nA jeśli odpalasz ten trening już po Sylwestrze, to spokojnie – na dobrą imprezę treningową zawsze jest odpowiedni moment. 😂\n\nDziękuję Wam za kolejny rok wspólnych treningów! Nie mogę się doczekać tego, co przyniesie kolejny. ❤️\n\n📲 𝗣𝗼 𝗽𝗹𝗮𝗻𝘆 𝘁𝗿𝗲𝗻𝗶𝗻𝗴𝗼𝘄𝗲 𝗶 𝘄𝗶𝗲̨𝗰𝗲𝗷 𝗿𝘂𝗰𝗵𝘂 𝘄𝗽𝗮𝗱𝗮𝗷 𝗻𝗮 𝗺𝗼́𝗷 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺 → @zuzdmi\n\nWięcej znajdziesz też na zuzdmi.pl ✨\n\nMyślę, że spodoba Ci się ten trening, jeśli lubisz:\n➤ CARDIO HIIT PARTY\n➤ NAJWIĘKSZA TANECZNA IMPREZA – 20 MIN\n➤ TURBO SPALANIE – 10 MIN\n➤ 500 PODSKOKÓW\n\nUwaga:\n\nZdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń. Powinnaś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach i ponosisz wszelkie ryzyko związane z ewentualnymi kontuzjami.\n\nsylwestrowy trening, rave hiit, hiit party, trening HIIT, intensywne cardio, trening na spalanie tłuszczu, imprezowe spalanie, trening całego ciała, cardio bez sprzętu, trening w rytm muzyki, 11 min workout, trening w domu, zuzdmi\n\nzid:v1:010f0130002200000:zx",
+              "durationSeconds": 682,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "NLGqqR1JPrs",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=NLGqqR1JPrs",
+              "intensity": "high",
+              "level": "advanced",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "11 MIN IMPREZOWEGO SPALANIA 🔥 Intensywny trening HIIT w rytm muzyki",
+              "trainingType": [
+                "HIIT",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Trening noworoczny READY FOR IT 🎆 | Zacznij dobrze 2025! 🎉| FULL BODY 37 MIN. | Codziennie Fit",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "📱 Masz już moją aplikację? Nie? Pobierz ZA DARMO!\nTo idealny moment, żeby pobrać aplikację Codziennie Fit i mieć najlepszą formę w życiu! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby pobrać i zacząć korzystać - wersja podstawowa jest zupełnie darmowa!: https://codzienniefit.app/ \n\nNowy rok, nowe wyzwania – jesteście gotowi? 🎆💥 Ten trening to idealny start w 2025 rok! 🌟 Połączymy cardio z ćwiczeniami wzmacniającymi, które dodadzą energii, poprawią kondycję i wzmocnią ciało. W 37 minut poczujesz moc i motywację, która pomoże Ci osiągnąć cele treningowe w nowym roku! 💃💪\n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/\nTen film zawiera autopromocję mojego produktu - aplikacji Codziennie Fit.\n\n✨ Co znajdziesz w tym treningu?\n✅ Dynamiczne cardio, które spala kalorie i poprawia wytrzymałość\n✅ Ćwiczenia wzmacniające na całe ciało – ramiona, brzuch, pośladki i nogi\n✅ Proste bloki idealne dla średniozaawansowanych i zaawansowanych, ale i początkujący mogą spróbować!\n\nNie potrzebujesz żadnego sprzętu – wystarczy mata i odrobina chęci! 🌟 Ten trening sprawdzi się, jeśli chcesz:\n🏋️‍♀️ Spalić kalorie\n🧘‍♀️ Zbudować siłę i wytrzymałość\n💥 Zacząć rok od aktywności, która daje pozytywną energię\n\n🌈 Zrób to dla siebie – zacznij rok zdrowo i z uśmiechem!\n\n🖤 Chcesz więcej takich treningów? Pamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n00:00 - 01:20 Wstęp\n01:21 - 07:00 Rozgrzewka\n07:01 - 14:25 Blok 1 Full body\n14:26 - 21:04 Blok 2 Wzmacnianie\n21:05 - 28:43 Blok 3 Full body\n28:44 - 35:15 Blok 4 HIIT\n36:16 - 38:11 Schłodzenie\n38:12 - 40:28 Zakończenie\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze\n- dodatkowe treningi LIVE lub treści wideo tylko dla Fitnesiar,\n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw",
+              "durationSeconds": 2429,
+              "equipment": [
+                "mat"
+              ],
+              "externalId": "93_PE1opqks",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=93_PE1opqks",
+              "intensity": "medium",
+              "level": "intermediate",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Trening noworoczny READY FOR IT 🎆 | Zacznij dobrze 2025! 🎉| FULL BODY 37 MIN. | Codziennie Fit",
+              "trainingType": [
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MOCNY TRENING CAŁEGO CIAŁA DLA KOBIET | START WYZWANIA ✨ | BEZ SKAKANIA | Z HANTLAMI | Agata Zając",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Agata Zając",
+              "channelUrl": "https://www.youtube.com/@AgataZając",
+              "description": "Hej! 👋 Witaj na moim kanale! Zapraszam na mocny trening całego ciała dla kobiet, który otwiera noworoczne wyzwanie treningowe w mojej aplikacji Fitiful.\n\nSTART STRONG to trening całego ciała stworzony z myślą o kobietach, które chcą wzmacniać i modelować sylwetkę w spokojny, ale intensywny sposób. Łączy ćwiczenia wzmacniające i modelujące, wykonywane bez skakania, w kontrolowanym tempie. Trening składa się z trzech części i dzięki różnorodnym ćwiczeniom mija szybko oraz nie staje się monotonny. To dobry wybór na początek wyzwania albo powrót do regularnych treningów w dowolnym momencie roku.\n\n📲 Chcesz trenować regularnie w ramach noworocznego wyzwania? Sprawdź moją aplikację fitness Fitiful.\n\nZnajdziesz w niej:\n✅ ponad 200 planów treningowych dopasowanych do Twoich celów, poziomu i dostępnego sprzętu\n✅ treningi premium dostępne tylko w aplikacji\n✅ inteligentne filtrowanie według celu, trudności i czasu\n✅ 7-dniowy darmowy plan, żeby sprawdzić aplikację bez zobowiązań\n✅ i wiele innych!\n\nPobierz aplikację *Fitiful* tutaj: https://agatazajacfitness.pl/fitiful/! 🚀\n\nWracając do dzisiejszego zestawu ćwiczeń!\n\n▸ Rodzaj treningu: wzmacniający / modelujący \n▸ Zaangażowane mięśnie: całe ciało\n▸ Potrzebny sprzęt: hantle (u mnie 2 x 1,5 kg oraz 2 x 5 kg), mata\n▸ Czas trwania: 35:22 min\n\n00:00  Rozgrzewka \n05:08  Część 1 - 3 ćwiczenia x 3 serie, 45 sek pracy, 10 sek odpoczynku\n13:54  Część 2 - 3 ćwiczenia x 3 serie, 45 sek pracy, 10 sek odpoczynku\n22:30  Część 3 - 3 ćwiczenia x 3 serie, 45 sek pracy, 10 sek odpoczynku\n31:10  Cool Down, rozciąganie\n\n❤️ Pamiętaj, że Twój trening powinien być przede wszystkim bezpieczny. Weź to pod uwagę zwłaszcza, jeżeli dopiero rozpoczynasz przygodę z aktywnością fizyczną, wówczas zacznij od wykonywania prostych treningów. Jeżeli masz jakiekolwiek problemy zdrowotne lub wątpliwości, czy możesz wykonywać trening, skonsultuj się z lekarzem lub fizjoterapeutą. Pamiętaj jednak, że wykonujesz ćwiczenia bez nadzoru profesjonalisty i na własne ryzyko, dlatego zachowaj szczególne zasady ostrożności i słuchaj swojego ciała, jeżeli każe Ci zwolnić.\n\n⭐️ Jeśli spodobał Ci się ten film, to polecam zobaczyć także inne: \n\n▸ TRENING FITNESS W DOMU 🏡 | 30 MIN | BEZ POWTARZANIA ĆWICZEŃ https://youtu.be/-SCKdy5q-vg\n▸ TRENING PO CICHU 🤫 | FULL BODY Z HANTLAMI https://youtu.be/EcyD-OSJvns\n▸ ZGRABNA SYLWETKA W 35 MINUT ✨ | TRENING Z HANTLAMI W DOMU https://youtu.be/LVEpcuRZAU8\n\n💪 Po tym treningu możesz wykonać także:\n\n▸ ROZCIĄGANIE & MOBILITY https://youtube.com/playlist?list=PLljy_NrIXSLOZ2wB-osma590SFkxnr_6r\n\n🌟 Bądźmy w kontakcie!\n\nŚledź mnie na moich kanałach social media, aby być na bieżąco z nowymi treningami, inspiracjami i poradami fitnessowymi:\n\nYouTube: https://www.youtube.com/c/AgataZając\nInstagram: https://www.instagram.com/agata_zaj.ac/ \nFacebook: https://www.facebook.com/agatazajacfit/ \nOficjalna grupa na Facebooku: https://www.facebook.com/groups/715546912637653/ \n\nNie zapomnij subskrybować! \n\n💌 Zapisz się na newsletter!\n\nJeśli chcesz otrzymywać najnowsze informacje o treningach, motywujących wskazówkach, ekskluzywnych ofertach i innych niespodziankach, które przygotowałam specjalnie dla Ciebie, zapisz się na mój *newsletter* już teraz: https://dashboard.mailerlite.com/forms/845293/117437458636866718/share?fbclid=PAY2xjawIM4SdleHRuA2FlbQIxMQABpjOqp9PmjCyJ7-94wwCqUaMi79Gl2koeM7vr6koZNeDWojLEbjXb9YkF_g_aem_Njz0dlsDeOo-dSIo4_gTvA\n\n🔔 Mój outfit:\n\n#reklama @onlyplay @underarmour \n\n▸ Top i legginsy: Only Play\n▸ Buty: Under Armour Ua W Flow Dynamic Intlknt\n\n☄️ Wykorzystany sprzęt:\n\n#reklama @ceneopl @forceband_pl \n\n▸ Hantle:  https://www.ceneo.pl/89571558#crid=582446&pid=26250\n▸ Hantle heksagonalne: https://www.ceneo.pl/113344329#crid=583357&pid=26250\n▸ Mata: https://forceband.pl/agatazajac8\n* Z kodem \"Agata15\" macie 15% zniżki na cały asortyment sklepu Forceband!\n\n🛠 Wyposażenie mojego studia:\n\n#reklama @ceneopl \n\nKamera: https://www.ceneo.pl/60175688#crid=582282&pid=26250 \nObiektyw: https://www.ceneo.pl/106849150#crid=582442&pid=26250 \nStatyw: https://www.ceneo.pl/28765853#crid=582444&pid=26250 \nMikrofon: https://www.ceneo.pl/111407673#crid=582443&pid=26250 \n\n#treningdlakobiet #treningcalegociala #mocnytrening #treningwdomu #treningzhantlami #bezskakania #Fitiful #agatazając",
+              "durationSeconds": 2122,
+              "equipment": [
+                "dumbbells",
+                "mat"
+              ],
+              "externalId": "Stt36kmKEcs",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=Stt36kmKEcs",
+              "intensity": "high",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "MOCNY TRENING CAŁEGO CIAŁA DLA KOBIET | START WYZWANIA ✨ | BEZ SKAKANIA | Z HANTLAMI | Agata Zając",
+              "trainingType": [
+                "No Jumping",
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "JAK TAM POSTANOWIENIA NOWOROCZNE? SPAL 300 KALORII W 30 MINUT 🔥 TRENING W DOMU BURPEES i KETTLEBELL",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Być Jak Jason Statham",
+              "channelUrl": "https://www.youtube.com/@ByćJakJasonStatham",
+              "description": "Spysiński się zmienia!\nDziś wracam i mam dla was luźne pół godzinki na rozruch i powrót na odpowiednie tory!\n\nInspired by Iron Wolf 🐺",
+              "durationSeconds": 2179,
+              "equipment": [
+                "kettlebell"
+              ],
+              "externalId": "t4ENQDk0I7E",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=t4ENQDk0I7E",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "JAK TAM POSTANOWIENIA NOWOROCZNE? SPAL 300 KALORII W 30 MINUT 🔥 TRENING W DOMU BURPEES i KETTLEBELL",
+              "trainingType": [
+                "Cardio",
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "30 min mocny trening całego ciała z hantlami | #żelaznywieczór #127 | Ola Żelazo",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Ola Żelazo",
+              "channelUrl": "https://www.youtube.com/@OlaZelazo",
+              "description": "30 minutowy trening całego ciała z hantlami - trening full body, który wzmacnia mięśnie, poprawia stabilizację i pomaga wysmuklić sylwetkę. To trening, który możesz zrobić w domu, bez presji, w swoim tempie, nawet jeśli wracasz do regularności.\n\nChcesz ćwiczyć ze mną regularnie i mieć dostęp do treningów, których nie znajdziesz na YouTube? Dołącz do mojego studia treningowego online BODY SPACE! 🔥 \n\nCzekają tam na Ciebie treningi, wyzwania, gotowe plany treningowe, jadłospisy oraz praktyczne wskazówki dietetyczne — wszystko po to, aby zadbać o zdrowie, formę i dobre samopoczucie.\n➡️ BODY SPACE: https://bodyspace.studio\n\nWidzimy się na kolejnym treningu! 🤸: http://youtube.com/@OlaZelazo?sub_confirmation=1\n\nZnajdziesz mnie również tutaj 👇\n🧘  Instagram: http://instagram.com/olazelazo.official\n🤸  Facebook: http://facebook.com/joga.zelazo\n🏋️  Strona internetowa: https://olazelazo.pl\n👯‍♀️ Kursy online: https://kursy.olazelazo.pl\n\nZnajdź trening dla siebie 👇\nhttp://youtube.com/playlist?list=PLojgHECmSFuEXYNeB4cH8zSRFhDotpPwB\nhttp://youtube.com/playlist?list=PLojgHECmSFuFUDjy8eZ_cIIR9HwB89a0_\nhttp://youtube.com/playlist?list=PLojgHECmSFuF9g3uw1iy6Go7RogYNYzFZ\nhttp://youtube.com/playlist?list=PLojgHECmSFuGE0DVA8mHwwClOAQwYHqGC\nhttp://youtube.com/playlist?list=PLojgHECmSFuG64g-ZyLG9dO2zgfgBXQKy\nhttp://youtube.com/playlist?list=PLojgHECmSFuHGz99vd0YqYorDyEf5FStc\n\n📩 Współpraca i kontakt: kontakt@olazelazo.pl\n\nCopyright © Ola Żelazo. All rights reserved",
+              "durationSeconds": 1911,
+              "equipment": [
+                "dumbbells"
+              ],
+              "externalId": "xXd6mmzplAk",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=xXd6mmzplAk",
+              "intensity": "high",
+              "source": "youtube",
+              "title": "30 min mocny trening całego ciała z hantlami | #żelaznywieczór #127 | Ola Żelazo",
+              "trainingType": [
+                "Strength"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joga Rozciągająca Całe Ciało dla Każdego | ●○○○ | 25 min",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Sylwia Yoga",
+              "channelUrl": "https://www.youtube.com/@SylwiaYoga",
+              "description": "https://www.sylwiayoga.pl\n\n✨Zapraszam Cię do dwunastej praktyki 31-dniowego Noworocznego Wyzwania z Jogą.✨ \n\n👉Całe wyzwanie znajdziesz pod tym linkiem:\n\nhttps://www.youtube.com/watch?v=1f2s0jCkFGA&list=PLjZN7o3jwCvv6ZTSVMm0UgjtBdoPqtP_h\n\n🧘‍♀️Wyzwanie jest zbudowane tak, że możesz wykonać każdą sesję jako osobną praktykę lub połączyć kilka praktyk w jedną dłuższą, pełną praktykę jogi. \n\nTę praktykę możesz połączyć z następującymi praktykami:\n1. https://youtu.be/nGdabAQw1nQ\n2. https://youtu.be/vw7bFOJORLE\n3. https://youtu.be/JJBSJKLgQKY\n\nJeśli podobała Ci się praktyka to pozostaw po sobie lajka i komentarz - będzie mi bardzo miło :)\n\nSubskrybuj mój kanał, aby nie przegapić nowych praktyk.\n\nMożesz mnie również znaleźć na:\nINSTAGRAM - https://www.instagram.com/sylwiayoga/ \n\nFACEBOOK - https://www.facebook.com/sylwiayoga/\n\nDo zobaczenia na macie!",
+              "durationSeconds": 1380,
+              "equipment": [
+                "mat"
+              ],
+              "externalId": "JJBSJKLgQKY",
+              "externalPlaylistId": "PLXDcqHpaSHWk",
+              "externalPlaylistTitle": "Mocny start 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=JJBSJKLgQKY",
+              "intensity": "low",
+              "level": "beginner",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Joga Rozciągająca Całe Ciało dla Każdego | ●○○○ | 25 min",
+              "trainingType": [
+                "Yoga",
+                "Stretching"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

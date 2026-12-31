@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "en": "Movement for the whole family: a ballet lesson, K-pop, dancing to songs from the \"Kleks\" films, kids' yoga and a workout for mum and child. Each week ends with a 2000s dance cardio party. With zuzdmi, Codziennie Fit, Małgorzata Mostowska and Anna Lewandowska. You'll need a mat, plus mini bands for one workout.",
+    "pl": "Wspólny ruch dla małych i dużych: lekcja baletu, K-pop, taniec do piosenek z filmów o Panu Kleksie, joga dla dzieci i trening mamy z dzieckiem. Każdy tydzień kończy taneczna impreza z hitami lat 2000. Ćwiczycie z zuzdmi, Codziennie Fit, Małgorzatą Mostowską i Anną Lewandowską. Sprzęt: mata oraz gumy mini band na jeden trening."
+  },
+  "credits": [
+    {
+      "name": "Nauka. To Lubię! Junior",
+      "url": "https://www.youtube.com/@naukatolubiejunior"
+    },
+    {
+      "name": "zuzdmi",
+      "url": "https://www.youtube.com/@zuzdmi"
+    },
+    {
+      "name": "Codziennie fit",
+      "url": "https://www.youtube.com/@codziennie_fit"
+    },
+    {
+      "name": "fitappy2",
+      "url": "https://www.youtube.com/@fitappy2"
+    },
+    {
+      "name": "Małgorzata Mostowska",
+      "url": "https://www.youtube.com/@MagorzataMostowska"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-12-31",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "categories": [
+    "kids",
+    "dance"
+  ],
+  "collections": [
+    "kids-family"
+  ],
+  "order": 5
+}

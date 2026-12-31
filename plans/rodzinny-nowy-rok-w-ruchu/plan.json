@@ -1,0 +1,307 @@
+{
+  "appVersion": "2.4.0",
+  "exportedAt": "2026-12-31T19:30:06.455Z",
+  "format": "homeworkouthero.plan",
+  "plans": [
+    {
+      "backgroundBlur": 0,
+      "category": "kids",
+      "description": "Wspólny ruch dla małych i dużych: lekcja baletu, K-pop, taniec do piosenek z filmów o Panu Kleksie, joga dla dzieci i trening mamy z dzieckiem. Każdy tydzień kończy taneczna impreza z hitami lat 2000. Ćwiczycie z zuzdmi, Codziennie Fit, Małgorzatą Mostowską i Anną Lewandowską. Sprzęt: mata oraz gumy mini band na jeden trening.",
+      "name": "Rodzinny Nowy Rok w ruchu",
+      "workoutPattern": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "workouts": [
+        {
+          "name": "Ćwiczenia dla dzieci - odcinek 1 Rozgrzewka\nTaneczny trening (nie tylko) dla dzieci ⭐️ Akademia Pana Kleksa ⭐️",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "bodyParts": [],
+              "channelName": "Nauka. To Lubię! Junior",
+              "channelUrl": "https://www.youtube.com/@naukatolubiejunior",
+              "description": "Przed każdymi ćwiczeniami niezbędna jest rozgrzewka. Zróbcie sobie trochę miejsca wokół siebie i zaczynamy!\n\nZestaw ćwiczeń z Anną Lewandowską powstał w ramach projektu Sport. To Lubię i jest dopełnieniem pierwszego rozdziału książki dla dzieci \"Jak działa sport?\". Książkę wraz z Active Bookiem zamówicie tutaj: https://bit.ly/zestaw-sportowy\n\nW ramach Sport. To Lubię chcemy rozkochać dzieci w sporcie i pokazać Wam, że ruch to nie tylko obowiązek, ale przede wszystkim przyjemność, dobra zabawa i inwestycja w przyszłość oraz fajną relację. Więcej o naszym projekcie przeczytacie tutaj: https://www.sporttolubie.pl/\n\n#autopromocja",
+              "durationSeconds": 296,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "YWLOljO9HHo",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=YWLOljO9HHo",
+              "intensity": "low",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Ćwiczenia dla dzieci - odcinek 1 Rozgrzewka",
+              "trainingType": [
+                "Kids",
+                "Warmup"
+              ]
+            },
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "TANECZNA AKADEMIA PANA KLEKSA! 🌟🕺\n\nDziś mam dla Was coś wyjątkowego to PIERWSZY trening taneczny dla dzieci!!  Inspirowany najnowszym filmem \"Akademia Pana Kleksa\", który teraz króluje w kinach! 🎬💃 \n\nDorośli też są mile widziani w tej Tanecznej Akademii! \nCieszcie się tańcem razem z dziećmi, odkrywajcie nowe ruchy i spędźcie czas w rytmie ulubionych piosenek z \"Akademii Pana Kleksa\" 📘🎉\n\nChcielibyście nauczyć się tańca, który przenosi do filmowej Akademii? \nZajrzyjcie na social media @kleksacademy_official \n\n0:00 Witajcie w Naszej Bajce \n1:23 Całkiem Nowa Bajka\n4:36 Na Wyspach Bergamutach\n6:51 Ucieczka na Marsa \n9:10 Jestem Twoją Bajką. \n\nWpadaj na mój instagram po dodatkową porcję motywacji i nie tylko! \n➞ Instagram  \nhttps://www.instagram.com/zuzdmi/ \n\nMateriał powstał we współpracy z Kleks Academy \n\nUwaga: Zdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń.\nPowinieneś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach, ponosisz wszelkie ryzyko związane z obrażeniami.\n\nzid:v1:20000000002200000:6o",
+              "durationSeconds": 762,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "VINqoA3HA44",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=VINqoA3HA44",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year",
+                "movies"
+              ],
+              "title": "Taneczny trening (nie tylko) dla dzieci ⭐️ Akademia Pana Kleksa ⭐️",
+              "trainingType": [
+                "Dance",
+                "Kids",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BALERINA ZUZA 🩰  Zostań baletnicą w swoim salonie - taneczna zabawa baletowa dla najmłodszych",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "bodyParts": [],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Zapraszam wszystkie tancerki do spróbowania czegoś zupełnie nowego! 🩰\n\nTo pierwszy baletowy odcinek dla dzieci (i nie tylko) na moim kanale. \nJeśli ćwiczysz ze mną i szukasz miłego, spokojnego ruchu dla swojego dziecka, ten odcinek jest idealny 💕 Wiem że mamy tutaj wiele zdolnych tancerek! \n\nRazem uczymy się podstaw baletu oraz 5 pozycji baletowych w lekki, przyjemny i bardzo dostępny sposób. Bez presji, bez poprawiania, po prostu ruch, muzyka i dobra zabawa.\n\nTo idealny odcinek dla dzieci, które lubią tańczyć, kręcić się, udawać baletnice i ruszać się w swoim tempie ✨ Wystarczy trochę miejsca w salonie i chęć do zabawy. 🤍\n\nMiłego tańca 🩰\n\nUwaga:\nDzieci powinny ćwiczyć pod opieką osoby dorosłej. Upewnij się, że przestrzeń do zabawy jest bezpieczna i wolna od przeszkód. Udział w aktywności odbywa się dobrowolnie i na własną odpowiedzialność.\n\nbalet dla dzieci, taniec dla dzieci w domu, balerina zabawa, baletowa zabawa w domu, taneczna zabawa dla dziewczynek, pierwszy balet, ruch przez zabawę, taniec bez presji, balet dla najmłodszych, zuzdmi lekcja baletu.\n\nzid:v1:20000000002200000:6o",
+              "durationSeconds": 631,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "8VC0W1Uo_WI",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=8VC0W1Uo_WI",
+              "intensity": "low",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "BALERINA ZUZA 🩰  Zostań baletnicą w swoim salonie - taneczna zabawa baletowa dla najmłodszych",
+              "trainingType": [
+                "Dance",
+                "Kids"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TANECZNY TRENING K-POP 🎵 Golden, Soda Pop, How It's Done. DANCE CARDIO KPop Demon Hunters | zuzdmi",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "NOW I'M SHINING ✨ LIKE I'M BORN TO BE! \n\nIntensywny dance workout w stylu K‑pop, który rozkręci Twoje tętno i doda endorfin — dzięki hitom z najgłośniejszego filmu muzycznego tego lata 💜\nZainspirowany filmem KPOP DEMON HUNTERS  Let's go! \n\n🎶 Trenujemy do piosenek:\n0:00 - 3:12 Golden \n3:12 -  5:43 Soda Pop \n5:43 - 8:48  How It’s Done \n\nTen zestaw sprawi, że poczujesz się jak na scenie z Huntr/x 💜 \n\n➤ dynamiczne cardio w rytmie hitów K-pop\n➤ 3 zupełnie różne choreografie \n➤ ruchy inspirowane klimatem piosenek \n➤ energia, którą zabierzesz ze sobą na cały dzień\n\n\nUwaga: Zdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń.\nPowinieneś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych.\nJeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach i ponosisz wszelkie ryzyko związane z ewentualnymi kontuzjami.\n\nKpopowe łowczynie demonów taneczny trening piosenki z kpopowych łowczyń demonów\nkpop dance workout, taneczny trening kpop, KPOP DEMON HUNTERS, Huntr/x, kpop cardio, trening do kpopu, dance cardio, workout z muzyką, cardio dla kobiet, trening w domu, Golden Huntr/x, Soda Pop Huntr/x, How It’s Done Huntr/x, zuzdmi, taniec kpop, intensywny trening cardio, u, choreografia kpop, trening z energią, letni workout, pop dance workout Kpop fitness, home dance workout, viral dance workout",
+              "durationSeconds": 528,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "G86z6Wy_jUM",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=G86z6Wy_jUM",
+              "intensity": "high",
+              "source": "youtube",
+              "themes": [
+                "new_year",
+                "movies"
+              ],
+              "title": "TANECZNY TRENING K-POP 🎵 Golden, Soda Pop, How It's Done. DANCE CARDIO KPop Demon Hunters | zuzdmi",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "POWRÓT DO LAT 2000 💿❤️ | 20 MIN DANCE CARDIO do największych hitów!",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "DANCE CARDIO to jedyny w swoim rodzaju trening do muzyki! Spalaj kalorie i buduj kondycję tańcząc do największych hitów - dobra zabawa gwarantowana! Tym razem wracamy do przeszłości i czekają na Was hity z lat 2000: Britney Spears, Justin Timberlake, Black Eyed Peas, Rihanna 🪩\n\nTen trening jest jednym z zestawów z serii treningów muzycznych Dance cardio - ćwicz i tańcz 🔥To też jedna seria na kanale, na której nie gadam! 😆\n\n❤️ CZEGO SIĘ SPODZIEWAĆ?\n✅ 20 minut Dance Cardio do hitów lat 2000.\n✅ Proste ruchy, które łatwo powtórzyć\n✅ Połączenie tańca i ćwiczeń cardio\n✅ Trening bez sprzętu, który możesz zrobić w domu\n✅ Dużo energii, nostalgii i dobrej zabawy!\nNie musisz umieć tańczyć ani znać choreografii. Po prostu włącz film zerkaj na podpowiedzi w prawym górnym rogu i lecimyyyyyy! Czas na taneczny trening 🎉\n\nTen trening jest częścią naszego wielkiego wyzwania FIT JESIEŃ! Dołącz teraz za darmo i razem z nami trenuj przez 4 następne tygodnie z planem treningowym i nowymi treningami! 🔥\n\nJAK DOŁĄCZYĆ?To proste - wyzwanie zadba o Twoją motywację!\n1. Pobierz za darmo aplikację Codziennie Fit: https://codzienniefit.app/pobierz\n2. Dołącz do wyzwania FIT JESIEŃ (znajdziesz je w zakładce wyzwania - ikonka pucharu) \n3. Wybierz swój wariant planu: przygotowałam dla Was aż 5 wariantów, aby każdy mógł znaleźć coś dla siebie! Wariant ZBALANSOWANY jest kompletnie darmowy - dołączasz i działasz z nami! Oprócz tego w wersji PRO masz wariant: SYLWETKA, ODCHUDZANIE, EXPRESS I LOW IMPACT\n4. Aplikacja każdego dnia pokazuje Ci trening na dziś 🍁\n \n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby ją pobrać i zacząć wyzwanie! 🎉 Znajdziesz w niej treningi, plany i motywację, by osiągnąć swoje cele. Kliknij tutaj, żeby sprawdzić, co dla Ciebie przygotowałam: https://codzienniefit.app/pobierz\n\nMatę z której korzystam podczas treningów to oryginalna mata Codziennie Fit - możesz ją dostać tutaj:\nhttps://sklep.codzienniefit.pl/maty\n\nPamiętaj o subskrypcji mojego kanału, żeby nie przegapić nowych materiałów. 🔥 Możesz to zrobić tu: http://bit.ly/1NETB6n\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe bonusy jak:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- zapisy Q&A z transmisji na żywo (aftery),\n- dostęp do dodatkowych treści (backstage/live/treningi) \n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nNewsletter Codziennie Fit: https://www.codzienniefit.pl/newsletterCF\nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nMuzyka z napisów końcowych:\nSong: Caro Giek feat. Sven Schwarz - Lines [Concordia Recordings]\nhttps://youtu.be/dU_S63VEUvw\n\nPLAYLISTA:\n00:00 - 3:04 P!nk - Get The Party Started\n3:05 - 7:00 Rihanna - SOS\n7:01 - 10:40 Outkast - Hey Ya!\n10:41 - 13:55 Britney Spears - Toxic\n13:56 - 17:30 Justin Timberlake - Rock Your Body\n17:31 - 21:05 Black Eyed Peas - Pump It",
+              "durationSeconds": 1265,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "bhDvN8_Ehpg",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=bhDvN8_Ehpg",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "POWRÓT DO LAT 2000 💿❤️ | 20 MIN DANCE CARDIO do największych hitów!",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ćwiczenia dla Mamy i Dziecka ★ trening z dziećmi - #trening  #mama  #zabawa  @fitappy2",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "fitappy2",
+              "channelUrl": "https://www.youtube.com/@fitappy2",
+              "description": "BLOG: http://www.Fitappy.eu ♦\r\nINSTAGRAM: https://www.instagram.com/fitappy_agnieszka/\r\nFacebook: https://www.facebook.com/Fitappy-Fitness-i-Zdrowy-Styl-%C5%BCycia-770105379731760/ \n\nINNE TRENINGI i FILMIKI:\n\n1. Najlepszy Krótki Trening 10 min. ★ Skuteczne i Efektywne Ćwiczenia Fitness - szybkie rezultaty\nhttps://www.youtube.com/watch?v=Ouje77lERt8&list=PL1A7E96857E745624&index=7\n\n2.  Najlepsze Ćwiczenia w domu ★ Zaskocz Wszystkich Nową, Zgrabną Figurą! - Spalanie i Modelowanie\nhttps://www.youtube.com/watch?v=5dGOqs7NDJk&t=29s\n\n3.  Spalanie w 10 minut! \nhttps://www.youtube.com/watch?v=zJY5mO8JUKI\n\n4.  Krótkie ćwiczenia - Szybkie Efekty ★ Pupa-Brzuch-Ramiona ♦ łatwe ćwiczenia \nhttps://www.youtube.com/watch?v=4RoOvl8lKbY\n\n5.  Ćwiczenia na idealne, smukłe ramiona i ręce · z lekkimi ciężarkami\nhttps://www.youtube.com/watch?v=BBCP7Zp96zQ&t=498s\n\n6.  Ćwiczenia ujędrniające obwisłe ramiona - seria z hantlami\nhttps://www.youtube.com/watch?v=WU_mMuCZab8\n\n7.  PLANKI - Najlepsze z Najlepszych Ćwiczeń Fitness na Talię i Mięśnie brzucha\nhttps://www.youtube.com/watch?v=C3FPm8XlgQg&t=299s\n\n8. Najlepsze Ćwiczenia na Wewnętrzną stronę Ud ♦ cz. 2 |\nhttps://www.youtube.com/watch?v=2fPqssi05s0&t=27s\n\n9.  Trening Brzucha w 10 minut ★ Ćwiczenia Fitness na Płaski i Jędrny Brzuszek ♦ Abs Express :)\nhttps://www.youtube.com/watch?v=OC7Mtug2BuE\n\n10.  ULTIMATE Ćwiczenia na Ramiona 💪 Miej Zgrabne i Smukłe Ramiona Latem!\nhttps://www.youtube.com/watch?v=6TARKOiRsUU&t=601s\n\n11.  Brzuch-Uda-Pupa-Nogi ♦ Ćwiczenia łatwe, krótkie i skuteczne\nhttps://www.youtube.com/watch?v=W26-IdZExlE\n\n12.  Jak się pozbyć oponki, boczków i fałdek na brzuchu i plecach\nhttps://www.youtube.com/watch?v=LX61NeZH-oI&t=23s\n\n13.  Tabata ★ Ekstremalny Trening Interwalowy- Ćwiczenia Fitness odchudzające i spalające tłuszcz\nhttps://www.youtube.com/watch?v=qXODYPSAB64&t=902s\n\n14.  Jak Najlepiej Szybko Schudnąć? ★ Poznaj Sekrety Odchudzania\nhttps://www.youtube.com/watch?v=kArKjEiZ5XM\n\n15.  Trening z Kettlebell ★ Rewelacyjne Efekty w Krótkim Czasie 💪 Ćwiczenia z Odważnikiem dla Wszystkich\nhttps://www.youtube.com/watch?v=I0IYKFvOwp8&t=13s\n\n♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦\n\nFilmiki DLA KOBIET W Ciąży:\n\n1.  Ćwiczenia dla Kobiet w Ciąży:  https://www.youtube.com/watch?v=6lsT_W7p7Ps\n\n2.  Trening dla Kobiet w Ciąży:  https://www.youtube.com/watch?v=UB23rkKNd1Q&t=4s\n\n3.  Ćwiczenia fitness w 3 trymestrze Ciąży: https://www.youtube.com/watch?v=uf46sssAuXQ&t=504s\n\n4.  Trening z Gumą na Zgrabne Nogi, Uda i Pośladki:  https://www.youtube.com/watch?v=2XUMIfVessM&t=38s\n\n5.  Fit & Zdrowa Mama:  https://www.youtube.com/watch?v=o4FH7KQI378\n\n6. JAK ZAPOBIEC ROZSTEPOM: https://www.youtube.com/watch?v=qxz94_tAw14\n\n7.  Trening Kegla-  Wzmacniające Mięśnie Dna Miednicy:  https://www.youtube.com/watch?v=cGpcLXEcmyI\n\n8.   Masła Na Rozstępy:  https://www.youtube.com/watch?v=K5ffaRFjNLo\n\n9.   Najlepsze Produkty aby Uniknąć Rozstępów:  https://www.youtube.com/watch?v=qxz94_tAw14\n\n♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦♦\nDla osób z nadwaga\ntrening dla mam\nćwiczenia na nogi i na brzuch\n\n\n#ćwiczenia #dzieci  #dziecko #chłopak \n#odchudzanie #rzeźba \n#spalanie #wdomu #treningi \n#fitness #fitmama  #kobieta \n#trening \n#pociazy \nx50:\nhttps://twitter.com/x50music\nhttps://soundcloud.com/x50music\nMusic from Soundcloud\nMusic provided by RFM\n#mama \n#fitmama \n#dlaciebie",
+              "durationSeconds": 1134,
+              "equipment": [
+                "mini_bands",
+                "mat"
+              ],
+              "externalId": "pEJ_c8SaMh0",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=pEJ_c8SaMh0",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Ćwiczenia dla Mamy i Dziecka ★ trening z dziećmi - #trening  #mama  #zabawa  @fitappy2",
+              "trainingType": [
+                "Kids"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "KLEKS - Trening taneczny dla całej rodziny 🦋 Kleks i Wynalazek Filipa Golarza🦋 Magiczne DANCE CARDIO",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "zuzdmi",
+              "channelUrl": "https://www.youtube.com/@zuzdmi",
+              "description": "Zabieram Cię do magicznego świata Akademii Pana Kleksa 🌟🦋 \nKażdy ma w sobie coś z dziecka, więc każdy jest mile widziany na tym treningu tak samo jak w Akademii. Serdecznie zapraszam do zachęcenia dzieci do wspólnego tańca! Obiecuję Ci, że taka forma ruchu im się spodoba 🤍.   \n\nIdealne po seansie lub przed! Kleks i Wynalazek Filipa Golarza już w kinach. 🎥🔥 @filmsopenmind \n\nChcesz się przenieść w to magiczne miejsce? ✨\nTrening został nagrany w Warszawskim Centrum @Kleks.MagiaKina\nhttps://tiny.pl/0pr00651 \n\nWpadaj na mój instagram po dodatkową porcję motywacji i nie tylko! \n➞ Instagram  \nhttps://www.instagram.com/zuzdmi/\n\nMateriał powstał we współpracy z Kleks Academy. \n\n0:00- intro \n1:05 - Biegać skakać\n4:12- Przejdzie deszcz \n6:47- LEŃ\n8:47-  Miej odważne serce\n\nUwaga: Zdecydowanie zalecam skonsultowanie się z lekarzem przed rozpoczęciem jakiegokolwiek programu ćwiczeń.\nPowinieneś być w dobrej kondycji fizycznej i być w stanie uczestniczyć w ćwiczeniach. Musisz zdawać sobie sprawę, że podczas udziału w jakimkolwiek programie ćwiczeń istnieje możliwość doznania obrażeń fizycznych. Jeśli bierzesz udział w tym programie ćwiczeń, zgadzasz się, że robisz to na własne ryzyko, dobrowolnie uczestniczysz w tych działaniach, ponosisz wszelkie ryzyko związane z obrażeniami.\n\nAkademia Pana Kleksa, magiczny świat, taniec dla dzieci, trening ruchowy, Kleks i Wynalazek Filipa Golarza, trening taneczny\n\nzid:v1:20000000002200000:6o",
+              "durationSeconds": 702,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "sdv7LB8TO0I",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=sdv7LB8TO0I",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year",
+                "movies"
+              ],
+              "title": "KLEKS - Trening taneczny dla całej rodziny 🦋 Kleks i Wynalazek Filipa Golarza🦋 Magiczne DANCE CARDIO",
+              "trainingType": [
+                "Cardio",
+                "Dance",
+                "Kids"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joga dla Dzieci",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "bodyParts": [],
+              "channelName": "Małgorzata Mostowska",
+              "channelUrl": "https://www.youtube.com/@MagorzataMostowska",
+              "description": "Joga dla dzieci  to propozycja dla najmłodszych, ale i dla tych starszych :)\nTo taki mój prezent dla Was wszystkich na ten magiczny okołoświąteczny czas, bo spokojne, kochane dzieci to spokojni i kochani rodzice. \n\nJoga dla dzieci to taka propozycja, która pomoże dzieciom łagodnie wejść w świat jogi i dodatkowo - dzięki wspólnym ćwiczeniom, pomoże nawiązać głębszą i bardziej wartościową relację z opiekunem/rodzicem.\n\nDaj proszę swojemu dziecku przestrzeń i nie narzucaj niczego. Jeśli nie będzie chętne do wszystkich ćwiczeń, po prostu odpuść i daj np. na początek poobserwować Ciebie jak praktykujesz i się dobrze bawisz!  Dzieci wiedzą co jest dla nich dobre.\n\nŚciskam Was ciepło, życząc spokojnego czasu i… dobrej nocy.\n\n\nPozostańmy w kontakcie: \n\nINSTAGRAM - https://www.instagram.com/gosiamostowska/ \nFACEBOOK - https://www.facebook.com/mmostowskayoga/ \nWWW - http://mmyoga.pl/ \nBLOG - http://purestyle.pl/ \nWSPÓŁPRACA: wspolpraca@mmyoga.pl \nGRUPA NA FB: http://tiny.pl/gpw9h \n\nWspieraj mnie: https://patronite.pl/mmyoga \n🖤 \n\nJeśli podobał Ci się ten film, daj mi proszę dużego lajka, wtedy wiem, że to co robię, pomaga innym! Jeśli chcesz pozostać na bieżąco, subskrybuj mój kanał i bądź automatycznie powiadamiany o nowych filmach! :) \n\nDo zobaczenia już wkrótce! \nGosia ♥",
+              "durationSeconds": 760,
+              "equipment": [
+                "mat"
+              ],
+              "externalId": "JtO7W1SnoXc",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=JtO7W1SnoXc",
+              "intensity": "low",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Joga dla Dzieci",
+              "trainingType": [
+                "Kids",
+                "Yoga"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DANCE CARDIO – HITY LAT 2000 💃 | 30 MIN. |  Spal kalorie tańcząc!",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Codziennie fit",
+              "channelUrl": "https://www.youtube.com/@codziennie_fit",
+              "description": "🎉 DANCE CARDIO do hitów lat 2000 💃 | 30-minutowy trening bez sprzętu!\nWskocz w rytm największych przebojów z 2000–2009 i spal kalorie tańcząc! To 30 minut tanecznego cardio, które poprawi Ci humor i kondycję – bez sprzętu, bez maty, bez nudy!\n\n🎶 W dzisiejszym treningu:\nAvril Lavigne, Katy Perry, Gwen Stefani, P!nk, Nelly Furtado, Miley Cyrus, Metro Station, Natasha Bedingfield – czyli same muzyczne perełki sprzed lat.\n\n👟 Ten trening jest dla Ciebie, jeśli:\n✔️ chcesz się poruszać i dobrze bawić\n✔️ lubisz taneczne cardio,\n✔️ kochasz nostalgię i \"stare\" klimaty,\n✔️ chcesz spocić się z uśmiechem na twarzy,\n✔️ ćwiczysz w domu, bez sprzętu\n\n⏱ Czas trwania: ok. 27 minut\n🎵 Rozgrzewka: pierwsza piosenka pełni funkcję rozgrzewki!\n💪 Poziom: dla każdego!\n🏠 Sprzęt: niepotrzebny – wystarczy kawałek miejsca\n\n📱 Masz już moją aplikację?\nTo idealny moment, żeby zacząć wyzwanie! 🎯 Znajdziesz w niej treningi, plany i motywację do działania:\n👉 https://codzienniefit.app/pobierz\n\n⸻\n\n💿 To właśnie TE hity, które kiedyś leciały z mp3-jek, YouTube’a i na każdej szkolnej imprezie: gimnazjalne hity, które do dziś robią robotę 😎\nJeśli tamten okres to Twoje złote czasy – pokochasz ten trening.\nA jeśli nie – spokojnie, fitnessowa policja nie przyjedzie. Możesz ćwiczyć i tak 🔥\n\n⸻\n👍 Jeśli podoba Ci się ten trening, zostaw 👍, daj znać w komentarzu, jak Ci poszło, i nie zapomnij zasubskrybować kanału! Dzięki temu nie przegapisz kolejnych treningów. ❤️ Możesz to zrobić tu: http://bit.ly/1NETB6n\n👯‍♀️ Podeślij ten trening znajomej, z którą kiedyś tańczyłaś do tych kawałków!\n\n🎥 Lubisz takie cardio? Sprawdź więcej:\n👉 https://youtube.com/playlist?list=PLm8BxQaq-cuZ4q1hSa5jB1NYmr358NFsG&si=2kAzwBISCZVJnWd7\n\n👉 Chcesz pomóc w rozwoju kanału? Możesz zostać wspierającym tu:\nhttps://www.youtube.com/channel/UC2dGwhyEDn4SYAngaOIL9pw/join\n❤️ dla wspierających przygotowane są dodatkowe atrakcje, między innymi:\n- specjalne emotikony,\n- odznaki wspierających,\n- priorytetowe odpowiadanie na komentarze,\n- listopadowe wyzwanie treningowe tylko dla Fitnesiar,\n- wcześniejszy dostęp do produktów Codziennie Fit lub specjalne zniżki,\n- wpływ na treści na kanale - wybór treningów i tematyki 🕺\n- sezonowe dodatkowe treningi LIVE lub treści wideo, jak Q&A.\n\nTutaj możesz z kolei wesprzeć jednorazowo: https://streamelements.com/codziennie_fit/tip\n\nMatę z której korzystam podczas treningów znajdziecie tutaj:\nhttps://pl.moonholi.com/collections/maty-do-jogi-sklep - z kodem rabatowym CODZIENNIEFIT15 złapiecie zniżkę -15%\n\n🔥 SUBSKRYBUJ, żeby być na bieżąco! : http://bit.ly/1NETB6n  🔥\nInstagram: https://instagram.com/codziennie_fit \nDiscord Drużyny Codziennie Fit: https://discord.gg/96yJg4B6FS\nDołącz do naszej grupy: https://www.facebook.com/groups/codzienniefitzmarta/\nWięcej ćwiczeń & zdrowych przepisów: https://codzienniefit.pl \nPolubmy się: https://www.facebook.com/codzienniefit\n\nPLAYLISTA:\n00:00 - 3:23 Nelly Furtado - Maneater\n3:24 - 6:39 Gwen Stefani - Hollaback Girl\n6:40 - 10:12 Avril Lavigne - Girlfriend\n10:13 - 13:13 Miley Cyrus - See you again\n13:14 - 16:45 P!nk - So what\n16:46 - 19:35 Metro Station - Shake it\n19:36 - 23:05 Katty Perry - Hot n Cold\n23:06 - 27:15 Natasha Bedingfield - Unwritten\n27:16 - 29:24 Wspierający\n\ndance cardio, trening taneczny do muzyki, trening cardio, gimnazjalne hity, hity 2009, 2008, 2007, trening fitness w domu, proste kroki taneczne, trening dla początkujących, spalanie kalorii w domu, taneczny klimat, energiczne cardio, zabawa i fitness, szybki trening taneczny, dance workout dla każdego, trening w rytmie muzyki\n\nDANCE CARDIO GIMNAZJALNE HITY 🕺 | Taneczny trening do muzyki | SPALAJ KALORIE TAŃCZĄC",
+              "durationSeconds": 1764,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "vA692OlETw0",
+              "externalPlaylistId": "PLcAYZK_01dZ4",
+              "externalPlaylistTitle": "Rodzinny Nowy Rok w ruchu",
+              "externalUrl": "https://www.youtube.com/watch?v=vA692OlETw0",
+              "intensity": "medium",
+              "level": "all",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "DANCE CARDIO – HITY LAT 2000 💃 | 30 MIN. |  Spal kalorie tańcząc!",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

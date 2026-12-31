@@ -1,0 +1,308 @@
+{
+  "appVersion": "2.4.0",
+  "exportedAt": "2026-12-31T19:30:06.516Z",
+  "format": "homeworkouthero.plan",
+  "plans": [
+    {
+      "backgroundBlur": 0,
+      "category": "dance",
+      "description": "Nothing but dancing. It opens with an easy New Year routine, then moves through Taylor Swift, 2000s throwbacks and the top hits of 2026. The sessions get longer and sweatier until the finale, a 41-minute New Year's Eve dance party. With The Fitness Marshall, MadFit, emkfit and Kyra Pro. For all levels.",
+      "name": "Dance Your Way into 2027",
+      "workoutPattern": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "workouts": [
+        {
+          "name": "Happy New Year 2027! Full Body Dance Workout | 15 min | Easy, Beginner Friendly | Trishala Bothra",
+          "sequenceOrder": 0,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Trishala Bothra",
+              "channelUrl": "https://www.youtube.com/@trishalabothra",
+              "description": "Get fit with Trishala Bothra!! 😃\n\nCelebrate the New Year with this fun dance fitness session. Get moving with easy and fun exercises to help you stay active and fit.\n\nJoin Trishala Bothra for an energetic New Year party workout featuring simple moves like the Cross Hands, Dosti Bike Step, and Gentle Twist. This workout is perfect for everyone looking to kick off 2027 with a boost of energy and positive vibes in a beginner-friendly environment.\n\nWhether you want to try a fast disco routine, improve your coordination with a cross arm lunge, or just enjoy a gentle twist, this workout makes fitness accessible for everyone. Follow along at your own pace and start your year feeling strong, refreshed, and motivated.\n\nDo like, comment, share, and subscribe to the channel for more fun dance fitness workouts!\n\nAbout : \nTrishala Bothra is Zumba and yoga instructor with 4+ years of experience providing programs focusing on strength building, dance, and fitness.\n\nDisclaimer : Individual results will vary since each person has different body conditions & abilities. Also, before attempting these exercises, please consult with your doctor if you have any pre-existing health conditions.\n\nDo like, comment, share, & subscribe to the channel !",
+              "durationSeconds": 1134,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "34IyuHdo2P8",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=34IyuHdo2P8",
+              "intensity": "low",
+              "level": "beginner",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "Happy New Year 2027! Full Body Dance Workout | 15 min | Easy, Beginner Friendly | Trishala Bothra",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "15 MIN TAYLOR SWIFT LIFE OF A SHOWGIRL WORKOUT - Full Body Dance Cardio",
+          "sequenceOrder": 1,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "MadFit",
+              "channelUrl": "https://www.youtube.com/@MadFit",
+              "description": "Swifties! This is a full body DANCE cardio routine to Taylor Swift's newest album \"LIFE OF A SHOWGIRL\" hits ! Songs include: The Fate of Ophelia, Opalite, Wood, & Life of a Showgirl . This dance fitness routine will have you smiling and sweating at the same time. \n#taylorswift #dancewithme #fitness \n\n📷 *Follow me on Instagram:* [madfit.ig](https://www.instagram.com/madfit.ig)  \n📱 *Download the MadFit App:* https://madfit.app.link/e/store\n🎶 *MadFit Official Workout Playlist:* https://topsify.lnk.to/MadFit\n\n\n*✨ Madore Athletics* \n👚 Shop Madore Activewear/My Outfits: https://madoreathletics.com/\n📸 Madore Athletics Instagram: https://www.instagram.com/madoreathletics/\n\n🏋️ *MadFit Fitness Essentials:*\nhttps://store.madfit.co/products/everyday-drink-bottle\nhttps://store.madfit.co/products/essential-fitness-mat\nhttps://store.madfit.co/products/resistance-band-set\nhttps://store.madfit.co/products/adjustable-jump-rope\n\n\n*💃 MadFit Community*\n📸 MadFit App Instagram: https://www.instagram.com/themadfitapp/\n\n\n🔥 *Warm-Up Playlist:* https://youtube.com/playlist?list=PLN99XDk2SYr5BWr23Q7RfP9ENtXQCp_4f\n🧘 *Cool-Down Playlist:* https://www.youtube.com/playlist?list=PLN99XDk2SYr52XNYI3rJ0beT_fo1iePS2\n\n00:00 - 3:45 - The Fate of Ophelia\n3:46 - 7:40 - Opalite\n7:41 - 10:13 - Wood\n10:14 - 13:59 - Life Of A Showgirl\n\n*💌 Stay Connected* \n📧 Business Inquiries: madfit95@gmail.com \n\n\n*Disclaimer*\nMadFit workouts are designed for general fitness purposes and are not tailored to individual needs. Please consult your doctor or a licensed health professional before starting any new exercise program, especially if you have pre-existing health conditions or concerns.  \n\nBy participating in this workout, you agree to take full responsibility for your own safety and well-being. MadFit and its creator, Madeline, are not liable for any injuries, accidents, or health issues that may occur while performing these exercises. \n\nListen to your body, work within your limits, and take breaks as needed. Let’s move safely together!",
+              "durationSeconds": 858,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "8zfm1HlwJvQ",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=8zfm1HlwJvQ",
+              "intensity": "medium",
+              "source": "youtube",
+              "title": "15 MIN TAYLOR SWIFT LIFE OF A SHOWGIRL WORKOUT - Full Body Dance Cardio",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2000'S Dance Party Workout| Full Body, No Equipment| New Year New YOU",
+          "sequenceOrder": 2,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Fit & Fab",
+              "channelUrl": "https://www.youtube.com/@Fitandfabcrew",
+              "description": "Get ready to kick off the new year with a bang! Our 2000's Dance Party Workout is the ultimate full-body, no-equipment workout that will have you sweating, smiling, and grooving to the hottest hits of the 2000s! Whether you're reliving the golden era of pop, hip hop, or R&B, this fun and energetic workout will target every muscle group while you dance it out to your favorite throwback jams. \n\nPerfect for all fitness levels, this workout requires no equipment—just your body, some space, and a whole lot of energy! Let’s burn those calories, tone up, and have a blast while getting your body and mind ready for the best year yet. 🔥\n\nIt’s time to embrace the New Year, New YOU vibe and crush your fitness goals! 💥\n\nINTRO 00:00-01:00\nWARM UP 01:00-4:43\n2000’s Dance Workout 4:43-21:15\nCOOL DOWN 21:15-24:19\nOUTRO 24:19-25:25\n\n\n#2000sDanceParty #FullBodyWorkout #fitandfab",
+              "durationSeconds": 1525,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "JmG0cDuIaaE",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=JmG0cDuIaaE",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "2000'S Dance Party Workout| Full Body, No Equipment| New Year New YOU",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "20 MIN ULTIMATE DANCE PARTY 🎉 Dance At Home To Some Of His Best Hits!",
+          "sequenceOrder": 3,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Kyra Pro",
+              "channelUrl": "https://www.youtube.com/@KyraPro",
+              "description": "🖤🎶 WELCOME TO THE WEEKND DANCE PARTY! 🎶🖤\n\nReady to dance and have a good time?! 💃🔥 Turn up the music and join me for a 20 minute The Weeknd Dance Party featuring some of his biggest hits! ✨ Like Can't Feel My Face, Blinding Lights, and my personal favourite... MOTH TO A FLAME!\n\nWORKOUT PLAYLIST\n0:00 Hi Friends!\n0:38 Can't Feel My Face\n4:07 Blinding Lights\n7:26 Moth To A Flame\n11:21 Starboy\n15:03 In Your Eyes\n18:59 Save Your Tears\n22:33 Bye Friends!!!\n\nEXCLUSIVE VERSION INCLUDES\n- One Of The Girls\n- Creepin'\n- Sao Paulo\n- Pray For Me\n- I Feel It Coming\n________________________\nHere's How You Can Support Me ❤️\n\nJOIN TEAM PRO 💪 https://www.patreon.com/KyraPro\n\n▪️ I N S T A G R A M: @kyrapro.ig\n▪️ T I K  T O K: @kyrapro\n▪️ C O N T A C T (for business only): kyraprovost@gmail.com\n_____________________________\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\n\nSave Your Tears by The Weeknd, https://t.lickd.co/l/wdmn4p1D9qB\n\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\n\nIn Your Eyes by The Weeknd, https://t.lickd.co/l/aKdm6PM6XeQ\n\n🎵 Copyrighted music licensed from Lickd. https://lickd.co\n\nBlinding Lights by The Weeknd, https://t.lickd.co/l/7XvLp4lzvB9\n\n🎵 Music licensed from Lickd. The biggest mainstream and stock music platform for content creators.\n\nStarboy by The Weeknd, Daft Punk, https://lickd.lnk.to/bPXQO3ID!Kyra+Pro License ID: j6EaKbXWgav\n\nIf you want to use music from famous artists, try Lickd to get track credits and unlimited stock music: https://go.lickd.co/soundtrack-your-videos\n\n🎵 Music licensed from Lickd. The biggest mainstream and stock music platform for content creators.\n\nMoth To A Flame by Swedish House Mafia, The Weeknd, https://lickd.lnk.to/7YgT3jID!Kyra+Pro License ID: REd7l0nOvLP\n\nIf you want to use music from famous artists, try Lickd to get track credits and unlimited stock music: https://go.lickd.co/soundtrack-your-videos\n\n🎵 Music licensed from Lickd. The biggest mainstream and stock music platform for content creators.\n\nCan't Feel My Face by The Weeknd, https://lickd.lnk.to/Lfd3roID!Kyra+Pro License ID: xlmgL6GBNje\n\nIf you want to use music from famous artists, try Lickd to get track credits and unlimited stock music: https://go.lickd.co/soundtrack-your-videos\n_________________________\nPlease take into consideration your fitness level and any health conditions prior to doing this workout. THANKS!",
+              "durationSeconds": 1366,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "tEXqYvCYsQQ",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=tEXqYvCYsQQ",
+              "intensity": "medium",
+              "source": "youtube",
+              "title": "20 MIN ULTIMATE DANCE PARTY 🎉 Dance At Home To Some Of His Best Hits!",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TOP HITS OF 2026 HIIT DANCE WORKOUT",
+          "sequenceOrder": 4,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "emkfit",
+              "channelUrl": "https://www.youtube.com/@emkfit",
+              "description": "https://patreon.com/emkfit\nIf you would like to help keep my channel going and support me on patreon you get access to blocked/extended AD FREE workouts, discounts on EMKFIT products and programs and even live workouts! Check it out!\n\nGet Workout Programs, Merch and more!\nhttps://emkfit.com\n\nWhasssup you clowns my name is Emily and I'm a certified PT, group fitness instructor, and creator of EMKHIIT. \n\nJust over here trying to make working out a little less awful and a lot more FUN. We'll chat, get fit, build butts, etc, but we'll always keep it REAL. \n\nCheck out my other platforms for more workouts and live classes!\n\nInstagram: @emkfit\nTik Tok: emkfit\n\nFor Business Inquiries only: emily@emkfit.com\n\nPSA. I do not own any copyright to any music. I wanna make workouts fun and accessible. And that includes of course using popular music. I cannot make money off these videos therefore I cannot control any ads. I'll do my best!! Ads may come up, but we won't let that stop us. If you would like to get my workouts ad free you can subscribe on my patreon at the Sweet Angel level or higher! \n\nDISCLAIMER: Please consult a physician before trying any new kind of physical activity. Not all workouts work for everyone. Always modify moves as you need to make them work for your body and the minute you start to feel any kind of pain (not the good kind) stop the workout and reassess. If at any point you start to feel light headed or dizzy, stop the workout right away. Take care of yourselves clowns! xx \n\nHere is your playlist: \n1. (warm up) \"Fate of Ophelia\"-Taylor Swift\n2. \"Nicole Kidman\"-ADELA\n3. \"Dai Dai\"-Shakira\n4. \"Housewife\"-Tate McRae\n5. \"Where is My Husband\"-RAYE\n6. \"SWIM\"- BTS\n\nDISCLAIMER: please don't get in your head about how many calories I burnt compared to yours. I am also filming and doing things in between so that is why I burn a lot. This is to give people that don't have a watch a kind of idea!!\n\nThank you for watching and supporting my channel!",
+              "durationSeconds": 1402,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "JAw95X6M0sw",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=JAw95X6M0sw",
+              "intensity": "high",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "TOP HITS OF 2026 HIIT DANCE WORKOUT",
+              "trainingType": [
+                "HIIT",
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "30 MIN 2025 Pop Hits Dance Workout | Bad Bunny, Bruno Mars, Ed Sheeran Style Cardio",
+          "sequenceOrder": 5,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "Up to the BEat Fit",
+              "channelUrl": "https://www.youtube.com/@uptothebeatfit",
+              "description": "Ready to dance to the biggest 2025 pop hits? This 30 minute full body dance workout features high-energy tracks inspired by artists like Bad Bunny, Bruno Mars and Ed Sheeran, designed to help you sweat, smile and boost your mood.\n\nIt’s follow-along, beginner friendly and packed with feel-good pop energy from start to finish.\n\nPerfect for:\n✔ pop music lovers\n✔ anyone wanting a current hits workout\n✔ women 35+ who want fitness to feel fun\n✔ full body cardio without complicated choreography\n\nThis is your chance to move to today’s biggest beats while getting an effective at-home workout.\n\n🔥 KEEP THE MOTIVATION GOING\nLoved this workout? Don’t stop now. Try another one next:\n👉 https://youtu.be/DXLNSJLlRDY\n\n❗SUBSCRIBE FOR WEEKLY FEEL-GOOD WORKOUTS\nNew walking, dance and low-impact workouts every week.\n🔔 Turn on notifications so you don’t miss a beat when a new workout drops\nSubscribe here → https://youtube.com/@uptothebeatfit\n\n💌 GET VIP ACCESS\nMy email community gets early access to new workouts, exclusive bonuses and special offers.\nJoin here →\n👉 https://uptothebeat.com/newsletter\n\n⭐ WANT A FULL STRUCTURED PLAN?\n⚡ Get my 30-Day Be Active Workout Calendar\n➡️ https://uptothebeat.com/workout-calendar/\n\n🎬 STREAM MY FULL WORKOUT PROGRAMS\n➡️ https://www.uptothebeat.tv\n\n🥗 NEED HELP WITH NUTRITION TOO?\n➡️ https://uptothebeat.com/product/28-day-healthy-reset-meal-plan/\n\n💜 JOIN MY COMMUNITY\n➡️ https://www.facebook.com/groups/upbeattribe\n\n📱 CONNECT WITH ME\nInstagram → https://www.instagram.com/uptothebeatfit/\nFacebook → https://www.facebook.com/uptothebeatfit\nWebsite → https://www.uptothebeat.com\nContact → hello@uptothebeat.com\n\n💬 COMMENT BELOW\nDid you finish all 30 minutes?\nWhich artist got you moving the most?\nDo you want more 2025 hits workouts?\n\n⚠️ ABOUT ADS\nAll music in my workouts is copyrighted, so I don’t control the ads.\nIf one pops up:\n✔ march on the spot\n✔ grab a quick drink\n✔ or go ad-free with YouTube Premium\n\nAds help me keep these workouts free for you. \nThank you for being here.\nGina\n\n#uptothebeat #2025pophits #danceworkout #athomeworkout #cardioworkout",
+              "durationSeconds": 1834,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "vOeHmbxaxiY",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=vOeHmbxaxiY",
+              "intensity": "medium",
+              "level": "beginner",
+              "source": "youtube",
+              "title": "30 MIN 2025 Pop Hits Dance Workout | Bad Bunny, Bruno Mars, Ed Sheeran Style Cardio",
+              "trainingType": [
+                "Cardio",
+                "Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FREE 30 MINUTE Sweat Session | DAY 2 JANUARY CHALLENGE",
+          "sequenceOrder": 6,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "The Fitness Marshall",
+              "channelUrl": "https://www.youtube.com/@TheFitnessMarshall",
+              "description": "",
+              "durationSeconds": 1891,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "jR_yGxrNHq0",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=jR_yGxrNHq0",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "FREE 30 MINUTE Sweat Session | DAY 2 JANUARY CHALLENGE",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FREE 30 MINUTE Sweat Session | DAY 2 JANUARY CHALLENGE",
+          "sequenceOrder": 7,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "The Fitness Marshall",
+              "channelUrl": "https://www.youtube.com/@TheFitnessMarshall",
+              "description": "",
+              "durationSeconds": 2125,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "AgCafoyCC0c",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=AgCafoyCC0c",
+              "intensity": "medium",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "FREE 30 MINUTE Sweat Session | DAY 2 JANUARY CHALLENGE",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "NEW YEAR'S EVE DANCE WORKOUT 🎉💃 | 2026 Workout Mix | Beginner Friendly",
+          "sequenceOrder": 8,
+          "videos": [
+            {
+              "bodyParts": [
+                "full_body"
+              ],
+              "channelName": "AGUŚBI FITNESS",
+              "channelUrl": "https://www.youtube.com/@abielecka",
+              "description": "Ready to dance out 2026 and step into the New Year with the best energy? 🎉💃✨\n\nTurn up the volume and join this special New Year's Eve compilation featuring selected dance workouts from the year 2026! Whether you want to celebrate with a fun party at home or get one last feel-good workout in before midnight, this mix brings together the best moves and vibes from all year long.\n\nNo complicated choreography, no equipment needed—just press play, move at your own pace, and celebrate everything we danced through together in 2026! 🔥🎶\n\n✨ WHAT TO EXPECT:\n• A compilation of dance workouts from 2026\n• Upbeat 2026 songs to keep your New Year's Eve energy high\n• Beginner-friendly, easy-to-follow moves for all levels\n• Full-body cardio fun at home with no equipment needed\n\n💬 Tell me in the comments: Which 2026 song or workout was your absolute favorite this year? 🎶👇\n\nIf you loved dancing with me in 2026, hit LIKE and SUBSCRIBE to AGUŚBI FITNESS for more fun dance workouts in the New Year! 🔔\n\n#agusbifitness #agusbi #DanceWorkout #2026DanceWorkout #NewYearsEveWorkout #BestOf2026 #DanceFitness #BeginnerWorkout #HomeWorkout #FeelGoodFitness #DanceCardio\n\nAny fitness or dance exercises demonstrated on this channel are performed at your own risk. For personalized guidance on technique and safety, please consult a qualified fitness or dance instructor. Aga Bielecka is not responsible for any injuries or harm resulting from following the exercises shown on this channel.\n\n💖 Remember to listen to your body, go at your own pace, and most importantly — have fun while moving!",
+              "durationSeconds": 2480,
+              "equipment": [
+                "no_equipment"
+              ],
+              "externalId": "4M5s92F6ZLo",
+              "externalPlaylistId": "PLBaT99aNwk4I",
+              "externalPlaylistTitle": "Dance Your Way into 2027",
+              "externalUrl": "https://www.youtube.com/watch?v=4M5s92F6ZLo",
+              "intensity": "medium",
+              "level": "all",
+              "source": "youtube",
+              "themes": [
+                "new_year"
+              ],
+              "title": "NEW YEAR'S EVE DANCE WORKOUT 🎉💃 | 2026 Workout Mix | Beginner Friendly",
+              "trainingType": [
+                "Dance",
+                "Cardio"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

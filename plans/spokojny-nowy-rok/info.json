@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "en": "A calm start to the year. Easy cardio without jumping alternates with yoga and Pilates, four days a week, and the difficulty rises slowly. A good pick if you're new to exercise or coming back after a long break. With Ola Żelazo, Sylwia Yoga, Codziennie Fit and Ada Chruściel. You'll need a mat, plus light dumbbells for the last workout.",
+    "pl": "Spokojny początek roku bez presji. Łatwe cardio bez skakania przeplata się z jogą i pilatesem cztery razy w tygodniu, a poziom trudności rośnie powoli. Dobry wybór, jeśli dopiero zaczynasz albo wracasz po długiej przerwie. Ćwiczysz m.in. z Olą Żelazo, Sylwią Yoga, Codziennie Fit i Adą Chruściel. Sprzęt: mata oraz lekkie hantle na ostatni trening."
+  },
+  "credits": [
+    {
+      "name": "Ola Żelazo",
+      "url": "https://www.youtube.com/@OlaZelazo"
+    },
+    {
+      "name": "Sylwia Yoga",
+      "url": "https://www.youtube.com/@SylwiaYoga"
+    },
+    {
+      "name": "Trening Fitness",
+      "url": "https://www.youtube.com/@TreningFitnessbyPaula"
+    },
+    {
+      "name": "SlowLandYoga",
+      "url": "https://www.youtube.com/@slowlandyoga"
+    },
+    {
+      "name": "Codziennie fit",
+      "url": "https://www.youtube.com/@codziennie_fit"
+    },
+    {
+      "name": "Pilates z Adą Chruściel",
+      "url": "https://www.youtube.com/@adachruscielpilates"
+    },
+    {
+      "name": "Czuła Joga",
+      "url": "https://www.youtube.com/@Czula_Joga"
+    },
+    {
+      "name": "Paula Bartosiak",
+      "url": "https://www.youtube.com/@PaulaBartosiak"
+    }
+  ],
+  "author": "Home Workout Hero",
+  "added": "2026-12-31",
+  "level": "beginner",
+  "focus": [
+    "full_body"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "categories": [
+    "low-impact",
+    "yoga",
+    "cardio"
+  ],
+  "noJumping": true
+}
